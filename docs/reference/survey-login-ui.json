@@ -1,0 +1,224 @@
+[
+  {
+    "name": "sample-whm",
+    "title": "WHM Login",
+    "fields": [
+      {
+        "id": "user",
+        "name": "user",
+        "type": "text",
+        "label": "Username"
+      },
+      {
+        "id": "pass",
+        "name": "pass",
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "buttons": [
+      "Continue",
+      "Log in"
+    ],
+    "links": [
+      "cPanel Blog",
+      "X Close",
+      "العربية",
+      "čeština",
+      "dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "español",
+      "español latinoamericano",
+      "español de España",
+      "suomi",
+      "Filipino",
+      "français",
+      "עברית",
+      "magyar",
+      "Bahasa Indonesia",
+      "italiano",
+      "日本語",
+      "한국어",
+      "Bahasa Melayu",
+      "norsk bokmål",
+      "Nederlands",
+      "polski",
+      "português",
+      "português do Brasil",
+      "română",
+      "русский",
+      "svenska",
+      "ไทย",
+      "Türkçe",
+      "українська",
+      "Tiếng Việt",
+      "中文",
+      "中文（台湾）",
+      "العربية",
+      "čeština",
+      "dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "español",
+      "español latinoamericano",
+      "español de España",
+      "…",
+      "English",
+      "Privacy Policy"
+    ],
+    "details": []
+  },
+  {
+    "name": "sample-cpanel",
+    "title": "cPanel Login",
+    "fields": [
+      {
+        "id": "user",
+        "name": "user",
+        "type": "text",
+        "label": "Username"
+      },
+      {
+        "id": "pass",
+        "name": "pass",
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "buttons": [
+      "Continue",
+      "Log in"
+    ],
+    "links": [
+      "cPanel Blog",
+      "X Close",
+      "العربية",
+      "čeština",
+      "dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "español",
+      "español latinoamericano",
+      "español de España",
+      "suomi",
+      "Filipino",
+      "français",
+      "עברית",
+      "magyar",
+      "Bahasa Indonesia",
+      "italiano",
+      "日本語",
+      "한국어",
+      "Bahasa Melayu",
+      "norsk bokmål",
+      "Nederlands",
+      "polski",
+      "português",
+      "português do Brasil",
+      "română",
+      "русский",
+      "svenska",
+      "ไทย",
+      "Türkçe",
+      "українська",
+      "Tiếng Việt",
+      "中文",
+      "中文（台湾）",
+      "Reset Password",
+      "العربية",
+      "čeština",
+      "dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "español",
+      "español latinoamericano",
+      "español de España",
+      "…",
+      "English",
+      "Privacy Policy"
+    ],
+    "details": []
+  },
+  {
+    "name": "native-admin",
+    "title": "Hosting Native | Bảng điều khiển",
+    "fields": [
+      {
+        "id": "_r_4_",
+        "name": "",
+        "type": "text",
+        "label": "Tên đăng nhập quản trị"
+      },
+      {
+        "id": "_r_5_",
+        "name": "",
+        "type": "password",
+        "label": "Mật khẩu quản trị"
+      },
+      {
+        "id": "_r_0_",
+        "name": "",
+        "type": "password",
+        "label": "Khóa API quản trị"
+      },
+      {
+        "id": "_r_2_",
+        "name": "",
+        "type": "password",
+        "label": "Mã đăng nhập một lần"
+      }
+    ],
+    "buttons": [
+      "Đăng nhập",
+      "Đăng nhập bằng API key",
+      "Đăng nhập bằng mã"
+    ],
+    "links": [],
+    "details": [
+      {
+        "label": "Đăng nhập bằng API key",
+        "open": false
+      },
+      {
+        "label": "Đăng nhập bằng mã một lần",
+        "open": false
+      }
+    ]
+  },
+  {
+    "name": "native-user",
+    "title": "Hosting Native | Bảng điều khiển",
+    "fields": [
+      {
+        "id": "_r_4_",
+        "name": "",
+        "type": "text",
+        "label": "Tên đăng nhập hosting"
+      },
+      {
+        "id": "_r_5_",
+        "name": "",
+        "type": "password",
+        "label": "Mật khẩu hosting"
+      },
+      {
+        "id": "_r_2_",
+        "name": "",
+        "type": "password",
+        "label": "Mã đăng nhập một lần"
+      }
+    ],
+    "buttons": [
+      "Đăng nhập",
+      "Đăng nhập bằng mã"
+    ],
+    "links": [],
+    "details": [
+      {
+        "label": "Đăng nhập bằng mã một lần",
+        "open": false
+      }
+    ]
+  }
+]

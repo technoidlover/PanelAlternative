@@ -1,0 +1,89 @@
+{
+  "recorded_at": "2026-12-13",
+  "native": {
+    "pass": true,
+    "checks": [
+      "API advertises extended native DNS types",
+      "create replay keeps the same operation",
+      "native BIND validation and SOA readback confirm ready",
+      "SRV priority weight port and target resolve on native port53",
+      "CAA critical flag tag and value resolve on native port53",
+      "legacy DNS record types remain readable",
+      "removing the required apex NS is rejected without native change",
+      "typed edit changes live SRV and CAA answers",
+      "stale version rejected after native edit",
+      "record deletion removes authoritative answers while preserving unrelated records",
+      "owned zone cleaned; no user zone or delegation modified"
+    ]
+  },
+  "public_browser": [
+    {
+      "pass": true,
+      "checks": [
+        "typed SRV and CAA create through public UI",
+        "invalid SRV port and CAA tag blocked",
+        "native version and record fields read back before success",
+        "desktop/mobile form without document overflow"
+      ]
+    },
+    {
+      "pass": true,
+      "checks": [
+        "public editor changes SRV owner TTL priority weight port and CAA flags tag value",
+        "native readback confirms edited typed records and serial2"
+      ]
+    },
+    {
+      "pass": true,
+      "checks": [
+        "record removal requires explicit confirmation with cancel",
+        "draft deletion does not publish before save",
+        "SRV and CAA removal verified after native completion preserving unrelated records",
+        "last apex NS removal blocked",
+        "owned zone cleaned after public verification"
+      ]
+    }
+  ],
+  "final_public_bundle": {
+    "pass": true,
+    "checks": [
+      "final public bundle contains SRV/CAA fields and corrected limitations",
+      "completed DNS history collapsed by default",
+      "removal confirmation focuses safe cancel action",
+      "final desktop/mobile without document overflow; preview draft discarded without publishing"
+    ]
+  },
+  "external_dns": [
+    {
+      "pass": true,
+      "phase": "created",
+      "checks": [
+        "udp SRV authoritative answer matches created UI state",
+        "udp CAA authoritative answer matches created UI state",
+        "tcp SRV authoritative answer matches created UI state",
+        "tcp CAA authoritative answer matches created UI state"
+      ]
+    },
+    {
+      "pass": true,
+      "phase": "edited",
+      "checks": [
+        "udp SRV authoritative answer matches edited UI state",
+        "udp CAA authoritative answer matches edited UI state",
+        "tcp SRV authoritative answer matches edited UI state",
+        "tcp CAA authoritative answer matches edited UI state"
+      ]
+    }
+  ],
+  "tests": {
+    "control_linux_postgresql_pass": 295,
+    "control_opt_in_skipped": 1,
+    "node_linux_root_pass": 221,
+    "node_default_skipped": 3,
+    "frontend_pass": 359,
+    "frontend_opt_in_skipped": 1,
+    "final_dns_focused_pass": 12
+  },
+  "full_dns_zone_manager_complete": false,
+  "full_whm_complete": false
+}

@@ -1,0 +1,178 @@
+{
+  "sources": [
+    "https://docs.cpanel.net/cpanel/",
+    "https://docs.cpanel.net/cpanel/domains/dynamic-dns/",
+    "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "https://docs.cpanel.net/cpanel/email/",
+    "https://docs.cpanel.net/cpanel/email/calendar-delegation/",
+    "https://docs.cpanel.net/cpanel/email/calendars-and-contacts-management/",
+    "https://docs.cpanel.net/cpanel/email/calendars-and-contacts-sharing/",
+    "https://docs.cpanel.net/cpanel/email/email-filters/",
+    "https://docs.cpanel.net/cpanel/email/email-routing/",
+    "https://docs.cpanel.net/cpanel/email/forwarders/",
+    "https://docs.cpanel.net/cpanel/email/global-email-filters/",
+    "https://docs.cpanel.net/cpanel/email/mailing-lists/",
+    "https://docs.cpanel.net/cpanel/files/backup-for-cpanel/",
+    "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "https://docs.cpanel.net/cpanel/files/web-disk/",
+    "https://docs.cpanel.net/cpanel/security/ssl-tls/",
+    "https://docs.cpanel.net/whm/",
+    "https://docs.cpanel.net/whm/account-functions/modify-an-account/",
+    "https://docs.cpanel.net/whm/backup/backup-restoration/",
+    "https://docs.cpanel.net/whm/packages/edit-a-package/",
+    "https://docs.cpanel.net/whm/resellers/edit-reseller-nameservers-and-privileges/",
+    "https://docs.cpanel.net/whm/server-configuration/tweak-settings/system/",
+    "https://docs.cpanel.net/whm/service-configuration/exim-configuration-manager/",
+    "https://docs.cpanel.net/whm/service-configuration/manage-service-ssl-certificates/",
+    "https://docs.cpanel.net/whm/transfers/transfer-tool/",
+    "https://docs.cpanel.net/whm/transfers/transfer-tool/select-what-to-transfer/"
+  ],
+  "gaps": [
+    {
+      "area": "File Manager và Web Disk",
+      "status": "catalog_additions_proposed",
+      "added_ids": [
+        "CP.FILES.FILE_MANAGER.BATCH_COPY_MOVE",
+        "CP.FILES.FILE_MANAGER.SET_ENCODING_DIALOG_POLICY",
+        "CP.FILES.FILE_MANAGER.ENFORCE_EDITOR_SELECTION_LIMITS",
+        "CP.FILES.WEB_DISK.CHANGE_DIRECTORY",
+        "CP.FILES.WEB_DISK.SET_ACCESS_MODE",
+        "CP.FILES.WEB_DISK.CHANGE_PASSWORD",
+        "CP.FILES.FILE_MANAGER.ENFORCE_UPLOAD_LIMITS"
+      ],
+      "note_vi": "Thiếu action tường minh trong baseline; bổ sung tiêu chí kiểm thử, chưa xác nhận triển khai hoặc chạy thử."
+    },
+    {
+      "area": "Email filter và forwarder",
+      "status": "catalog_additions_proposed",
+      "added_ids": [
+        "CP.EMAIL.FILTERS.EDIT",
+        "CP.EMAIL.FILTERS.REORDER",
+        "CP.EMAIL.GLOBAL_FILTERS.EDIT",
+        "CP.EMAIL.GLOBAL_FILTERS.REORDER",
+        "CP.EMAIL.FORWARDERS.DELETE_DOMAIN",
+        "CP.EMAIL.FORWARDERS.PIPE_PROGRAM",
+        "CP.EMAIL.FORWARDERS.DISCARD_WITH_ERROR"
+      ],
+      "note_vi": "Thiếu action tường minh trong baseline; bổ sung tiêu chí kiểm thử, chưa xác nhận triển khai hoặc chạy thử."
+    },
+    {
+      "area": "Calendar, chia sẻ và Mailman",
+      "status": "catalog_additions_proposed",
+      "added_ids": [
+        "CP.EMAIL.CALENDAR_COLLECTIONS.EDIT",
+        "CP.EMAIL.CALENDAR_SHARING.CHANGE_EDITING_RIGHTS",
+        "CP.EMAIL.CALENDAR_SHARING.REVOKE",
+        "CP.EMAIL.CALENDAR_DELEGATION.CHANGE_EDITING_RIGHTS",
+        "CP.EMAIL.CALENDAR_DELEGATION.REVOKE",
+        "CP.EMAIL.MAILING_LISTS.MANAGE",
+        "CP.EMAIL.MAILING_LISTS.CHANGE_PASSWORD"
+      ],
+      "note_vi": "Thiếu action tường minh trong baseline; bổ sung tiêu chí kiểm thử, chưa xác nhận triển khai hoặc chạy thử."
+    },
+    {
+      "area": "DNSSEC, DDNS và SSL",
+      "status": "catalog_additions_proposed",
+      "added_ids": [
+        "CP.DOMAINS.DNSSEC.IMPORT_KEY",
+        "CP.DOMAINS.DNSSEC.EXPORT_KEY",
+        "CP.DOMAINS.DNSSEC.SET_ACTIVE",
+        "CP.DOMAINS.DYNAMIC_DNS.RECREATE_URL",
+        "CP.DOMAINS.DYNAMIC_DNS.UPDATE_BY_WEBCALL",
+        "CP.SECURITY.SSL_TLS.UPLOAD_PRIVATE_KEY",
+        "CP.SECURITY.SSL_TLS.DELETE_STORED_RESOURCES",
+        "CP.SECURITY.SSL_TLS.SET_DEFAULT_KEY_TYPE"
+      ],
+      "note_vi": "Thiếu action tường minh trong baseline; bổ sung tiêu chí kiểm thử, chưa xác nhận triển khai hoặc chạy thử."
+    },
+    {
+      "area": "Backup, restore và dịch vụ",
+      "status": "catalog_additions_proposed",
+      "added_ids": [
+        "CP.FILES.BACKUP.DOWNLOAD_COMPLETED_FULL",
+        "CP.FILES.BACKUP.DOWNLOAD_ACCOUNT_SNAPSHOT",
+        "WHM.BACKUP.BACKUP_RESTORATION.SELECT_COMPONENTS",
+        "WHM.BACKUP.BACKUP_RESTORATION.SELECT_REMOTE_SOURCE",
+        "WHM.SERVICE_CONFIGURATION.EXIM_CONFIGURATION_MANAGER.SAVE_BACKUP_ON_SERVER"
+      ],
+      "note_vi": "Thiếu action tường minh trong baseline; bổ sung tiêu chí kiểm thử, chưa xác nhận triển khai hoặc chạy thử."
+    },
+    {
+      "area": "WHM reseller, package, account và transfer",
+      "status": "catalog_additions_proposed",
+      "added_ids": [
+        "WHM.PACKAGES.EDIT_A_PACKAGE.EDIT_EXTENSION_VALUES",
+        "WHM.PACKAGES.EDIT_A_PACKAGE.REMOVE_MISSING_EXTENSIONS",
+        "WHM.RESELLERS.EDIT_RESELLER_NAMESERVERS_AND_PRIVILEGES.ENHANCEMENT_ASSIGNMENT_LIMIT",
+        "WHM.RESELLERS.EDIT_RESELLER_NAMESERVERS_AND_PRIVILEGES.ENFORCE_ACL_BOUNDARY",
+        "WHM.ACCOUNT_FUNCTIONS.MODIFY_AN_ACCOUNT.MOVE_MAIL_NODE",
+        "WHM.TRANSFERS.TRANSFER_TOOL.RESOLVE_ACCOUNT_COLLISION",
+        "WHM.TRANSFERS.TRANSFER_TOOL.COPY_SERVICE_CONFIGURATIONS",
+        "WHM.TRANSFERS.TRANSFER_TOOL.COPY_PACKAGE_FEATURE_LIST"
+      ],
+      "note_vi": "Thiếu action tường minh trong baseline; bổ sung tiêu chí kiểm thử, chưa xác nhận triển khai hoặc chạy thử."
+    },
+    {
+      "area": "File Manager upload conflicts",
+      "status": "unresolved_documentation_detail",
+      "added_ids": [],
+      "source_urls": [
+        "https://docs.cpanel.net/cpanel/files/file-manager/"
+      ],
+      "note_vi": "Chưa tìm được mô tả chính thức đủ rõ về overwrite cùng tên, skip/cancel và kết quả từng tệp upload. Không tự suy ra hành vi để thêm row. Phải đối chiếu tài liệu chính thức bổ sung và mẫu được cấp quyền."
+    },
+    {
+      "area": "File Manager trash",
+      "status": "existing_actions_require_deeper_acceptance",
+      "existing_ids": [
+        "CP.FILES.FILE_MANAGER.TRASH",
+        "CP.FILES.FILE_MANAGER.RESTORE_TRASH",
+        "CP.FILES.FILE_MANAGER.DELETE_PERMANENTLY",
+        "CP.FILES.FILE_MANAGER.EMPTY_TRASH"
+      ],
+      "added_ids": [],
+      "note_vi": "Đã có action nên không thêm tên đồng nghĩa. Cần ma trận hủy xác nhận, khôi phục nhiều mục, xung đột tên tại đích và purge theo tuổi; chưa xác minh đầy đủ chi tiết các nhánh."
+    },
+    {
+      "area": "Email routing",
+      "status": "existing_action_requires_deeper_acceptance",
+      "existing_ids": [
+        "CP.EMAIL.ROUTING.SET_MODE"
+      ],
+      "added_ids": [],
+      "source_urls": [
+        "https://docs.cpanel.net/cpanel/email/email-routing/"
+      ],
+      "note_vi": "Automatic chỉ đọc MX trong zone local, không truy vấn DNS thật và không tự cập nhật sau khi đổi MX. Chạy lại Automatic là trường hợp kiểm thử SET_MODE hiện có, không tính action mới."
+    },
+    {
+      "area": "WHM services and account lifecycle",
+      "status": "existing_actions_require_deeper_acceptance",
+      "existing_ids": [
+        "WHM.SERVICE_CONFIGURATION.SERVICE_MANAGER.ENABLE",
+        "WHM.SERVICE_CONFIGURATION.SERVICE_MANAGER.MONITOR",
+        "WHM.SERVICE_CONFIGURATION.MANAGE_SERVICE_SSL_CERTIFICATES.INSTALL",
+        "WHM.ACCOUNT_FUNCTIONS.MODIFY_AN_ACCOUNT.PRIVILEGES"
+      ],
+      "added_ids": [],
+      "note_vi": "Các action đã có; tiêu chí tổng quát chưa chứng minh trạng thái daemon/monitor độc lập, TLS handshake đúng dịch vụ, rollback khi lỗi, hoặc các nhánh package conflict. Không nhân bản row chỉ để đổi tên acceptance."
+    },
+    {
+      "area": "Optional/licensed/vendor/legacy inventory",
+      "status": "scope_required_when_sample_supports",
+      "added_ids": [],
+      "note_vi": "Giữ các row tùy chọn/legacy/vendor đã có của baseline. Chưa có kiểm kê khả dụng theo mẫu và license cho mọi plugin; thiếu license hay feature disabled là blocked/not tested, không phải out-of-scope và không phải pass."
+    }
+  ],
+  "not_exhaustive_reasons": [
+    "Đối chiếu baseline 264 cPanel + 443 WHM = 707 row với hai index chính thức và các trang công cụ trọng điểm; đây là audit có giới hạn thời gian, không duyệt mọi trang con/pagination hay toàn bộ API.",
+    "Đề xuất 42 row riêng (31 cPanel, 11 WHM); giữ nguyên hai catalog gốc. Không gộp vào checklist/report và không coi số row là tỷ lệ parity.",
+    "Chỉ dùng docs.cpanel.net qua công cụ tìm kiếm/kết xuất trang chính thức; HTTP trực tiếp trả 403. Trang tài liệu hiện tại có thể khác version 138, OS, server profile, theme và feature flags của mẫu.",
+    "Các acceptance là yêu cầu kiểm thử do audit biên soạn; nhánh deny/isolated fixture là tiêu chí an toàn và phân quyền cần xác minh, không phải bằng chứng sản phẩm đã chạy hoặc tài liệu mô tả mọi lỗi.",
+    "Không chạy SSH, deploy, đổi cấu hình, gọi transfer, tạo backup, gửi email hoặc đọc credential; chỉ đọc catalog và tài liệu. Không có bằng chứng thực thi end-to-end.",
+    "Không tuyên bố đầy đủ mọi plugin, vendor, chức năng ứng dụng nhúng hoặc action tùy license. Các khoảng trống chưa đủ nguồn được ghi riêng thay vì thêm suy đoán.",
+    "Một số row baseline gộp nhiều chức năng, alias cũ và acceptance chung. Audit giữ nguyên chúng; cần rà lại độ hạt và ma trận input/postcondition/deny trước khi tuyên bố full parity."
+  ],
+  "legacy_policy_vi": "Legacy/renamed không bị loại tự động. Nếu mẫu hiện có cung cấp thì vẫn scope-required và phân loại optional_or_legacy với điều kiện phiên bản/plugin. Calendar Delegation được đổi tên/mở rộng thành Calendars and Contacts Sharing từ v120: không tính hai tên như hai năng lực trên cùng mẫu hiện hành; giữ bài kiểm tra giao diện cũ khi mẫu thật còn hỗ trợ. Không yêu cầu tính năng đã bị gỡ trên phiên bản mẫu chỉ vì còn trang archive.",
+  "third_party_policy_vi": "Tính năng vendor/licensed có trên mẫu vẫn scope-required; ghi điều kiện license, plugin, feature flag, ACL, OS và tài khoản dịch vụ. Không dùng thiếu license để đánh dấu đạt hoặc âm thầm loại. Nguồn audit chỉ là tài liệu cPanel chính thức, nên chỉ xác nhận các điểm tích hợp/hành động được mô tả; không suy ra toàn bộ WP Toolkit, Mailman, CloudLinux, Comet Backup hay plugin khác. Kiểm kê plugin riêng và tài liệu bổ sung cần thiết trước tuyên bố đầy đủ."
+}

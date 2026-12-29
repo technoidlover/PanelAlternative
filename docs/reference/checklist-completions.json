@@ -1,0 +1,196 @@
+{
+  "WHM.THE_WHM_INTERFACE.THE_WHM_INTERFACE.FAVORITES": {
+    "date": "2026-12-06",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/whm-database-verification.md"
+    ],
+    "note_vi": "Thêm/gỡ Favorites đúng công cụ, reload giữ preference, dữ liệu storage chỉ là ID; scoped identity không thấy công cụ ngoài quyền. Đã thử synthetic và public native. Chưa đóng toàn WHM Interface.",
+    "scope": "atomic action, not full tool parity"
+  },
+  "CP.DATABASES.MYSQL_USER.CHANGE_PASSWORD": {
+    "date": "2026-12-06",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/whm-database-verification.md"
+    ],
+    "note_vi": "Form user đổi mật khẩu với revision, xóa secret khỏi input, job được áp dụng. Native MariaDB xác nhận mật khẩu cũ bị từ chối và mật khẩu mới truy vấn được. Chưa có custom grants hoặc nhiều DB/user.",
+    "scope": "atomic action, not full tool parity"
+  },
+  "CP.DATABASES.MYSQL_USER.DELETE": {
+    "date": "2026-12-06",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/whm-database-verification.md"
+    ],
+    "note_vi": "User xác nhận đúng danh tính trước xóa. Native MariaDB user không còn xác thực được, dữ liệu DB giữ nguyên; quyền foreign ID bị từ chối. Chưa đóng toàn Manage My Databases.",
+    "scope": "atomic action, not full tool parity"
+  },
+  "CP.DATABASES.MYSQL.DELETE": {
+    "date": "2026-12-06",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/whm-database-verification.md"
+    ],
+    "note_vi": "User xác nhận đúng physical DB name; tên sai không cho gửi, có user đang gắn bị chặn. Native xóa đúng fixture, tài nguyên khác giữ nguyên; current account boundary vẫn áp dụng.",
+    "scope": "atomic action, not full tool parity"
+  },
+  "CP.FILES.FILE_MANAGER.SET_PERMISSIONS": {
+    "date": "2026-12-07",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/file-permissions-verification.md"
+    ],
+    "note_vi": "Nghiệm thu atomic rwx đơn mục 0000–0777: toolbar/cột mode thật, ma trận owner/group/world và ba ô octal theo dialog mẫu 11.138.0.37; user thao tác native file/directory, 0000 restore, owner/bytes giữ nguyên, version có mode, CSRF/ownership/scope/unsafe targets và conflict được kiểm. Chưa nghiệm thu toàn File Manager, recursion/ACL/chown hoặc special bits.",
+    "scope": "atomic rwx single-item permission action, not full File Manager UI parity"
+  },
+  "CP.ADVANCED.TRACK_DNS.LOOKUP": {
+    "date": "2026-12-07",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/dns-lookup-verification.md"
+    ],
+    "note_vi": "Tra cứu tên miền/IP/nameserver trả DNS thật; xác thực/account boundary/lifecycle/suspend, invalid input, negative và lỗi/cancel được kiểm. Đã đối chiếu Domain Lookup/Zone Information mẫu 138.0.37 và public Jupiter/Meridian desktop/mobile. Chỉ thao tác lookup, không Trace Route hoặc toàn bộ UI cPanel.",
+    "scope": "atomic Domain Lookup workflow; not Track DNS/Zone Editor or pixel/shell parity"
+  },
+  "CP.FILES.FILE_MANAGER.SHOW_HIDDEN": {
+    "date": "2026-12-07",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/file-hidden-verification.md"
+    ],
+    "note_vi": "Bật/tắt dotfile trong Settings áp dụng đúng list/tree, không đổi SHA các file native; Save/Cancel/Escape/storage/selection/dirty guard kiểm public Jupiter/Meridian. Chỉ nghiệm thu SHOW_HIDDEN theo acceptance của dòng, không toàn File Manager.",
+    "scope": "atomic UI visibility preference, not a security boundary or full Settings parity"
+  },
+  "CP.FILES.FILE_MANAGER.CREATE_FILE": {
+    "date": "2026-12-07",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/file-create-verification.md"
+    ],
+    "note_vi": "Tên hợp lệ tạo tệp rỗng đúng thư mục; trùng tên/cha không tồn tại/đường dẫn sai có thông báo, không ghi đè original file. Native bốn vùng, public hai theme/mobile, pending/dirty editor/hidden và timeout/no retry được kiểm. Đối chiếu dialog mẫu; chưa toàn UI parity.",
+    "scope": "atomic empty-file creation workflow; not full File Manager tool parity"
+  },
+  "CP.FILES.FILE_MANAGER.CREATE_DIRECTORY": {
+    "date": "2026-12-07",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/directory-create-verification.md"
+    ],
+    "note_vi": "Thư mục rỗng đúng vị trí, ngoài phạm vi bị chặn, không thay existing file/dir; native bốn vùng đúng mode theo vùng. Dialog name-parent/cancel/pending/errors, giữ draft, hai theme/mobile và tạo file trong folder mới đã kiểm. Nghiệm thu đúng thao tác, không toàn UI.",
+    "scope": "atomic directory creation within existing parent, not recursive parent creation or full tool parity"
+  },
+  "WHM.ACCOUNT_INFORMATION.LIST_ACCOUNTS.EXPORT": {
+    "date": "2026-12-07",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-01-verification.md"
+    ],
+    "note_vi": "Admin CSV theo bộ lọc đã submit, toàn bộ trang (27 fixture vượt page25), BOM/CRLF/formula guard/10.000 rows/8MiB; public download usertest đúng một hàng; quyền, bound key, cổng user và invalid query đã kiểm. Chỉ thao tác EXPORT, không toàn List Accounts.",
+    "scope": "atomic filtered CSV export; not all List Accounts UI/features"
+  },
+  "WHM.ACCOUNT_FUNCTIONS.UPGRADE_DOWNGRADE_AN_ACCOUNT.CHANGE": {
+    "date": "2026-12-08",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ],
+    "note_vi": "Trang chọn account/gói riêng, đối chiếu giới hạn, preflight, frozen idempotency, job đúng account succeeded và fresh readback. Native hạ 9MiB từ 12MiB dữ liệu trả503, xem/sửa/xóa còn dùng, trim tự hồi200; kernel quota và slice limits đúng. Chỉ assignment gói native hiện có, không suy đủ package settings/database/mail/bandwidth quotas.",
+    "scope": "atomic native action and dedicated UI workflow; full WHM/product parity remains separate"
+  },
+  "WHM.ACCOUNT_FUNCTIONS.MANAGE_ACCOUNT_SUSPENSION.UNSUSPEND": {
+    "date": "2026-12-08",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ],
+    "note_vi": "UI mở billing vẫn giữ admin, sau đó mở admin và đọc lại đủ; native từng lý do độc lập và website503/200 đúng. Kiểm thiếu quyền/admin scope, stale/cross-account job. Chỉ gỡ lý do khóa native, không đóng reseller ACL hoặc toàn Suspension tool.",
+    "scope": "atomic native action and dedicated UI workflow; full WHM/product parity remains separate"
+  },
+  "WHM.ACCOUNT_FUNCTIONS.TERMINATE_ACCOUNTS.DELETE": {
+    "date": "2026-12-08",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ],
+    "note_vi": "UI xác nhận đúng username, worker delete succeeded và fresh lifecycle deleted. Native home/UID/vhost/slice fixture được gỡ; browser fixture cleanup kiểm lại OS. Chỉ một account đúng phạm vi, không bulk/Keep DNS/giữ backup.",
+    "scope": "atomic native action and dedicated UI workflow; full WHM/product parity remains separate"
+  },
+  "WHM.PACKAGES.DELETE_A_PACKAGE.DELETE": {
+    "date": "2026-12-08",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ],
+    "note_vi": "Xóa catalog thật của gói chưa gán; selector/tên xác nhận/version/readback, scope/global/bound/user404/CSRF và replay đã kiểm. Chặn references kể cả deleted, last-active/FK, giữ immutable revisions/audit và tên reserved. Public503 retry cùng payload/key; commit rồi GET lỗi chỉ đọc lại, không lặp DELETE.",
+    "scope": "atomic native action and dedicated UI workflow; full WHM/product parity remains separate"
+  },
+  "WHM.ACCOUNT_FUNCTIONS.CREATE_A_NEW_ACCOUNT.CREATE": {
+    "date": "2026-12-08",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-03-verification.md"
+    ],
+    "note_vi": "Tạo account với domain/username/package và mật khẩu panel tùy chọn; transaction credential Argon2 revision1, HMAC replay, không secret trong Account/jobs/audit. Native provision/UID và login200; public initial-password +503 frozen retry/cleared inputs/context/navigation guards, cleanup OS/credential verified. Chỉ CREATE/provision/panel-login; các manual limits/DNS/mail/reseller/enhancement options và OS password vẫn có gate riêng.",
+    "scope": "atomic native account provisioning and initial panel login; not all Create Account options or OS password parity"
+  },
+  "WHM.ACCOUNT_FUNCTIONS.QUOTA_MODIFICATION.SET": {
+    "date": "2026-12-13",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-04-verification.md",
+      "docs/admin-batch-05-verification.md"
+    ],
+    "note_vi": "Quota riêng hữu hạn/Unlimited=0/reset package=null; public UI 9MiB→0→package, job và kernel readback, revision/CSRF/replay/role guards. Native tenant ghi vượt trần package khi Unlimited, inode vẫn có trần. Không suy đủ bulk quota/WHM shell parity.",
+    "scope": "verified atomic native operation; complete WHM context remains separately assessed"
+  },
+  "WHM.PACKAGES.FEATURE_MANAGER.CREATE": {
+    "date": "2026-12-13",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-04-verification.md",
+      "docs/admin-batch-05-verification.md"
+    ],
+    "note_vi": "Tạo feature list với sáu nhóm native, exact body/replay/audit, public form và native readback. Runtime không nằm trong flag để luôn mở. Chỉ atomic CREATE; toàn catalogue feature/default/disabled/provider vẫn mở ở EDIT và UI context.",
+    "scope": "verified atomic native operation; complete WHM context remains separately assessed"
+  },
+  "WHM.PACKAGES.FEATURE_MANAGER.DELETE": {
+    "date": "2026-12-13",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-04-verification.md",
+      "docs/admin-batch-05-verification.md"
+    ],
+    "note_vi": "Xóa feature list chưa gán, exact name/version, scope/CSRF/replay; assigned-list conflict được kiểm backend, public sai tên không cho gửi, native/public readback không còn list. Chỉ atomic DELETE, không tuyên bố toàn Feature Manager.",
+    "scope": "verified atomic native operation; complete WHM context remains separately assessed"
+  },
+  "WHM.DNS_FUNCTIONS.DNS_ZONE_MANAGER.DELETE": {
+    "date": "2026-12-13",
+    "ui_accepted": true,
+    "native_e2e_accepted": true,
+    "evidence_docs": [
+      "docs/admin-batch-06-verification.md",
+      "docs/admin-batch-05-verification.md"
+    ],
+    "note_vi": "Gỡ bản ghi có xác nhận/cancel rõ, bản nháp không đổi DNS trước khi lưu; native/public SRV+CAA removal và readback, giữ nguyên các bản ghi khác; gỡ NS bắt buộc bị chặn cả UI/API; global scope/CSRF/version/replay và cleanup đã kiểm. Chỉ atomic DELETE, không đóng toàn DNS Zone Manager hoặc toàn bộ loại RR.",
+    "scope": "record deletion in managed authoritative zones; broader DNS contexts remain partial"
+  }
+}

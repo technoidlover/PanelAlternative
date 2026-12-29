@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-07",
+  "actions": [
+    "CP.FILES.FILE_MANAGER.EDIT_TEXT"
+  ],
+  "scope": "UTF8 CodeMirror 6 editor; native existing write API, two themes, stylesheet nonce and failed-chunk fallback",
+  "functional_native_accepted": true,
+  "ui_functional_accepted": true,
+  "full_editor_parity_accepted": false,
+  "release_accepted": false,
+  "tests": {
+    "frontend_pass": 202,
+    "control_linux_postgresql_top_level_pass": 186,
+    "control_native_db_opt_in_skipped": 1,
+    "node_rerun": false,
+    "public_e2e_pass": true,
+    "public_csp_violations_final": [],
+    "fallback_native_pass": true,
+    "readonly_component_harness_pass": true
+  },
+  "evidence_docs": [
+    "docs/file-code-editor-verification.md",
+    "docs/opensource-integrations.md"
+  ],
+  "backup": "/opt/hosting-native/backups/code-editor-20261207T062728Z",
+  "assets": [
+    "index-csbw5JdM.js",
+    "CodeEditor-Ckqxj2Bv.js",
+    "CodeEditor-C-lbD4yS.css",
+    "index-BT7IxENy.css"
+  ],
+  "panel_sha256": "c9316693f6556bdeb73647cf68ada1db1511c539eb0507e6858ecfaa867ace52",
+  "hosting-agent_sha256": "04ad3fe0701560c6f7c1d49c07c624ed370e67ddf3a14149e5659ff03fce5ff0",
+  "schema_version": 3,
+  "native_fixture_cleaned": true,
+  "local_credential_cleanup": "blocked by automatic approval policy; three files retained under ignored .local; corresponding hosting deleted",
+  "license_notice": "web/public/assets/code-editor-LICENSE-21475ef96f05.txt"
+}

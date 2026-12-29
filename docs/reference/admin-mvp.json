@@ -1,0 +1,3459 @@
+{
+  "schema_version": 1,
+  "scope": "WHM admin MVP: basic-enabled MENU tools from static action mappings; not full implementation, acceptance, native verification or deployed availability.",
+  "sources": [
+    "web/src/utils/whm.ts",
+    "web/src/data/whm-tools.json"
+  ],
+  "normalization": "Remove ® and ™, then the trailing literal \" for WHM\", matching whmTools.",
+  "status_definitions": {
+    "enabled_readonly": "Có mapping tới màn hình đọc/list hệ thống, diagnostics, queue hoặc inventory/account list. Chỉ đếm lối vào đọc; màn hình có thể có thao tác riêng theo quyền, xem note.",
+    "enabled_partial": "Có mapping tới workflow khác với phạm vi giới hạn; không xác nhận toàn bộ chức năng WHM đã làm hoặc nghiệm thu.",
+    "not_available": "Không có action mapping khớp catalogue; placeholder vẫn chưa khả dụng, kể cả khi menu hiển thị cho admin."
+  },
+  "limitations": [
+    "Đếm từng entry catalogue, không đếm action duy nhất; nhiều menu có thể mở cùng một trang.",
+    "Enabled chỉ là có mapping UI; quyền scopes và global-admin còn được kiểm tra lúc chạy. Báo cáo không chạy native test, browser hoặc deploy.",
+    "enabled_readonly mô tả lối vào đọc tối thiểu, không bảo đảm toàn màn hình không có mutation: Process Manager có TERM/KILL với quyền riêng theo note.",
+    "Không sửa checklist parity, ledger nghiệm thu hoặc mẫu số 454 thao tác admin / 255 menu. Legacy và placeholder vẫn nằm trong mẫu số."
+  ],
+  "menu_tools_total": 255,
+  "basic_enabled_menu_tools": 46,
+  "status_counts": {
+    "enabled_readonly": 17,
+    "enabled_partial": 29,
+    "not_available": 209
+  },
+  "mapping_entries_total": 46,
+  "unused_mapping_labels": [
+    "Manage API Tokens",
+    "Server Time"
+  ],
+  "inspection_navigation": {
+    "catalogue_menu_entries": 7,
+    "in_page_sections": [
+      {
+        "kind": "network",
+        "title": "Networking Setup"
+      },
+      {
+        "kind": "time",
+        "title": "Server Time"
+      },
+      {
+        "kind": "software",
+        "title": "Installed Software"
+      },
+      {
+        "kind": "security",
+        "title": "Security Overview"
+      },
+      {
+        "kind": "certificates",
+        "title": "SSL/TLS Certificates"
+      }
+    ],
+    "time_access": "in_page_section_switch",
+    "counts_as_catalogue_entry": false,
+    "verification": "Navigation metadata for parent-owned UI integration; this generator does not verify UI behavior or deployed availability."
+  },
+  "groups": [
+    {
+      "group": "Account Functions",
+      "menu_tools_total": 20,
+      "enabled_readonly": 0,
+      "enabled_partial": 7,
+      "not_available": 13
+    },
+    {
+      "group": "Account Information",
+      "menu_tools_total": 6,
+      "enabled_readonly": 4,
+      "enabled_partial": 0,
+      "not_available": 2
+    },
+    {
+      "group": "Backup",
+      "menu_tools_total": 5,
+      "enabled_readonly": 0,
+      "enabled_partial": 3,
+      "not_available": 2
+    },
+    {
+      "group": "Clusters",
+      "menu_tools_total": 3,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 3
+    },
+    {
+      "group": "DNS Functions",
+      "menu_tools_total": 14,
+      "enabled_readonly": 0,
+      "enabled_partial": 3,
+      "not_available": 11
+    },
+    {
+      "group": "Database Services",
+      "menu_tools_total": 13,
+      "enabled_readonly": 0,
+      "enabled_partial": 3,
+      "not_available": 10
+    },
+    {
+      "group": "Development",
+      "menu_tools_total": 5,
+      "enabled_readonly": 0,
+      "enabled_partial": 2,
+      "not_available": 3
+    },
+    {
+      "group": "Email",
+      "menu_tools_total": 13,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 13
+    },
+    {
+      "group": "IP Functions",
+      "menu_tools_total": 9,
+      "enabled_readonly": 2,
+      "enabled_partial": 0,
+      "not_available": 7
+    },
+    {
+      "group": "Locales",
+      "menu_tools_total": 6,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 6
+    },
+    {
+      "group": "Market",
+      "menu_tools_total": 1,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 1
+    },
+    {
+      "group": "Multi Account Functions",
+      "menu_tools_total": 2,
+      "enabled_readonly": 0,
+      "enabled_partial": 1,
+      "not_available": 1
+    },
+    {
+      "group": "Networking Setup",
+      "menu_tools_total": 2,
+      "enabled_readonly": 1,
+      "enabled_partial": 0,
+      "not_available": 1
+    },
+    {
+      "group": "Packages",
+      "menu_tools_total": 4,
+      "enabled_readonly": 0,
+      "enabled_partial": 4,
+      "not_available": 0
+    },
+    {
+      "group": "Plugins",
+      "menu_tools_total": 4,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 4
+    },
+    {
+      "group": "Resellers",
+      "menu_tools_total": 9,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 9
+    },
+    {
+      "group": "Restart Services",
+      "menu_tools_total": 1,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 1
+    },
+    {
+      "group": "SQL Services (legacy)",
+      "menu_tools_total": 12,
+      "enabled_readonly": 0,
+      "enabled_partial": 2,
+      "not_available": 10
+    },
+    {
+      "group": "SSL/TLS",
+      "menu_tools_total": 7,
+      "enabled_readonly": 2,
+      "enabled_partial": 1,
+      "not_available": 4
+    },
+    {
+      "group": "Security Center",
+      "menu_tools_total": 20,
+      "enabled_readonly": 1,
+      "enabled_partial": 0,
+      "not_available": 19
+    },
+    {
+      "group": "Server Configuration",
+      "menu_tools_total": 33,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 33
+    },
+    {
+      "group": "Server Contacts",
+      "menu_tools_total": 2,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 2
+    },
+    {
+      "group": "Server Status",
+      "menu_tools_total": 5,
+      "enabled_readonly": 3,
+      "enabled_partial": 0,
+      "not_available": 2
+    },
+    {
+      "group": "Service Configuration",
+      "menu_tools_total": 19,
+      "enabled_readonly": 0,
+      "enabled_partial": 1,
+      "not_available": 18
+    },
+    {
+      "group": "Software",
+      "menu_tools_total": 15,
+      "enabled_readonly": 1,
+      "enabled_partial": 1,
+      "not_available": 13
+    },
+    {
+      "group": "Support",
+      "menu_tools_total": 3,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 3
+    },
+    {
+      "group": "System Health",
+      "menu_tools_total": 4,
+      "enabled_readonly": 3,
+      "enabled_partial": 0,
+      "not_available": 1
+    },
+    {
+      "group": "System Reboot",
+      "menu_tools_total": 1,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 1
+    },
+    {
+      "group": "The WHM Interface",
+      "menu_tools_total": 2,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 2
+    },
+    {
+      "group": "Themes",
+      "menu_tools_total": 1,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 1
+    },
+    {
+      "group": "Transfers",
+      "menu_tools_total": 6,
+      "enabled_readonly": 0,
+      "enabled_partial": 0,
+      "not_available": 6
+    },
+    {
+      "group": "cPanel",
+      "menu_tools_total": 8,
+      "enabled_readonly": 0,
+      "enabled_partial": 1,
+      "not_available": 7
+    }
+  ],
+  "items": [
+    {
+      "id": "Account Information|List Accounts",
+      "group": "Account Information",
+      "label": "List Accounts",
+      "source": "https://docs.cpanel.net/whm/account-information/list-accounts/",
+      "legacy": false,
+      "normalized_label": "List Accounts",
+      "status": "enabled_readonly",
+      "action": "accounts",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Danh sách, tìm kiếm và phân trang tài khoản hosting."
+    },
+    {
+      "id": "Account Information|List Parked Domains",
+      "group": "Account Information",
+      "label": "List Parked Domains",
+      "source": "https://docs.cpanel.net/whm/account-information/list-parked-domains/",
+      "legacy": false,
+      "normalized_label": "List Parked Domains",
+      "status": "enabled_readonly",
+      "action": "inventory-aliases",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Danh sách domain alias đã lưu, lọc và mở tài khoản sở hữu."
+    },
+    {
+      "id": "Account Information|List Subdomains",
+      "group": "Account Information",
+      "label": "List Subdomains",
+      "source": "https://docs.cpanel.net/whm/account-information/list-subdomains/",
+      "legacy": false,
+      "normalized_label": "List Subdomains",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Information|List Suspended Accounts",
+      "group": "Account Information",
+      "label": "List Suspended Accounts",
+      "source": "https://docs.cpanel.net/whm/account-information/list-suspended-accounts/",
+      "legacy": false,
+      "normalized_label": "List Suspended Accounts",
+      "status": "enabled_readonly",
+      "action": "suspended",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Lọc các tài khoản có lý do tạm khóa."
+    },
+    {
+      "id": "Account Information|Show Accounts Over Quota",
+      "group": "Account Information",
+      "label": "Show Accounts Over Quota",
+      "source": "https://docs.cpanel.net/whm/account-information/show-accounts-over-quota/",
+      "legacy": false,
+      "normalized_label": "Show Accounts Over Quota",
+      "status": "enabled_readonly",
+      "action": "inventory-over-quota",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Đối chiếu mẫu sử dụng quota thực tế gần nhất; không thay thế phép đọc quota trực tiếp."
+    },
+    {
+      "id": "Account Information|View Bandwidth Usage",
+      "group": "Account Information",
+      "label": "View Bandwidth Usage",
+      "source": "https://docs.cpanel.net/whm/account-information/view-bandwidth-usage/",
+      "legacy": false,
+      "normalized_label": "View Bandwidth Usage",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Change Site's IP Address",
+      "group": "Account Functions",
+      "label": "Change Site's IP Address",
+      "source": "https://docs.cpanel.net/whm/account-functions/change-site-ip-address/",
+      "legacy": false,
+      "normalized_label": "Change Site's IP Address",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Create a New Account",
+      "group": "Account Functions",
+      "label": "Create a New Account",
+      "source": "https://docs.cpanel.net/whm/account-functions/create-a-new-account/",
+      "legacy": false,
+      "normalized_label": "Create a New Account",
+      "status": "enabled_partial",
+      "action": "create",
+      "scopes": [
+        "hosting.read",
+        "hosting.create"
+      ],
+      "note": "Tạo tài khoản, tên miền chính và gói hosting."
+    },
+    {
+      "id": "Account Functions|Email All Users",
+      "group": "Account Functions",
+      "label": "Email All Users",
+      "source": "https://docs.cpanel.net/whm/account-functions/email-all-users/",
+      "legacy": false,
+      "normalized_label": "Email All Users",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Force Password Change",
+      "group": "Account Functions",
+      "label": "Force Password Change",
+      "source": "https://docs.cpanel.net/whm/account-functions/force-password-change/",
+      "legacy": false,
+      "normalized_label": "Force Password Change",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Limit Bandwidth Usage",
+      "group": "Account Functions",
+      "label": "Limit Bandwidth Usage",
+      "source": "https://docs.cpanel.net/whm/account-functions/limit-bandwidth-usage/",
+      "legacy": false,
+      "normalized_label": "Limit Bandwidth Usage",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Manage Account Suspension",
+      "group": "Account Functions",
+      "label": "Manage Account Suspension",
+      "source": "https://docs.cpanel.net/whm/account-functions/manage-account-suspension/",
+      "legacy": false,
+      "normalized_label": "Manage Account Suspension",
+      "status": "enabled_partial",
+      "action": "suspension",
+      "scopes": [
+        "hosting.read",
+        "hosting.suspend"
+      ],
+      "note": "Công cụ riêng: chọn tài khoản, quản lý khóa thanh toán/quản trị và kiểm tra job; chưa có reseller."
+    },
+    {
+      "id": "Account Functions|Manage Demo Mode",
+      "group": "Account Functions",
+      "label": "Manage Demo Mode",
+      "source": "https://docs.cpanel.net/whm/account-functions/manage-demo-mode/",
+      "legacy": false,
+      "normalized_label": "Manage Demo Mode",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Manage Shell Access",
+      "group": "Account Functions",
+      "label": "Manage Shell Access",
+      "source": "https://docs.cpanel.net/whm/account-functions/manage-shell-access/",
+      "legacy": false,
+      "normalized_label": "Manage Shell Access",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Modify an Account",
+      "group": "Account Functions",
+      "label": "Modify an Account",
+      "source": "https://docs.cpanel.net/whm/account-functions/modify-an-account/",
+      "legacy": false,
+      "normalized_label": "Modify an Account",
+      "status": "enabled_partial",
+      "action": "settings-contact",
+      "scopes": [
+        "hosting.read",
+        "hosting.modify"
+      ],
+      "note": "Workspace contact/quota/password panel với quyền riêng từng tab; mỗi tab chọn hosting lại. Chưa đổi username/hostname/mail node hoặc mật khẩu OS."
+    },
+    {
+      "id": "Account Functions|Password Modification",
+      "group": "Account Functions",
+      "label": "Password Modification",
+      "source": "https://docs.cpanel.net/whm/account-functions/password-modification/",
+      "legacy": false,
+      "normalized_label": "Password Modification",
+      "status": "enabled_partial",
+      "action": "settings-password",
+      "scopes": [
+        "hosting.read",
+        "hosting.panel_passwords"
+      ],
+      "note": "Công cụ riêng quản lý mật khẩu đăng nhập panel. Chưa đồng bộ mật khẩu OS/SFTP."
+    },
+    {
+      "id": "Account Functions|Quota Modification",
+      "group": "Account Functions",
+      "label": "Quota Modification",
+      "source": "https://docs.cpanel.net/whm/account-functions/quota-modification/",
+      "legacy": false,
+      "normalized_label": "Quota Modification",
+      "status": "enabled_partial",
+      "action": "settings-quota",
+      "scopes": [
+        "hosting.read",
+        "hosting.quota"
+      ],
+      "note": "Quota đĩa riêng từng hosting, không sửa package. Kiểm job áp dụng và có thể đặt lại theo package; đổi gói xóa override."
+    },
+    {
+      "id": "Account Functions|Raw Apache Log Download",
+      "group": "Account Functions",
+      "label": "Raw Apache Log Download",
+      "source": "https://docs.cpanel.net/whm/account-functions/raw-apache-log-download/",
+      "legacy": false,
+      "normalized_label": "Raw Apache Log Download",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Raw FTP Log Download",
+      "group": "Account Functions",
+      "label": "Raw FTP Log Download",
+      "source": "https://docs.cpanel.net/whm/account-functions/raw-ftp-log-download/",
+      "legacy": false,
+      "normalized_label": "Raw FTP Log Download",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Raw NGINX Log Download",
+      "group": "Account Functions",
+      "label": "Raw NGINX Log Download",
+      "source": "https://docs.cpanel.net/whm/account-functions/raw-nginx-log-download/",
+      "legacy": true,
+      "normalized_label": "Raw NGINX Log Download",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Account Functions|Rearrange an Account",
+      "group": "Account Functions",
+      "label": "Rearrange an Account",
+      "source": "https://docs.cpanel.net/whm/account-functions/rearrange-an-account/",
+      "legacy": false,
+      "normalized_label": "Rearrange an Account",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Reset Account Bandwidth Limit",
+      "group": "Account Functions",
+      "label": "Reset Account Bandwidth Limit",
+      "source": "https://docs.cpanel.net/whm/account-functions/reset-account-bandwidth-limit/",
+      "legacy": false,
+      "normalized_label": "Reset Account Bandwidth Limit",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Skeleton Directory",
+      "group": "Account Functions",
+      "label": "Skeleton Directory",
+      "source": "https://docs.cpanel.net/whm/account-functions/skeleton-directory/",
+      "legacy": true,
+      "normalized_label": "Skeleton Directory",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Account Functions|Terminate Accounts",
+      "group": "Account Functions",
+      "label": "Terminate Accounts",
+      "source": "https://docs.cpanel.net/whm/account-functions/terminate-accounts/",
+      "legacy": false,
+      "normalized_label": "Terminate Accounts",
+      "status": "enabled_partial",
+      "action": "terminate",
+      "scopes": [
+        "hosting.read",
+        "hosting.delete"
+      ],
+      "note": "Công cụ riêng: xác nhận đúng username rồi kiểm tra xóa native; chưa có giữ DNS."
+    },
+    {
+      "id": "Account Functions|Unsuspend Bandwidth Exceeders",
+      "group": "Account Functions",
+      "label": "Unsuspend Bandwidth Exceeders",
+      "source": "https://docs.cpanel.net/whm/account-functions/unsuspend-bandwidth-exceeders/",
+      "legacy": false,
+      "normalized_label": "Unsuspend Bandwidth Exceeders",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Account Functions|Upgrade/Downgrade an Account",
+      "group": "Account Functions",
+      "label": "Upgrade/Downgrade an Account",
+      "source": "https://docs.cpanel.net/whm/account-functions/upgrade-downgrade-an-account/",
+      "legacy": false,
+      "normalized_label": "Upgrade/Downgrade an Account",
+      "status": "enabled_partial",
+      "action": "change-plan",
+      "scopes": [
+        "hosting.read",
+        "plans.read",
+        "hosting.change_plan"
+      ],
+      "note": "Công cụ riêng: chọn tài khoản/gói, so sánh hạn mức và kiểm tra job áp dụng; giữ các lý do khóa khác."
+    },
+    {
+      "id": "DNS Functions|Add a DNS Zone",
+      "group": "DNS Functions",
+      "label": "Add a DNS Zone",
+      "source": "https://docs.cpanel.net/whm/dns-functions/add-a-dns-zone/",
+      "legacy": false,
+      "normalized_label": "Add a DNS Zone",
+      "status": "enabled_partial",
+      "action": "dns",
+      "scopes": [
+        "dns.read",
+        "dns.manage"
+      ],
+      "note": "Tạo zone BIND9 qua tác vụ native và đọc SOA thực tế."
+    },
+    {
+      "id": "DNS Functions|Add an A Entry for Your Hostname",
+      "group": "DNS Functions",
+      "label": "Add an A Entry for Your Hostname",
+      "source": "https://docs.cpanel.net/whm/dns-functions/add-an-a-entry-for-your-hostname/",
+      "legacy": false,
+      "normalized_label": "Add an A Entry for Your Hostname",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Delete a DNS Zone",
+      "group": "DNS Functions",
+      "label": "Delete a DNS Zone",
+      "source": "https://docs.cpanel.net/whm/dns-functions/delete-a-dns-zone/",
+      "legacy": false,
+      "normalized_label": "Delete a DNS Zone",
+      "status": "enabled_partial",
+      "action": "dns",
+      "scopes": [
+        "dns.read",
+        "dns.manage"
+      ],
+      "note": "Xóa zone được quản lý với version và xác nhận đúng tên; zone khác không bị sửa."
+    },
+    {
+      "id": "DNS Functions|DNS Zone Manager",
+      "group": "DNS Functions",
+      "label": "DNS Zone Manager",
+      "source": "https://docs.cpanel.net/whm/dns-functions/dns-zone-manager/",
+      "legacy": false,
+      "normalized_label": "DNS Zone Manager",
+      "status": "enabled_partial",
+      "action": "dns",
+      "scopes": [
+        "dns.read"
+      ],
+      "note": "Quản lý zone BIND9 native và bản ghi A, AAAA, CNAME, MX, NS, TXT, SRV, CAA; chưa có DNSSEC/cluster."
+    },
+    {
+      "id": "DNS Functions|Edit Zone Templates",
+      "group": "DNS Functions",
+      "label": "Edit Zone Templates",
+      "source": "https://docs.cpanel.net/whm/dns-functions/edit-zone-templates/",
+      "legacy": false,
+      "normalized_label": "Edit Zone Templates",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Email DNS Record Manager",
+      "group": "DNS Functions",
+      "label": "Email DNS Record Manager",
+      "source": "https://docs.cpanel.net/whm/dns-functions/email-dns-record-manager/",
+      "legacy": false,
+      "normalized_label": "Email DNS Record Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Email Routing Configuration",
+      "group": "DNS Functions",
+      "label": "Email Routing Configuration",
+      "source": "https://docs.cpanel.net/whm/dns-functions/email-routing-configuration/",
+      "legacy": false,
+      "normalized_label": "Email Routing Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Enable DKIM/SPF Globally",
+      "group": "DNS Functions",
+      "label": "Enable DKIM/SPF Globally",
+      "source": "https://docs.cpanel.net/whm/dns-functions/enable-dkim-spf-globally/",
+      "legacy": false,
+      "normalized_label": "Enable DKIM/SPF Globally",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Nameserver Record Report",
+      "group": "DNS Functions",
+      "label": "Nameserver Record Report",
+      "source": "https://docs.cpanel.net/whm/dns-functions/nameserver-record-report/",
+      "legacy": false,
+      "normalized_label": "Nameserver Record Report",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Park a Domain",
+      "group": "DNS Functions",
+      "label": "Park a Domain",
+      "source": "https://docs.cpanel.net/whm/dns-functions/park-a-domain/",
+      "legacy": false,
+      "normalized_label": "Park a Domain",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Perform a DNS Cleanup",
+      "group": "DNS Functions",
+      "label": "Perform a DNS Cleanup",
+      "source": "https://docs.cpanel.net/whm/dns-functions/perform-a-dns-cleanup/",
+      "legacy": false,
+      "normalized_label": "Perform a DNS Cleanup",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Set Zone Time to Live (TTL)",
+      "group": "DNS Functions",
+      "label": "Set Zone Time to Live (TTL)",
+      "source": "https://docs.cpanel.net/whm/dns-functions/set-zone-time-to-live/",
+      "legacy": false,
+      "normalized_label": "Set Zone Time to Live (TTL)",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Setup/Edit Domain Forwarding",
+      "group": "DNS Functions",
+      "label": "Setup/Edit Domain Forwarding",
+      "source": "https://docs.cpanel.net/whm/dns-functions/setup-edit-domain-forwarding/",
+      "legacy": false,
+      "normalized_label": "Setup/Edit Domain Forwarding",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "DNS Functions|Synchronize DNS Records",
+      "group": "DNS Functions",
+      "label": "Synchronize DNS Records",
+      "source": "https://docs.cpanel.net/whm/dns-functions/synchronize-dns-records/",
+      "legacy": false,
+      "normalized_label": "Synchronize DNS Records",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "System Health|Background Process Killer",
+      "group": "System Health",
+      "label": "Background Process Killer",
+      "source": "https://docs.cpanel.net/whm/system-health/background-process-killer/",
+      "legacy": false,
+      "normalized_label": "Background Process Killer",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "System Health|Process Manager",
+      "group": "System Health",
+      "label": "Process Manager",
+      "source": "https://docs.cpanel.net/whm/system-health/process-manager/",
+      "legacy": false,
+      "normalized_label": "Process Manager",
+      "status": "enabled_readonly",
+      "action": "processes",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Xem cây tiến trình và gửi TERM/KILL cho hosting được quản lý với quyền riêng; chưa trace hoặc quản lý tiến trình hệ thống."
+    },
+    {
+      "id": "System Health|Show Current Disk Usage",
+      "group": "System Health",
+      "label": "Show Current Disk Usage",
+      "source": "https://docs.cpanel.net/whm/system-health/show-current-disk-usage/",
+      "legacy": false,
+      "normalized_label": "Show Current Disk Usage",
+      "status": "enabled_readonly",
+      "action": "disks",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Phân vùng, dung lượng và bộ đếm I/O trên máy chủ; không thay thống kê quota từng tenant."
+    },
+    {
+      "id": "System Health|Show Current Running Processes",
+      "group": "System Health",
+      "label": "Show Current Running Processes",
+      "source": "https://docs.cpanel.net/whm/system-health/show-current-running-processes/",
+      "legacy": false,
+      "normalized_label": "Show Current Running Processes",
+      "status": "enabled_readonly",
+      "action": "processes",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Danh sách tiến trình, PID/PPID, user, bộ nhớ và thời gian CPU; không hiển thị môi trường hoặc bí mật dòng lệnh."
+    },
+    {
+      "id": "Server Configuration|Basic WebHost Manager Setup",
+      "group": "Server Configuration",
+      "label": "Basic WebHost Manager Setup",
+      "source": "https://docs.cpanel.net/whm/server-configuration/basic-webhost-manager-setup/",
+      "legacy": false,
+      "normalized_label": "Basic WebHost Manager Setup",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Change Root Password",
+      "group": "Server Configuration",
+      "label": "Change Root Password",
+      "source": "https://docs.cpanel.net/whm/server-configuration/change-root-password/",
+      "legacy": false,
+      "normalized_label": "Change Root Password",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|CloudLinux Manager",
+      "group": "Server Configuration",
+      "label": "CloudLinux Manager",
+      "source": "https://docs.cpanel.net/whm/server-configuration/cloudlinux-manager/",
+      "legacy": true,
+      "normalized_label": "CloudLinux Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Server Configuration|Configure cPanel Analytics",
+      "group": "Server Configuration",
+      "label": "Configure cPanel Analytics",
+      "source": "https://docs.cpanel.net/whm/server-configuration/configure-cpanel-analytics/",
+      "legacy": false,
+      "normalized_label": "Configure cPanel Analytics",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Configure cPanel Cron Jobs",
+      "group": "Server Configuration",
+      "label": "Configure cPanel Cron Jobs",
+      "source": "https://docs.cpanel.net/whm/server-configuration/configure-cpanel-cron-jobs/",
+      "legacy": false,
+      "normalized_label": "Configure cPanel Cron Jobs",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Enable Quotas on a Virtuozzo VPS",
+      "group": "Server Configuration",
+      "label": "Enable Quotas on a Virtuozzo VPS",
+      "source": "https://docs.cpanel.net/whm/server-configuration/enable-quotas-on-a-virtuozzo-vps/",
+      "legacy": true,
+      "normalized_label": "Enable Quotas on a Virtuozzo VPS",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Server Configuration|Initial Quota Setup",
+      "group": "Server Configuration",
+      "label": "Initial Quota Setup",
+      "source": "https://docs.cpanel.net/whm/server-configuration/initial-quota-setup/",
+      "legacy": false,
+      "normalized_label": "Initial Quota Setup",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Link Server Nodes",
+      "group": "Server Configuration",
+      "label": "Link Server Nodes",
+      "source": "https://docs.cpanel.net/whm/server-configuration/link-server-nodes/",
+      "legacy": true,
+      "normalized_label": "Link Server Nodes",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Server Configuration|Server Profile",
+      "group": "Server Configuration",
+      "label": "Server Profile",
+      "source": "https://docs.cpanel.net/whm/server-configuration/server-profile/",
+      "legacy": true,
+      "normalized_label": "Server Profile",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Server Configuration|Statistics Software Configuration",
+      "group": "Server Configuration",
+      "label": "Statistics Software Configuration",
+      "source": "https://docs.cpanel.net/whm/server-configuration/statistics-software-configuration/",
+      "legacy": false,
+      "normalized_label": "Statistics Software Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Terminal in WHM",
+      "group": "Server Configuration",
+      "label": "Terminal in WHM",
+      "source": "https://docs.cpanel.net/whm/server-configuration/terminal-in-whm/",
+      "legacy": false,
+      "normalized_label": "Terminal in WHM",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|The WHM Marketplace",
+      "group": "Server Configuration",
+      "label": "The WHM Marketplace",
+      "source": "https://docs.cpanel.net/whm/server-configuration/whm-marketplace/",
+      "legacy": true,
+      "normalized_label": "The WHM Marketplace",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings",
+      "group": "Server Configuration",
+      "label": "Tweak Settings",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Update Preferences",
+      "group": "Server Configuration",
+      "label": "Update Preferences",
+      "source": "https://docs.cpanel.net/whm/server-configuration/update-preferences/",
+      "legacy": false,
+      "normalized_label": "Update Preferences",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Email Deliverability in WHM",
+      "group": "Email",
+      "label": "Email Deliverability in WHM",
+      "source": "https://docs.cpanel.net/whm/email/email-deliverability-in-whm/",
+      "legacy": false,
+      "normalized_label": "Email Deliverability in WHM",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Filter Incoming Emails by Country",
+      "group": "Email",
+      "label": "Filter Incoming Emails by Country",
+      "source": "https://docs.cpanel.net/whm/email/filter-incoming-emails-by-country/",
+      "legacy": false,
+      "normalized_label": "Filter Incoming Emails by Country",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Filter Incoming Emails by Domain",
+      "group": "Email",
+      "label": "Filter Incoming Emails by Domain",
+      "source": "https://docs.cpanel.net/whm/email/filter-incoming-emails-by-domain/",
+      "legacy": false,
+      "normalized_label": "Filter Incoming Emails by Domain",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Greylisting",
+      "group": "Email",
+      "label": "Greylisting",
+      "source": "https://docs.cpanel.net/whm/email/greylisting/",
+      "legacy": false,
+      "normalized_label": "Greylisting",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Mail Delivery Reports",
+      "group": "Email",
+      "label": "Mail Delivery Reports",
+      "source": "https://docs.cpanel.net/whm/email/mail-delivery-reports/",
+      "legacy": false,
+      "normalized_label": "Mail Delivery Reports",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Mail Queue Manager",
+      "group": "Email",
+      "label": "Mail Queue Manager",
+      "source": "https://docs.cpanel.net/whm/email/mail-queue-manager/",
+      "legacy": false,
+      "normalized_label": "Mail Queue Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Mail Troubleshooter",
+      "group": "Email",
+      "label": "Mail Troubleshooter",
+      "source": "https://docs.cpanel.net/whm/email/mail-troubleshooter/",
+      "legacy": false,
+      "normalized_label": "Mail Troubleshooter",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Mailbox Conversion",
+      "group": "Email",
+      "label": "Mailbox Conversion",
+      "source": "https://docs.cpanel.net/whm/email/mailbox-conversion/",
+      "legacy": false,
+      "normalized_label": "Mailbox Conversion",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Repair Mailbox Permissions",
+      "group": "Email",
+      "label": "Repair Mailbox Permissions",
+      "source": "https://docs.cpanel.net/whm/email/repair-mailbox-permissions/",
+      "legacy": false,
+      "normalized_label": "Repair Mailbox Permissions",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|Spamd Startup Configuration",
+      "group": "Email",
+      "label": "Spamd Startup Configuration",
+      "source": "https://docs.cpanel.net/whm/email/spamd-startup-configuration/",
+      "legacy": false,
+      "normalized_label": "Spamd Startup Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|View Mail Statistics Summary",
+      "group": "Email",
+      "label": "View Mail Statistics Summary",
+      "source": "https://docs.cpanel.net/whm/email/view-mail-statistics-summary/",
+      "legacy": false,
+      "normalized_label": "View Mail Statistics Summary",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|View Relayers",
+      "group": "Email",
+      "label": "View Relayers",
+      "source": "https://docs.cpanel.net/whm/email/view-relayers/",
+      "legacy": false,
+      "normalized_label": "View Relayers",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Email|View Sent Summary",
+      "group": "Email",
+      "label": "View Sent Summary",
+      "source": "https://docs.cpanel.net/whm/email/view-sent-summary/",
+      "legacy": false,
+      "normalized_label": "View Sent Summary",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "The WHM Interface|Getting Started in WHM",
+      "group": "The WHM Interface",
+      "label": "Getting Started in WHM",
+      "source": "https://docs.cpanel.net/whm/the-whm-interface/getting-started/",
+      "legacy": false,
+      "normalized_label": "Getting Started in WHM",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "The WHM Interface|The WHM Interface",
+      "group": "The WHM Interface",
+      "label": "The WHM Interface",
+      "source": "https://docs.cpanel.net/whm/the-whm-interface/the-whm-interface/",
+      "legacy": false,
+      "normalized_label": "The WHM Interface",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Backup|Backup Configuration",
+      "group": "Backup",
+      "label": "Backup Configuration",
+      "source": "https://docs.cpanel.net/whm/backup/backup-configuration/",
+      "legacy": false,
+      "normalized_label": "Backup Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Backup|Backup Restoration",
+      "group": "Backup",
+      "label": "Backup Restoration",
+      "source": "https://docs.cpanel.net/whm/backup/backup-restoration/",
+      "legacy": false,
+      "normalized_label": "Backup Restoration",
+      "status": "enabled_partial",
+      "action": "file-backups",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Backup tệp theo vùng và khôi phục vào private mới; chưa database/mail/full-account restore hoặc ghi đè."
+    },
+    {
+      "id": "Backup|Backup System Migration",
+      "group": "Backup",
+      "label": "Backup System Migration",
+      "source": "https://docs.cpanel.net/whm/backup/backup-system-migration/",
+      "legacy": true,
+      "normalized_label": "Backup System Migration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Backup|Backup User Selection",
+      "group": "Backup",
+      "label": "Backup User Selection",
+      "source": "https://docs.cpanel.net/whm/backup/backup-user-selection/",
+      "legacy": false,
+      "normalized_label": "Backup User Selection",
+      "status": "enabled_partial",
+      "action": "backup-run",
+      "scopes": [
+        "hosting.read",
+        "backups.manage",
+        "hosting.database_backups"
+      ],
+      "note": "Chọn một hosting rồi sao lưu tuần tự ba vùng tệp và database; có biên bản từng bước, chưa lịch hoặc full-account backup."
+    },
+    {
+      "id": "Backup|File and Directory Restoration for WHM",
+      "group": "Backup",
+      "label": "File and Directory Restoration for WHM",
+      "source": "https://docs.cpanel.net/whm/backup/file-and-directory-restoration-for-whm/",
+      "legacy": false,
+      "normalized_label": "File and Directory Restoration",
+      "status": "enabled_partial",
+      "action": "file-backups",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Chọn hosting và ZIP backup tệp native để khôi phục vào private/recovered; không ghi đè dữ liệu gốc."
+    },
+    {
+      "id": "Clusters|Configuration Cluster",
+      "group": "Clusters",
+      "label": "Configuration Cluster",
+      "source": "https://docs.cpanel.net/whm/clusters/configuration-cluster/",
+      "legacy": false,
+      "normalized_label": "Configuration Cluster",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Clusters|DNS Cluster",
+      "group": "Clusters",
+      "label": "DNS Cluster",
+      "source": "https://docs.cpanel.net/whm/clusters/dns-cluster/",
+      "legacy": false,
+      "normalized_label": "DNS Cluster",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Clusters|Remote Access Key",
+      "group": "Clusters",
+      "label": "Remote Access Key",
+      "source": "https://docs.cpanel.net/whm/clusters/remote-access-key/",
+      "legacy": true,
+      "normalized_label": "Remote Access Key",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "cPanel|Change Log",
+      "group": "cPanel",
+      "label": "Change Log",
+      "source": "https://docs.cpanel.net/whm/cpanel/change-log/",
+      "legacy": false,
+      "normalized_label": "Change Log",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "cPanel|Customization",
+      "group": "cPanel",
+      "label": "Customization",
+      "source": "https://docs.cpanel.net/whm/cpanel/customization/",
+      "legacy": false,
+      "normalized_label": "Customization",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "cPanel|Install cPAddons Site Software",
+      "group": "cPanel",
+      "label": "Install cPAddons Site Software",
+      "source": "https://docs.cpanel.net/whm/cpanel/install-cpaddons-site-software/",
+      "legacy": false,
+      "normalized_label": "Install cPAddons Site Software",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "cPanel|Manage cPAddons Site Software",
+      "group": "cPanel",
+      "label": "Manage cPAddons Site Software",
+      "source": "https://docs.cpanel.net/whm/cpanel/manage-cpaddons-site-software/",
+      "legacy": true,
+      "normalized_label": "Manage cPAddons Site Software",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "cPanel|Manage Plugins",
+      "group": "cPanel",
+      "label": "Manage Plugins",
+      "source": "https://docs.cpanel.net/whm/cpanel/manage-plugins/",
+      "legacy": false,
+      "normalized_label": "Manage Plugins",
+      "status": "enabled_partial",
+      "action": "extensions",
+      "scopes": [
+        "plugins.read"
+      ],
+      "note": "Cài manifest provisioning, bật/tắt/xóa và giới hạn gateway operations; không chạy plugin code hoặc paid store."
+    },
+    {
+      "id": "cPanel|Modify cPanel & WHM News",
+      "group": "cPanel",
+      "label": "Modify cPanel & WHM News",
+      "source": "https://docs.cpanel.net/whm/cpanel/modify-cpanel-whm-news/",
+      "legacy": false,
+      "normalized_label": "Modify cPanel & WHM News",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "cPanel|Reset a Mailman Password",
+      "group": "cPanel",
+      "label": "Reset a Mailman Password",
+      "source": "https://docs.cpanel.net/whm/cpanel/reset-a-mailman-password/",
+      "legacy": true,
+      "normalized_label": "Reset a Mailman Password",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "cPanel|Upgrade to Latest Version",
+      "group": "cPanel",
+      "label": "Upgrade to Latest Version",
+      "source": "https://docs.cpanel.net/whm/cpanel/upgrade-to-latest-version/",
+      "legacy": false,
+      "normalized_label": "Upgrade to Latest Version",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Change Database Root Password",
+      "group": "Database Services",
+      "label": "Change Database Root Password",
+      "source": "https://docs.cpanel.net/whm/database-services/change-database-root-password/",
+      "legacy": false,
+      "normalized_label": "Change Database Root Password",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Change Database User Password",
+      "group": "Database Services",
+      "label": "Change Database User Password",
+      "source": "https://docs.cpanel.net/whm/database-services/change-database-user-password/",
+      "legacy": false,
+      "normalized_label": "Change Database User Password",
+      "status": "enabled_partial",
+      "action": "databases",
+      "scopes": [
+        "hosting.read",
+        "hosting.database_users"
+      ],
+      "note": "Chọn hosting và database user cần đổi mật khẩu."
+    },
+    {
+      "id": "Database Services|Configure PostgreSQL",
+      "group": "Database Services",
+      "label": "Configure PostgreSQL",
+      "source": "https://docs.cpanel.net/whm/database-services/configure-postgresql/",
+      "legacy": false,
+      "normalized_label": "Configure PostgreSQL",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Database Map Tool",
+      "group": "Database Services",
+      "label": "Database Map Tool",
+      "source": "https://docs.cpanel.net/whm/database-services/database-map-tool/",
+      "legacy": false,
+      "normalized_label": "Database Map Tool",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Edit Database Configuration",
+      "group": "Database Services",
+      "label": "Edit Database Configuration",
+      "source": "https://docs.cpanel.net/whm/database-services/edit-database-configuration/",
+      "legacy": false,
+      "normalized_label": "Edit Database Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Manage Database Access Hosts",
+      "group": "Database Services",
+      "label": "Manage Database Access Hosts",
+      "source": "https://docs.cpanel.net/whm/database-services/manage-database-access-hosts/",
+      "legacy": false,
+      "normalized_label": "Manage Database Access Hosts",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Manage Database Profiles",
+      "group": "Database Services",
+      "label": "Manage Database Profiles",
+      "source": "https://docs.cpanel.net/whm/database-services/manage-database-profiles/",
+      "legacy": false,
+      "normalized_label": "Manage Database Profiles",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Manage Database Users",
+      "group": "Database Services",
+      "label": "Manage Database Users",
+      "source": "https://docs.cpanel.net/whm/database-services/manage-database-users/",
+      "legacy": false,
+      "normalized_label": "Manage Database Users",
+      "status": "enabled_partial",
+      "action": "databases",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Tài khoản database, đổi mật khẩu và thu hồi truy cập."
+    },
+    {
+      "id": "Database Services|Manage Databases",
+      "group": "Database Services",
+      "label": "Manage Databases",
+      "source": "https://docs.cpanel.net/whm/database-services/manage-databases/",
+      "legacy": false,
+      "normalized_label": "Manage Databases",
+      "status": "enabled_partial",
+      "action": "databases",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Chọn hosting để quản lý MariaDB và PostgreSQL."
+    },
+    {
+      "id": "Database Services|Repair Databases",
+      "group": "Database Services",
+      "label": "Repair Databases",
+      "source": "https://docs.cpanel.net/whm/database-services/repair-databases/",
+      "legacy": false,
+      "normalized_label": "Repair Databases",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Show Database Processes",
+      "group": "Database Services",
+      "label": "Show Database Processes",
+      "source": "https://docs.cpanel.net/whm/database-services/show-database-processes/",
+      "legacy": false,
+      "normalized_label": "Show Database Processes",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|Upgrade Database Version",
+      "group": "Database Services",
+      "label": "Upgrade Database Version",
+      "source": "https://docs.cpanel.net/whm/database-services/upgrade-database-version/",
+      "legacy": false,
+      "normalized_label": "Upgrade Database Version",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Development|API Shell for WHM",
+      "group": "Development",
+      "label": "API Shell for WHM",
+      "source": "https://docs.cpanel.net/whm/development/api-shell-for-whm/",
+      "legacy": false,
+      "normalized_label": "API Shell",
+      "status": "enabled_partial",
+      "action": "developer-api",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Danh mục provisioning API, gateway và OpenAPI MVP; không thực thi lệnh API tùy ý từ trình duyệt."
+    },
+    {
+      "id": "Development|Apps Managed by AppConfig",
+      "group": "Development",
+      "label": "Apps Managed by AppConfig",
+      "source": "https://docs.cpanel.net/whm/development/apps-managed-by-appconfig/",
+      "legacy": false,
+      "normalized_label": "Apps Managed by AppConfig",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Development|cPanel Plugin File Generator",
+      "group": "Development",
+      "label": "cPanel Plugin File Generator",
+      "source": "https://docs.cpanel.net/whm/development/cpanel-plugin-file-generator/",
+      "legacy": false,
+      "normalized_label": "cPanel Plugin File Generator",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Development|Manage API Tokens in WHM",
+      "group": "Development",
+      "label": "Manage API Tokens in WHM",
+      "source": "https://docs.cpanel.net/whm/development/manage-api-tokens-in-whm/",
+      "legacy": false,
+      "normalized_label": "Manage API Tokens in WHM",
+      "status": "enabled_partial",
+      "action": "keys",
+      "scopes": [
+        "keys.manage"
+      ],
+      "note": "Tạo, sửa ACL/IP/hạn dùng và thu hồi API key; secret mới chỉ hiện một lần."
+    },
+    {
+      "id": "Development|Manage Hooks",
+      "group": "Development",
+      "label": "Manage Hooks",
+      "source": "https://docs.cpanel.net/whm/development/manage-hooks/",
+      "legacy": false,
+      "normalized_label": "Manage Hooks",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "IP Functions|Add a New IP Address",
+      "group": "IP Functions",
+      "label": "Add a New IP Address",
+      "source": "https://docs.cpanel.net/whm/ip-functions/add-a-new-ip-address/",
+      "legacy": false,
+      "normalized_label": "Add a New IP Address",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "IP Functions|Assign IPv6 Address",
+      "group": "IP Functions",
+      "label": "Assign IPv6 Address",
+      "source": "https://docs.cpanel.net/whm/ip-functions/assign-ipv6-address/",
+      "legacy": false,
+      "normalized_label": "Assign IPv6 Address",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "IP Functions|Configure Remote Service IPs",
+      "group": "IP Functions",
+      "label": "Configure Remote Service IPs",
+      "source": "https://docs.cpanel.net/whm/ip-functions/configure-remote-service-ips/",
+      "legacy": false,
+      "normalized_label": "Configure Remote Service IPs",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "IP Functions|IP Migration Wizard",
+      "group": "IP Functions",
+      "label": "IP Migration Wizard",
+      "source": "https://docs.cpanel.net/whm/ip-functions/ip-migration-wizard/",
+      "legacy": false,
+      "normalized_label": "IP Migration Wizard",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "IP Functions|IPv6 Address Ranges",
+      "group": "IP Functions",
+      "label": "IPv6 Address Ranges",
+      "source": "https://docs.cpanel.net/whm/ip-functions/ipv6-address-ranges/",
+      "legacy": false,
+      "normalized_label": "IPv6 Address Ranges",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "IP Functions|Rebuild the IP Address Pool",
+      "group": "IP Functions",
+      "label": "Rebuild the IP Address Pool",
+      "source": "https://docs.cpanel.net/whm/ip-functions/rebuild-the-ip-address-pool/",
+      "legacy": false,
+      "normalized_label": "Rebuild the IP Address Pool",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "IP Functions|Show IP Address Usage",
+      "group": "IP Functions",
+      "label": "Show IP Address Usage",
+      "source": "https://docs.cpanel.net/whm/ip-functions/show-ip-address-usage/",
+      "legacy": false,
+      "normalized_label": "Show IP Address Usage",
+      "status": "enabled_readonly",
+      "action": "system-network",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Xem IP/interface và route thực trên node; chưa ánh xạ đầy đủ tài khoản hoặc cấp phát IP."
+    },
+    {
+      "id": "IP Functions|Show or Delete Current IP Addresses",
+      "group": "IP Functions",
+      "label": "Show or Delete Current IP Addresses",
+      "source": "https://docs.cpanel.net/whm/ip-functions/show-or-delete-current-ip-addresses/",
+      "legacy": false,
+      "normalized_label": "Show or Delete Current IP Addresses",
+      "status": "enabled_readonly",
+      "action": "system-network",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Chỉ xem IP hiện tại. Chưa xóa/thêm IP; không thay đổi kết nối máy chủ."
+    },
+    {
+      "id": "IP Functions|Show/Edit Reserved IPs",
+      "group": "IP Functions",
+      "label": "Show/Edit Reserved IPs",
+      "source": "https://docs.cpanel.net/whm/ip-functions/show-edit-reserved-ips/",
+      "legacy": false,
+      "normalized_label": "Show/Edit Reserved IPs",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Locales|Copy a Locale",
+      "group": "Locales",
+      "label": "Copy a Locale",
+      "source": "https://docs.cpanel.net/whm/locales/copy-a-locale/",
+      "legacy": false,
+      "normalized_label": "Copy a Locale",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Locales|Delete a Locale",
+      "group": "Locales",
+      "label": "Delete a Locale",
+      "source": "https://docs.cpanel.net/whm/locales/delete-a-locale/",
+      "legacy": false,
+      "normalized_label": "Delete a Locale",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Locales|Edit a Locale",
+      "group": "Locales",
+      "label": "Edit a Locale",
+      "source": "https://docs.cpanel.net/whm/locales/edit-a-locale/",
+      "legacy": false,
+      "normalized_label": "Edit a Locale",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Locales|Locale XML Download",
+      "group": "Locales",
+      "label": "Locale XML Download",
+      "source": "https://docs.cpanel.net/whm/locales/locale-xml-download/",
+      "legacy": false,
+      "normalized_label": "Locale XML Download",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Locales|Locale XML Upload",
+      "group": "Locales",
+      "label": "Locale XML Upload",
+      "source": "https://docs.cpanel.net/whm/locales/locale-xml-upload/",
+      "legacy": false,
+      "normalized_label": "Locale XML Upload",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Locales|View Available Locales",
+      "group": "Locales",
+      "label": "View Available Locales",
+      "source": "https://docs.cpanel.net/whm/locales/view-available-locales/",
+      "legacy": false,
+      "normalized_label": "View Available Locales",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Market|Market Provider Manager",
+      "group": "Market",
+      "label": "Market Provider Manager",
+      "source": "https://docs.cpanel.net/whm/market/market-provider-manager/",
+      "legacy": true,
+      "normalized_label": "Market Provider Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Multi Account Functions|Change Multiple Sites' IP Addresses",
+      "group": "Multi Account Functions",
+      "label": "Change Multiple Sites' IP Addresses",
+      "source": "https://docs.cpanel.net/whm/multi-account-functions/change-multiple-sites-ip-addresses/",
+      "legacy": false,
+      "normalized_label": "Change Multiple Sites' IP Addresses",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Multi Account Functions|Modify/Upgrade Multiple Accounts",
+      "group": "Multi Account Functions",
+      "label": "Modify/Upgrade Multiple Accounts",
+      "source": "https://docs.cpanel.net/whm/multi-account-functions/modify-upgrade-multiple-accounts/",
+      "legacy": false,
+      "normalized_label": "Modify/Upgrade Multiple Accounts",
+      "status": "enabled_partial",
+      "action": "bulk-accounts",
+      "scopes": [
+        "hosting.read",
+        "plans.read",
+        "hosting.change_plan"
+      ],
+      "note": "Đổi gói tuần tự cho tối đa 25 tài khoản, CAS phía máy chủ, job riêng và đọc lại kết quả. Chưa sửa hàng loạt toàn bộ thuộc tính WHM."
+    },
+    {
+      "id": "Networking Setup|Change Hostname",
+      "group": "Networking Setup",
+      "label": "Change Hostname",
+      "source": "https://docs.cpanel.net/whm/networking-setup/change-hostname/",
+      "legacy": false,
+      "normalized_label": "Change Hostname",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Networking Setup|Resolver Configuration",
+      "group": "Networking Setup",
+      "label": "Resolver Configuration",
+      "source": "https://docs.cpanel.net/whm/networking-setup/resolver-configuration/",
+      "legacy": false,
+      "normalized_label": "Resolver Configuration",
+      "status": "enabled_readonly",
+      "action": "system-network",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Xem resolver hiện tại và upstream systemd-resolved; chưa sửa cấu hình."
+    },
+    {
+      "id": "Packages|Add a Package",
+      "group": "Packages",
+      "label": "Add a Package",
+      "source": "https://docs.cpanel.net/whm/packages/add-a-package/",
+      "legacy": false,
+      "normalized_label": "Add a Package",
+      "status": "enabled_partial",
+      "action": "package-create",
+      "scopes": [
+        "plans.read",
+        "plans.manage"
+      ],
+      "note": "Form tạo gói và hạn mức native. Runtime mở cho mọi gói; chưa có đủ WHM settings."
+    },
+    {
+      "id": "Packages|Delete a Package",
+      "group": "Packages",
+      "label": "Delete a Package",
+      "source": "https://docs.cpanel.net/whm/packages/delete-a-package/",
+      "legacy": false,
+      "normalized_label": "Delete a Package",
+      "status": "enabled_partial",
+      "action": "package-delete",
+      "scopes": [
+        "plans.read",
+        "plans.manage"
+      ],
+      "note": "Xóa gói không có tài khoản tham chiếu; kiểm tra phiên bản, tên xác nhận và gói cuối đang cung cấp."
+    },
+    {
+      "id": "Packages|Edit a Package",
+      "group": "Packages",
+      "label": "Edit a Package",
+      "source": "https://docs.cpanel.net/whm/packages/edit-a-package/",
+      "legacy": false,
+      "normalized_label": "Edit a Package",
+      "status": "enabled_partial",
+      "action": "package-edit",
+      "scopes": [
+        "plans.read",
+        "plans.manage"
+      ],
+      "note": "Chọn gói và xuất bản phiên bản mới; tài khoản cũ không tự chuyển phiên bản."
+    },
+    {
+      "id": "Packages|Feature Manager",
+      "group": "Packages",
+      "label": "Feature Manager",
+      "source": "https://docs.cpanel.net/whm/packages/feature-manager/",
+      "legacy": false,
+      "normalized_label": "Feature Manager",
+      "status": "enabled_partial",
+      "action": "feature-manager",
+      "scopes": [
+        "features.manage"
+      ],
+      "note": "Quản lý danh sách chức năng và áp dụng quyền cho tài khoản theo gói. Runtime luôn mở cho mọi user."
+    },
+    {
+      "id": "Plugins|Comet Backup",
+      "group": "Plugins",
+      "label": "Comet Backup",
+      "source": "https://docs.cpanel.net/whm/plugins/comet-backup/",
+      "legacy": true,
+      "normalized_label": "Comet Backup",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Plugins|Configure ClamAV Scanner",
+      "group": "Plugins",
+      "label": "Configure ClamAV Scanner",
+      "source": "https://docs.cpanel.net/whm/plugins/configure-clamav-scanner/",
+      "legacy": true,
+      "normalized_label": "Configure ClamAV Scanner",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Plugins|Server Monitoring (Powered by 360 Monitoring)",
+      "group": "Plugins",
+      "label": "Server Monitoring (Powered by 360 Monitoring)",
+      "source": "https://docs.cpanel.net/whm/plugins/server-monitoring/",
+      "legacy": true,
+      "normalized_label": "Server Monitoring (Powered by 360 Monitoring)",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Plugins|WP Toolkit for WHM",
+      "group": "Plugins",
+      "label": "WP Toolkit for WHM",
+      "source": "https://docs.cpanel.net/whm/plugins/wp-toolkit-for-whm/",
+      "legacy": true,
+      "normalized_label": "WP Toolkit",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Resellers|Change Ownership of Multiple Accounts",
+      "group": "Resellers",
+      "label": "Change Ownership of Multiple Accounts",
+      "source": "https://docs.cpanel.net/whm/resellers/change-ownership-of-multiple-accounts/",
+      "legacy": false,
+      "normalized_label": "Change Ownership of Multiple Accounts",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|Edit Reseller Nameservers and Privileges",
+      "group": "Resellers",
+      "label": "Edit Reseller Nameservers and Privileges",
+      "source": "https://docs.cpanel.net/whm/resellers/edit-reseller-nameservers-and-privileges/",
+      "legacy": false,
+      "normalized_label": "Edit Reseller Nameservers and Privileges",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|Email All Resellers",
+      "group": "Resellers",
+      "label": "Email All Resellers",
+      "source": "https://docs.cpanel.net/whm/resellers/email-all-resellers/",
+      "legacy": false,
+      "normalized_label": "Email All Resellers",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|Manage Reseller's IP Delegation",
+      "group": "Resellers",
+      "label": "Manage Reseller's IP Delegation",
+      "source": "https://docs.cpanel.net/whm/resellers/manage-resellers-ip-delegation/",
+      "legacy": false,
+      "normalized_label": "Manage Reseller's IP Delegation",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|Manage Reseller's Shared IP",
+      "group": "Resellers",
+      "label": "Manage Reseller's Shared IP",
+      "source": "https://docs.cpanel.net/whm/resellers/manage-resellers-shared-ip/",
+      "legacy": false,
+      "normalized_label": "Manage Reseller's Shared IP",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|Reseller Center",
+      "group": "Resellers",
+      "label": "Reseller Center",
+      "source": "https://docs.cpanel.net/whm/resellers/reseller-center/",
+      "legacy": false,
+      "normalized_label": "Reseller Center",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|Reset Resellers",
+      "group": "Resellers",
+      "label": "Reset Resellers",
+      "source": "https://docs.cpanel.net/whm/resellers/reset-resellers/",
+      "legacy": false,
+      "normalized_label": "Reset Resellers",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|Show Reseller Accounts",
+      "group": "Resellers",
+      "label": "Show Reseller Accounts",
+      "source": "https://docs.cpanel.net/whm/resellers/show-reseller-accounts/",
+      "legacy": false,
+      "normalized_label": "Show Reseller Accounts",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Resellers|View Reseller Usage and Manage Account Status",
+      "group": "Resellers",
+      "label": "View Reseller Usage and Manage Account Status",
+      "source": "https://docs.cpanel.net/whm/resellers/view-reseller-usage-and-manage-account-status/",
+      "legacy": false,
+      "normalized_label": "View Reseller Usage and Manage Account Status",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Restart Services|Restart Services",
+      "group": "Restart Services",
+      "label": "Restart Services",
+      "source": "https://docs.cpanel.net/whm/restart-services/restart-services/",
+      "legacy": false,
+      "normalized_label": "Restart Services",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Apache mod_userdir Tweak",
+      "group": "Security Center",
+      "label": "Apache mod_userdir Tweak",
+      "source": "https://docs.cpanel.net/whm/security-center/apache-mod_userdir-tweak/",
+      "legacy": false,
+      "normalized_label": "Apache mod_userdir Tweak",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Compiler Access",
+      "group": "Security Center",
+      "label": "Compiler Access",
+      "source": "https://docs.cpanel.net/whm/security-center/compiler-access/",
+      "legacy": false,
+      "normalized_label": "Compiler Access",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Configure Security Policies",
+      "group": "Security Center",
+      "label": "Configure Security Policies",
+      "source": "https://docs.cpanel.net/whm/security-center/configure-security-policies/",
+      "legacy": false,
+      "normalized_label": "Configure Security Policies",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|cPHulk Brute Force Protection",
+      "group": "Security Center",
+      "label": "cPHulk Brute Force Protection",
+      "source": "https://docs.cpanel.net/whm/security-center/cphulk-brute-force-protection/",
+      "legacy": false,
+      "normalized_label": "cPHulk Brute Force Protection",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Host Access Control",
+      "group": "Security Center",
+      "label": "Host Access Control",
+      "source": "https://docs.cpanel.net/whm/security-center/host-access-control/",
+      "legacy": false,
+      "normalized_label": "Host Access Control",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Manage External Authentications",
+      "group": "Security Center",
+      "label": "Manage External Authentications",
+      "source": "https://docs.cpanel.net/whm/security-center/manage-external-authentications/",
+      "legacy": false,
+      "normalized_label": "Manage External Authentications",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Manage root's SSH Keys",
+      "group": "Security Center",
+      "label": "Manage root's SSH Keys",
+      "source": "https://docs.cpanel.net/whm/security-center/manage-root-ssh-keys/",
+      "legacy": false,
+      "normalized_label": "Manage root's SSH Keys",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Manage Sudo Group Users",
+      "group": "Security Center",
+      "label": "Manage Sudo Group Users",
+      "source": "https://docs.cpanel.net/whm/security-center/manage-sudo-group-users/",
+      "legacy": true,
+      "normalized_label": "Manage Sudo Group Users",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Security Center|Manage Wheel Group Users",
+      "group": "Security Center",
+      "label": "Manage Wheel Group Users",
+      "source": "https://docs.cpanel.net/whm/security-center/manage-wheel-group-users/",
+      "legacy": true,
+      "normalized_label": "Manage Wheel Group Users",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Security Center|ModSecurity Configuration",
+      "group": "Security Center",
+      "label": "ModSecurity Configuration",
+      "source": "https://docs.cpanel.net/whm/security-center/modsecurity-configuration/",
+      "legacy": false,
+      "normalized_label": "ModSecurity Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|ModSecurity Tools",
+      "group": "Security Center",
+      "label": "ModSecurity Tools",
+      "source": "https://docs.cpanel.net/whm/security-center/modsecurity-tools/",
+      "legacy": false,
+      "normalized_label": "ModSecurity Tools",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|ModSecurity Vendors",
+      "group": "Security Center",
+      "label": "ModSecurity Vendors",
+      "source": "https://docs.cpanel.net/whm/security-center/modsecurity-vendors/",
+      "legacy": false,
+      "normalized_label": "ModSecurity Vendors",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Password Strength Configuration",
+      "group": "Security Center",
+      "label": "Password Strength Configuration",
+      "source": "https://docs.cpanel.net/whm/security-center/password-strength-configuration/",
+      "legacy": false,
+      "normalized_label": "Password Strength Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Security Advisor",
+      "group": "Security Center",
+      "label": "Security Advisor",
+      "source": "https://docs.cpanel.net/whm/security-center/security-advisor/",
+      "legacy": false,
+      "normalized_label": "Security Advisor",
+      "status": "enabled_readonly",
+      "action": "system-security",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Xem SSH global policy, kernel settings và UFW; chưa audit toàn bộ hoặc tự hardening."
+    },
+    {
+      "id": "Security Center|Security Questions",
+      "group": "Security Center",
+      "label": "Security Questions",
+      "source": "https://docs.cpanel.net/whm/security-center/security-questions/",
+      "legacy": false,
+      "normalized_label": "Security Questions",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Shell Fork Bomb Protection",
+      "group": "Security Center",
+      "label": "Shell Fork Bomb Protection",
+      "source": "https://docs.cpanel.net/whm/security-center/shell-fork-bomb-protection/",
+      "legacy": false,
+      "normalized_label": "Shell Fork Bomb Protection",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|SMTP Restrictions",
+      "group": "Security Center",
+      "label": "SMTP Restrictions",
+      "source": "https://docs.cpanel.net/whm/security-center/smtp-restrictions/",
+      "legacy": false,
+      "normalized_label": "SMTP Restrictions",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|SSH Password Authorization Tweak",
+      "group": "Security Center",
+      "label": "SSH Password Authorization Tweak",
+      "source": "https://docs.cpanel.net/whm/security-center/ssh-password-authorization-tweak/",
+      "legacy": false,
+      "normalized_label": "SSH Password Authorization Tweak",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Traceroute Enable/Disable",
+      "group": "Security Center",
+      "label": "Traceroute Enable/Disable",
+      "source": "https://docs.cpanel.net/whm/security-center/traceroute-enable-disable/",
+      "legacy": false,
+      "normalized_label": "Traceroute Enable/Disable",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Security Center|Two-Factor Authentication for WHM",
+      "group": "Security Center",
+      "label": "Two-Factor Authentication for WHM",
+      "source": "https://docs.cpanel.net/whm/security-center/two-factor-authentication-for-whm/",
+      "legacy": false,
+      "normalized_label": "Two-Factor Authentication",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Contacts|Contact Manager",
+      "group": "Server Contacts",
+      "label": "Contact Manager",
+      "source": "https://docs.cpanel.net/whm/server-contacts/contact-manager/",
+      "legacy": false,
+      "normalized_label": "Contact Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Contacts|Edit System Mail Preferences",
+      "group": "Server Contacts",
+      "label": "Edit System Mail Preferences",
+      "source": "https://docs.cpanel.net/whm/server-contacts/edit-system-mail-preferences/",
+      "legacy": false,
+      "normalized_label": "Edit System Mail Preferences",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Status|Apache Status",
+      "group": "Server Status",
+      "label": "Apache Status",
+      "source": "https://docs.cpanel.net/whm/server-status/apache-status/",
+      "legacy": false,
+      "normalized_label": "Apache Status",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Status|Daily Process Log",
+      "group": "Server Status",
+      "label": "Daily Process Log",
+      "source": "https://docs.cpanel.net/whm/server-status/daily-process-log/",
+      "legacy": false,
+      "normalized_label": "Daily Process Log",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Status|Server Information",
+      "group": "Server Status",
+      "label": "Server Information",
+      "source": "https://docs.cpanel.net/whm/server-status/server-information/",
+      "legacy": false,
+      "normalized_label": "Server Information",
+      "status": "enabled_readonly",
+      "action": "server",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Thông tin hệ điều hành, bộ nhớ, tải và dịch vụ panel."
+    },
+    {
+      "id": "Server Status|Service Status",
+      "group": "Server Status",
+      "label": "Service Status",
+      "source": "https://docs.cpanel.net/whm/server-status/service-status/",
+      "legacy": false,
+      "normalized_label": "Service Status",
+      "status": "enabled_readonly",
+      "action": "services",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Trạng thái các dịch vụ native, tải hệ thống và filesystem; chỉ đọc, không tự khởi động lại dịch vụ."
+    },
+    {
+      "id": "Server Status|Task Queue Monitor",
+      "group": "Server Status",
+      "label": "Task Queue Monitor",
+      "source": "https://docs.cpanel.net/whm/server-status/task-queue-monitor/",
+      "legacy": false,
+      "normalized_label": "Task Queue Monitor",
+      "status": "enabled_readonly",
+      "action": "queue",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Tìm/lọc/phân trang các job và xem trạng thái, lịch chạy cùng chi tiết; không tự retry hoặc hủy job."
+    },
+    {
+      "id": "Service Configuration|Apache Configuration",
+      "group": "Service Configuration",
+      "label": "Apache Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/apache-configuration/",
+      "legacy": false,
+      "normalized_label": "Apache Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|cPanel Log Rotation Configuration",
+      "group": "Service Configuration",
+      "label": "cPanel Log Rotation Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/cpanel-log-rotation-configuration/",
+      "legacy": false,
+      "normalized_label": "cPanel Log Rotation Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|cPanel Web Disk Configuration",
+      "group": "Service Configuration",
+      "label": "cPanel Web Disk Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/cpanel-web-disk-configuration/",
+      "legacy": false,
+      "normalized_label": "cPanel Web Disk Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|cPanel Web Services Configuration",
+      "group": "Service Configuration",
+      "label": "cPanel Web Services Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/cpanel-web-services-configuration/",
+      "legacy": false,
+      "normalized_label": "cPanel Web Services Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|DirectoryIndex Priority",
+      "group": "Service Configuration",
+      "label": "DirectoryIndex Priority",
+      "source": "https://docs.cpanel.net/whm/service-configuration/directoryindex-priority/",
+      "legacy": false,
+      "normalized_label": "DirectoryIndex Priority",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Exim Configuration Manager",
+      "group": "Service Configuration",
+      "label": "Exim Configuration Manager",
+      "source": "https://docs.cpanel.net/whm/service-configuration/exim-configuration-manager/",
+      "legacy": false,
+      "normalized_label": "Exim Configuration Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Exim Configuration Manager Basic Editor",
+      "group": "Service Configuration",
+      "label": "Exim Configuration Manager Basic Editor",
+      "source": "https://docs.cpanel.net/whm/service-configuration/exim-configuration-manager-basic-editor/",
+      "legacy": false,
+      "normalized_label": "Exim Configuration Manager Basic Editor",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|FTP Server Configuration",
+      "group": "Service Configuration",
+      "label": "FTP Server Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/ftp-server-configuration/",
+      "legacy": false,
+      "normalized_label": "FTP Server Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|FTP Server Selection",
+      "group": "Service Configuration",
+      "label": "FTP Server Selection",
+      "source": "https://docs.cpanel.net/whm/service-configuration/ftp-server-selection/",
+      "legacy": false,
+      "normalized_label": "FTP Server Selection",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Global Configuration",
+      "group": "Service Configuration",
+      "label": "Global Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/global-configuration/",
+      "legacy": false,
+      "normalized_label": "Global Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Include Editor",
+      "group": "Service Configuration",
+      "label": "Include Editor",
+      "source": "https://docs.cpanel.net/whm/service-configuration/include-editor/",
+      "legacy": false,
+      "normalized_label": "Include Editor",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Log Rotation",
+      "group": "Service Configuration",
+      "label": "Log Rotation",
+      "source": "https://docs.cpanel.net/whm/service-configuration/log-rotation/",
+      "legacy": false,
+      "normalized_label": "Log Rotation",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Mailserver Configuration",
+      "group": "Service Configuration",
+      "label": "Mailserver Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/mailserver-configuration/",
+      "legacy": false,
+      "normalized_label": "Mailserver Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Manage Service SSL Certificates",
+      "group": "Service Configuration",
+      "label": "Manage Service SSL Certificates",
+      "source": "https://docs.cpanel.net/whm/service-configuration/manage-service-ssl-certificates/",
+      "legacy": false,
+      "normalized_label": "Manage Service SSL Certificates",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Memory Usage Restrictions",
+      "group": "Service Configuration",
+      "label": "Memory Usage Restrictions",
+      "source": "https://docs.cpanel.net/whm/service-configuration/memory-usage-restrictions/",
+      "legacy": false,
+      "normalized_label": "Memory Usage Restrictions",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Nameserver Selection",
+      "group": "Service Configuration",
+      "label": "Nameserver Selection",
+      "source": "https://docs.cpanel.net/whm/service-configuration/nameserver-selection/",
+      "legacy": false,
+      "normalized_label": "Nameserver Selection",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Piped Log Configuration",
+      "group": "Service Configuration",
+      "label": "Piped Log Configuration",
+      "source": "https://docs.cpanel.net/whm/service-configuration/piped-log-configuration/",
+      "legacy": false,
+      "normalized_label": "Piped Log Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Reserved IP Address Editor",
+      "group": "Service Configuration",
+      "label": "Reserved IP Address Editor",
+      "source": "https://docs.cpanel.net/whm/service-configuration/reserved-ip-address-editor/",
+      "legacy": false,
+      "normalized_label": "Reserved IP Address Editor",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Service Configuration|Service Manager",
+      "group": "Service Configuration",
+      "label": "Service Manager",
+      "source": "https://docs.cpanel.net/whm/service-configuration/service-manager/",
+      "legacy": false,
+      "normalized_label": "Service Manager",
+      "status": "enabled_partial",
+      "action": "service-manager",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Xem dịch vụ native và thực hiện start/stop/restart/reload với quyền riêng; chưa cấu hình theo dõi hoặc tự khởi động."
+    },
+    {
+      "id": "Software|EasyApache 4 Interface",
+      "group": "Software",
+      "label": "EasyApache 4 Interface",
+      "source": "https://docs.cpanel.net/whm/software/easyapache-4-interface/",
+      "legacy": false,
+      "normalized_label": "EasyApache 4 Interface",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|Install a Perl Module",
+      "group": "Software",
+      "label": "Install a Perl Module",
+      "source": "https://docs.cpanel.net/whm/software/install-a-perl-module/",
+      "legacy": false,
+      "normalized_label": "Install a Perl Module",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|Install Distro Packages",
+      "group": "Software",
+      "label": "Install Distro Packages",
+      "source": "https://docs.cpanel.net/whm/software/install-distro-packages/",
+      "legacy": false,
+      "normalized_label": "Install Distro Packages",
+      "status": "enabled_readonly",
+      "action": "system-software",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Xem phiên bản các package nền đã cài; chưa cài/gỡ/cập nhật package."
+    },
+    {
+      "id": "Software|Module Installers",
+      "group": "Software",
+      "label": "Module Installers",
+      "source": "https://docs.cpanel.net/whm/software/module-installers/",
+      "legacy": false,
+      "normalized_label": "Module Installers",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|MultiPHP INI Editor for WHM",
+      "group": "Software",
+      "label": "MultiPHP INI Editor for WHM",
+      "source": "https://docs.cpanel.net/whm/software/multiphp-ini-editor/",
+      "legacy": false,
+      "normalized_label": "MultiPHP INI Editor",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|MultiPHP Manager for WHM",
+      "group": "Software",
+      "label": "MultiPHP Manager for WHM",
+      "source": "https://docs.cpanel.net/whm/software/multiphp-manager-for-whm/",
+      "legacy": false,
+      "normalized_label": "MultiPHP Manager",
+      "status": "enabled_partial",
+      "action": "runtime",
+      "scopes": [
+        "hosting.read",
+        "hosting.runtime"
+      ],
+      "note": "Hiện có chọn PHP 8.3 theo hosting; nhiều phiên bản/theo domain chưa hoàn thiện."
+    },
+    {
+      "id": "Software|MultiPHP Manager for WHM System Settings",
+      "group": "Software",
+      "label": "MultiPHP Manager for WHM System Settings",
+      "source": "https://docs.cpanel.net/whm/software/multiphp-manager-for-whm-system-settings/",
+      "legacy": false,
+      "normalized_label": "MultiPHP Manager for WHM System Settings",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|MultiPHP Manager for WHM User Domain Settings",
+      "group": "Software",
+      "label": "MultiPHP Manager for WHM User Domain Settings",
+      "source": "https://docs.cpanel.net/whm/software/multiphp-manager-for-whm-user-domain-settings/",
+      "legacy": false,
+      "normalized_label": "MultiPHP Manager for WHM User Domain Settings",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|NGINX Manager",
+      "group": "Software",
+      "label": "NGINX Manager",
+      "source": "https://docs.cpanel.net/whm/software/nginx-manager/",
+      "legacy": true,
+      "normalized_label": "NGINX Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Software|PHP Extensions and Applications Package",
+      "group": "Software",
+      "label": "PHP Extensions and Applications Package",
+      "source": "https://docs.cpanel.net/whm/software/php-extensions-and-applications-package/",
+      "legacy": false,
+      "normalized_label": "PHP Extensions and Applications Package",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|PHP PECL",
+      "group": "Software",
+      "label": "PHP PECL",
+      "source": "https://docs.cpanel.net/whm/software/php-pecl/",
+      "legacy": false,
+      "normalized_label": "PHP PECL",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|Rebuild RPM Database",
+      "group": "Software",
+      "label": "Rebuild RPM Database",
+      "source": "https://docs.cpanel.net/whm/software/rebuild-rpm-database/",
+      "legacy": true,
+      "normalized_label": "Rebuild RPM Database",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Software|Ruby Gem Installer",
+      "group": "Software",
+      "label": "Ruby Gem Installer",
+      "source": "https://docs.cpanel.net/whm/software/ruby-gem-installer/",
+      "legacy": true,
+      "normalized_label": "Ruby Gem Installer",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Software|System Update",
+      "group": "Software",
+      "label": "System Update",
+      "source": "https://docs.cpanel.net/whm/software/system-update/",
+      "legacy": false,
+      "normalized_label": "System Update",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Software|Update Server Software",
+      "group": "Software",
+      "label": "Update Server Software",
+      "source": "https://docs.cpanel.net/whm/software/update-server-software/",
+      "legacy": false,
+      "normalized_label": "Update Server Software",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "SQL Services (legacy)|Additional MySQL Access Hosts",
+      "group": "SQL Services (legacy)",
+      "label": "Additional MySQL Access Hosts",
+      "source": "https://docs.cpanel.net/whm/sql-services/additional-mysql-access-hosts/",
+      "legacy": true,
+      "normalized_label": "Additional MySQL Access Hosts",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|Change MySQL User Password",
+      "group": "SQL Services (legacy)",
+      "label": "Change MySQL User Password",
+      "source": "https://docs.cpanel.net/whm/sql-services/change-mysql-user-password/",
+      "legacy": true,
+      "normalized_label": "Change MySQL User Password",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|Configure PostgreSQL",
+      "group": "SQL Services (legacy)",
+      "label": "Configure PostgreSQL",
+      "source": "https://docs.cpanel.net/whm/sql-services/configure-postgresql/",
+      "legacy": true,
+      "normalized_label": "Configure PostgreSQL",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|Database Map Tool",
+      "group": "SQL Services (legacy)",
+      "label": "Database Map Tool",
+      "source": "https://docs.cpanel.net/whm/sql-services/database-map-tool/",
+      "legacy": true,
+      "normalized_label": "Database Map Tool",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|Edit SQL Configuration",
+      "group": "SQL Services (legacy)",
+      "label": "Edit SQL Configuration",
+      "source": "https://docs.cpanel.net/whm/sql-services/edit-sql-configuration/",
+      "legacy": true,
+      "normalized_label": "Edit SQL Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|Manage Database Users",
+      "group": "SQL Services (legacy)",
+      "label": "Manage Database Users",
+      "source": "https://docs.cpanel.net/whm/sql-services/manage-database-users/",
+      "legacy": true,
+      "normalized_label": "Manage Database Users",
+      "status": "enabled_partial",
+      "action": "databases",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Tài khoản database, đổi mật khẩu và thu hồi truy cập."
+    },
+    {
+      "id": "SQL Services (legacy)|Manage Databases",
+      "group": "SQL Services (legacy)",
+      "label": "Manage Databases",
+      "source": "https://docs.cpanel.net/whm/sql-services/manage-databases/",
+      "legacy": true,
+      "normalized_label": "Manage Databases",
+      "status": "enabled_partial",
+      "action": "databases",
+      "scopes": [
+        "hosting.read"
+      ],
+      "note": "Chọn hosting để quản lý MariaDB và PostgreSQL."
+    },
+    {
+      "id": "SQL Services (legacy)|Manage MySQL Profiles",
+      "group": "SQL Services (legacy)",
+      "label": "Manage MySQL Profiles",
+      "source": "https://docs.cpanel.net/whm/sql-services/manage-mysql-profiles/",
+      "legacy": true,
+      "normalized_label": "Manage MySQL Profiles",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|MySQL Root Password",
+      "group": "SQL Services (legacy)",
+      "label": "MySQL Root Password",
+      "source": "https://docs.cpanel.net/whm/sql-services/mysql-root-password/",
+      "legacy": true,
+      "normalized_label": "MySQL Root Password",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|MySQL/MariaDB Upgrade",
+      "group": "SQL Services (legacy)",
+      "label": "MySQL/MariaDB Upgrade",
+      "source": "https://docs.cpanel.net/whm/sql-services/mysql-or-mariadb-upgrade/",
+      "legacy": true,
+      "normalized_label": "MySQL/MariaDB Upgrade",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|Repair a MySQL Database",
+      "group": "SQL Services (legacy)",
+      "label": "Repair a MySQL Database",
+      "source": "https://docs.cpanel.net/whm/sql-services/repair-a-mysql-database/",
+      "legacy": true,
+      "normalized_label": "Repair a MySQL Database",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SQL Services (legacy)|Show MySQL Processes",
+      "group": "SQL Services (legacy)",
+      "label": "Show MySQL Processes",
+      "source": "https://docs.cpanel.net/whm/sql-services/show-mysql-processes/",
+      "legacy": true,
+      "normalized_label": "Show MySQL Processes",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SSL/TLS|Generate an SSL Certificate and Signing Request",
+      "group": "SSL/TLS",
+      "label": "Generate an SSL Certificate and Signing Request",
+      "source": "https://docs.cpanel.net/whm/ssl-tls/generate-an-ssl-certificate-and-signing-request/",
+      "legacy": false,
+      "normalized_label": "Generate an SSL Certificate and Signing Request",
+      "status": "enabled_partial",
+      "action": "tls-csr",
+      "scopes": [
+        "ssl.manage"
+      ],
+      "note": "Tạo CSR ECDSA-P256 và giữ private key tại root; chưa tạo/cài/gia hạn chứng chỉ CA."
+    },
+    {
+      "id": "SSL/TLS|Install an SSL Certificate on a Domain",
+      "group": "SSL/TLS",
+      "label": "Install an SSL Certificate on a Domain",
+      "source": "https://docs.cpanel.net/whm/ssl-tls/install-an-ssl-certificate-on-a-domain/",
+      "legacy": false,
+      "normalized_label": "Install an SSL Certificate on a Domain",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "SSL/TLS|Manage AutoSSL",
+      "group": "SSL/TLS",
+      "label": "Manage AutoSSL",
+      "source": "https://docs.cpanel.net/whm/ssl-tls/manage-autossl/",
+      "legacy": false,
+      "normalized_label": "Manage AutoSSL",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "SSL/TLS|Manage SSL Hosts",
+      "group": "SSL/TLS",
+      "label": "Manage SSL Hosts",
+      "source": "https://docs.cpanel.net/whm/ssl-tls/manage-ssl-hosts/",
+      "legacy": false,
+      "normalized_label": "Manage SSL Hosts",
+      "status": "enabled_readonly",
+      "action": "system-certificates",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Xem chứng chỉ public/admin panel, SAN và hạn dùng; chưa đầy đủ SSL của mọi website hoặc thao tác cài/xóa."
+    },
+    {
+      "id": "SSL/TLS|Purchase and Install an SSL Certificate",
+      "group": "SSL/TLS",
+      "label": "Purchase and Install an SSL Certificate",
+      "source": "https://docs.cpanel.net/whm/ssl-tls/purchase-and-install-an-ssl-certificate/",
+      "legacy": true,
+      "normalized_label": "Purchase and Install an SSL Certificate",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "SSL/TLS|SSL Storage Manager",
+      "group": "SSL/TLS",
+      "label": "SSL Storage Manager",
+      "source": "https://docs.cpanel.net/whm/ssl-tls/ssl-storage-manager/",
+      "legacy": false,
+      "normalized_label": "SSL Storage Manager",
+      "status": "enabled_readonly",
+      "action": "system-certificates",
+      "scopes": [
+        "server.read"
+      ],
+      "note": "Chỉ xem metadata chứng chỉ panel; không xuất private key, chưa quản lý kho SSL toàn hệ thống."
+    },
+    {
+      "id": "SSL/TLS|SSL/TLS Configuration",
+      "group": "SSL/TLS",
+      "label": "SSL/TLS Configuration",
+      "source": "https://docs.cpanel.net/whm/ssl-tls/ssl-tls-configuration/",
+      "legacy": false,
+      "normalized_label": "SSL/TLS Configuration",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Support|Create Support Ticket",
+      "group": "Support",
+      "label": "Create Support Ticket",
+      "source": "https://docs.cpanel.net/whm/support/create-support-ticket/",
+      "legacy": false,
+      "normalized_label": "Create Support Ticket",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Support|Grant cPanel Support Access",
+      "group": "Support",
+      "label": "Grant cPanel Support Access",
+      "source": "https://docs.cpanel.net/whm/support/grant-cpanel-support-access/",
+      "legacy": false,
+      "normalized_label": "Grant cPanel Support Access",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Support|Support Center",
+      "group": "Support",
+      "label": "Support Center",
+      "source": "https://docs.cpanel.net/whm/support/support-center/",
+      "legacy": false,
+      "normalized_label": "Support Center",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "System Reboot|System Reboot",
+      "group": "System Reboot",
+      "label": "System Reboot",
+      "source": "https://docs.cpanel.net/whm/system-reboot/system-reboot/",
+      "legacy": false,
+      "normalized_label": "System Reboot",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Themes|Theme Manager",
+      "group": "Themes",
+      "label": "Theme Manager",
+      "source": "https://docs.cpanel.net/whm/themes/theme-manager/",
+      "legacy": false,
+      "normalized_label": "Theme Manager",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Transfers|Transfer Tool",
+      "group": "Transfers",
+      "label": "Transfer Tool",
+      "source": "https://docs.cpanel.net/whm/transfers/transfer-tool/",
+      "legacy": false,
+      "normalized_label": "Transfer Tool",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Transfers|Account Restore",
+      "group": "Transfers",
+      "label": "Account Restore",
+      "source": "https://docs.cpanel.net/whm/transfers/account-restore/",
+      "legacy": false,
+      "normalized_label": "Account Restore",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Transfers|Account Transfer",
+      "group": "Transfers",
+      "label": "Account Transfer",
+      "source": "https://docs.cpanel.net/whm/transfers/account-transfer/",
+      "legacy": false,
+      "normalized_label": "Account Transfer",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Transfers|Convert Addon Domain to Account",
+      "group": "Transfers",
+      "label": "Convert Addon Domain to Account",
+      "source": "https://docs.cpanel.net/whm/transfers/convert-addon-domain-to-account/",
+      "legacy": false,
+      "normalized_label": "Convert Addon Domain to Account",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Transfers|Review Transfers and Restores",
+      "group": "Transfers",
+      "label": "Review Transfers and Restores",
+      "source": "https://docs.cpanel.net/whm/transfers/review-transfers-and-restores/",
+      "legacy": false,
+      "normalized_label": "Review Transfers and Restores",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Transfers|Transfer or Restore a cPanel Account",
+      "group": "Transfers",
+      "label": "Transfer or Restore a cPanel Account",
+      "source": "https://docs.cpanel.net/whm/transfers/transfer-or-restore-a-cpanel-account/",
+      "legacy": false,
+      "normalized_label": "Transfer or Restore a cPanel Account",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - compression",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - compression",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/compression/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - compression",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - cpaddons-site-software",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - cpaddons-site-software",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/cpaddons-site-software/",
+      "legacy": true,
+      "normalized_label": "Tweak Settings - cpaddons-site-software",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - development",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - development",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/development/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - development",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - display",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - display",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/display/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - display",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - domains",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - domains",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/domains/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - domains",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - logging",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - logging",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/logging/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - logging",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - mail",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - mail",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/mail/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - mail",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - notifications",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - notifications",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/notifications/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - notifications",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - packages",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - packages",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/packages/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - packages",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - php",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - php",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/php/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - php",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - redirection",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - redirection",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/redirection/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - redirection",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - security",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - security",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/security/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - security",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - software",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - software",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/software/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - software",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - sql",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - sql",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/sql/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - sql",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - stats-and-logs",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - stats-and-logs",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/stats-and-logs/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - stats-and-logs",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - stats-programs",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - stats-programs",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/stats-programs/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - stats-programs",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - status",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - status",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/status/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - status",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - support",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - support",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/support/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - support",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Server Configuration|Tweak Settings - system",
+      "group": "Server Configuration",
+      "label": "Tweak Settings - system",
+      "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/system/",
+      "legacy": false,
+      "normalized_label": "Tweak Settings - system",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Chưa triển khai; chưa có thao tác trên máy chủ."
+    },
+    {
+      "id": "Database Services|phpMyAdmin",
+      "group": "Database Services",
+      "label": "phpMyAdmin",
+      "source": "https://docs.cpanel.net/knowledge-base/sql/how-to-delete-a-mysql-database/",
+      "legacy": true,
+      "normalized_label": "phpMyAdmin",
+      "status": "not_available",
+      "action": null,
+      "scopes": [],
+      "note": "Giao diện legacy hoặc phụ thuộc phiên bản; chưa triển khai."
+    }
+  ]
+}

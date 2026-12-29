@@ -1,0 +1,23 @@
+[Unit]
+Description=Hosting Native local provisioning agent
+After=network.target nginx.service
+Requires=nginx.service
+RequiresMountsFor=/srv/hosting-native/accounts
+
+[Service]
+Type=simple
+User=root
+Group=root
+RuntimeDirectory=hosting-native
+RuntimeDirectoryMode=0750
+ExecStart=/opt/hosting-native/bin/hosting-agent
+Restart=on-failure
+RestartSec=3
+PrivateTmp=true
+ProtectHome=true
+UMask=0027
+MemoryMax=256M
+TasksMax=128
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15",
+  "public_browser": {
+    "pass": true,
+    "clone_limits_match": true,
+    "contact_updated": true,
+    "quota_native_job": true,
+    "password_tab_loaded": true,
+    "mobile_width": 390,
+    "page_errors": 0
+  },
+  "new_full_parity_releases": [],
+  "scope": "Modify account native contact/quota plus password workspace; package clone convenience; no username/hostname/mailnode/OSpassword parity"
+}

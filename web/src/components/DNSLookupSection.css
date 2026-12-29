@@ -1,0 +1,32 @@
+.dns-lookup-section { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.dns-lookup-section h3 { font-size: var(--fs-section); margin: 0; }
+.dns-lookup-section form { display: grid; gap: 16px; }
+.dns-form-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; }
+.dns-form-grid > .field { min-width: 0; }
+.dns-lookup-section .input { min-width: 0; box-sizing: border-box; }
+.dns-lookup-section .form-actions { flex-wrap: wrap; }
+.dns-lookup-section .btn { white-space: normal; }
+.dns-lookup-section :is(input, select, button, [tabindex]):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.dns-results { min-width: 0; display: grid; gap: 16px; }
+.dns-summary { display: grid; gap: 12px; margin: 0; }
+.dns-summary > div { display: grid; grid-template-columns: minmax(0, 160px) minmax(0, 1fr); gap: 12px; }
+.dns-summary dt { color: var(--muted); }
+.dns-summary dd { margin: 0; min-width: 0; }
+.dns-query { min-width: 0; border-top: 1px solid var(--border); padding-top: 16px; }
+.dns-query h4 { margin: 0 0 12px; font-size: var(--fs-body); }
+.dns-warning { color: var(--warning); background: var(--pill-warn-bg); padding: 12px; }
+.dns-table-scroll { max-width: 100%; overflow-x: auto; scrollbar-color: var(--control) var(--surface); }
+.dns-records { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: var(--fs-small); }
+.dns-records th, .dns-records td { padding: 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.dns-records th { background: var(--raised); }
+.dns-records th:nth-child(1) { width: 22%; }
+.dns-records th:nth-child(2) { width: 12%; }
+.dns-records th:nth-child(3) { width: 16%; }
+.dns-records td { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dns-records pre { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; max-height: 20rem; overflow: auto; }
+@media (max-width: 640px) {
+  .dns-form-grid { grid-template-columns: minmax(0, 1fr); }
+  .dns-summary > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .dns-records { min-width: 560px; }
+  .dns-lookup-section .btn { min-height: 44px; }
+}

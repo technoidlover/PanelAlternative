@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "public_browser": {
+    "pass": true,
+    "file_snapshots": 3,
+    "database_snapshots": 2,
+    "page_errors": 0,
+    "mobile_width": 390
+  },
+  "scope": "One hosting, three file-area snapshots and two native database snapshots; sequential and local only",
+  "new_full_parity_releases": []
+}

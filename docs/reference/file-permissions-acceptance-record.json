@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "action": "CP.FILES.FILE_MANAGER.SET_PERMISSIONS",
+  "accepted_atomic_scope": "single item rwx 0000..0777",
+  "full_file_manager_parity_accepted": false,
+  "reference_version": "11.138.0.37",
+  "reference_submit": false,
+  "tests": {
+    "frontend_pass": 192,
+    "control_linux_postgresql_top_level_pass": 180,
+    "control_native_database_opt_in_skipped": 1,
+    "node_linux_top_level_pass": 178,
+    "node_nonlinux_skipped": 2
+  },
+  "evidence_docs": [
+    "docs/file-permissions-verification.md"
+  ],
+  "assets": [
+    "index-COaEbMJX.js",
+    "index-DbxuifbS.css"
+  ],
+  "backup_final": "/opt/hosting-native/backups/permissions-20261207T003408Z",
+  "fixtures_cleaned": true,
+  "panel_sha256": "a6a764c02271db3111aae8e0222dc065b7adaca6e43e4761c46800a3e8cb1c81",
+  "hosting-agent_sha256": "4264406e6fb08aa2a5811d6e4f935cf8b9206cbdb925bceda1da0c72e98731ee"
+}

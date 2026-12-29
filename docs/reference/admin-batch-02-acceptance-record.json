@@ -1,0 +1,152 @@
+{
+  "scope": "Admin WHM batch02; four accepted atomic actions, not full product/visual parity",
+  "deployment": {
+    "admin_url": "https://hostingmail.minhtech.com.vn:2087",
+    "host": "150.95.105.71",
+    "schema": 3,
+    "panel_sha256": "55c4a62228894bff1708ac92fdd67b7c462f1408deab3a12365a0778382644fd",
+    "agent_sha256": "dd28aa073ab33de0276a99d06e5c8f67c5cd18ffb2112fcfc81bae9c86d58910",
+    "agent_changed": false,
+    "js_asset": "index-BYVtp_dB.js",
+    "css_asset": "index-bKXox-AX.css",
+    "backend_index_backup": "/opt/hosting-native/backups/admin-batch-02-20261208T005346Z",
+    "final_ui_backup": "/opt/hosting-native/backups/admin-batch-02-final-20261208T010336Z"
+  },
+  "tests": {
+    "frontend_pass": 284,
+    "frontend_fail": 0,
+    "linux_postgresql_control_pass": 236,
+    "skipped": [
+      "TestIntegrationTenantDatabaseNativeBothEngines"
+    ],
+    "go_vet": true,
+    "typescript_vite_build": true
+  },
+  "native": {
+    "success": true,
+    "checks": [
+      "three private packages created with replay; small package is 9 MiB/100%/128 MiB/64 inodes",
+      "unused package true delete, exact replay, bad confirmation 400 and stale-version 409",
+      "own static hosting provisioned; real UID allocated 12 MiB under larger kernel quota",
+      "downgrade enforces actual quota and HTTP 503; file viewing, shrinking edit and delete remain available",
+      "owned UID trim drops usage below 9 MiB; background reconciliation restores native HTTP 200",
+      "billing/admin suspension reasons compose; clearing one preserves the other and native HTTP 503",
+      "native hosting terminated; retained deleted-account reference rejects package delete with plan_in_use 409",
+      "owned native account removed; both used packages archived; only never-assigned package truly deleted"
+    ],
+    "summary": {
+      "automatic_quota_recovery": true,
+      "native_account_removed": true,
+      "retained_deleted_account_blocks_package_delete": true,
+      "cleanup_errors": 0,
+      "used_packages_archived": 2,
+      "used_packages_retired_not_deleted": true
+    },
+    "failure_stage": null,
+    "completed_at": "2026-12-08T00:55:46.481203+00:00"
+  },
+  "public": {
+    "pass": true,
+    "username": "b02uixdzx9i0",
+    "account_id": "host_14df61d3406bd5d6643b3ea3",
+    "package": "b02ui_pkg_mxdzx9i0",
+    "checks": [
+      "Add a Package v1 native persisted",
+      "Edit a Package publishes v2",
+      "Delete a Package exact name/version; native absence readback",
+      "Create hosting browser fixture; actual provisioning succeeded",
+      "Dedicated upgrade page waited for native job and observed business plan",
+      "Dedicated suspension page preserves independent admin lock when billing clears",
+      "UI admin unsuspend clears final lock and confirms readback",
+      "Dedicated termination exact username; native delete job and deleted readback"
+    ],
+    "cleanup": true
+  },
+  "public_negative": {
+    "pass": true,
+    "checks": [
+      "uncertain deletion retries frozen key/body; committed delete retries readback only",
+      "account action rejects non-global admin session before listing accounts"
+    ],
+    "cleanup": true
+  },
+  "native_browser_cleanup": {
+    "pass": true,
+    "browser_accounts_native_removed": 3,
+    "unassigned_browser_packages_removed": true,
+    "mutations": false
+  },
+  "reference": {
+    "host": "118.27.117.204",
+    "version": "11.138.0.37",
+    "mutations": false,
+    "pages": [
+      "Delete a Package",
+      "Edit a Package",
+      "Upgrade/Downgrade an Account",
+      "Manage Account Suspension",
+      "Terminate Accounts"
+    ]
+  },
+  "review": {
+    "subagents": 3,
+    "agy": "review of explicitly supplied source only; no tool execution or schema access",
+    "fixed": [
+      "package editor refresh discards pending draft",
+      "credential replacement permits stale callback/pending request",
+      "chooser remained above selected action form"
+    ]
+  },
+  "accepted_actions": [
+    "WHM.ACCOUNT_FUNCTIONS.UPGRADE_DOWNGRADE_AN_ACCOUNT.CHANGE",
+    "WHM.ACCOUNT_FUNCTIONS.MANAGE_ACCOUNT_SUSPENSION.UNSUSPEND",
+    "WHM.ACCOUNT_FUNCTIONS.TERMINATE_ACCOUNTS.DELETE",
+    "WHM.PACKAGES.DELETE_A_PACKAGE.DELETE"
+  ],
+  "still_open": [
+    "full Add/Edit Package fields and automatic propagation",
+    "SUSPEND reason/reseller locking",
+    "Keep DNS and bulk terminate",
+    "full visual WHM parity",
+    "non-static mail/database/bandwidth quota parity"
+  ],
+  "final_health": {
+    "admin_2087": true,
+    "user_2083": true,
+    "panel_active": true,
+    "agent_active": true
+  },
+  "progress_snapshot": {
+    "scope": "WHM admin only; equal-weight checklist counts, not effort/time estimates",
+    "actions_total": 454,
+    "actions_accepted": 6,
+    "actions_remaining": 448,
+    "actions_remaining_percent": 98.68,
+    "tools_total": 255,
+    "tools_complete": 2,
+    "tools_remaining": 253,
+    "tools_remaining_percent": 99.22,
+    "groups_total": 32,
+    "implementation_counts": {
+      "partial": 35,
+      "done": 11,
+      "missing": 408
+    },
+    "implementation_missing_percent": 89.87
+  },
+  "screenshots": [
+    "output/playwright/batch02-change-plan-1440.png",
+    "output/playwright/batch02-change-plan-390.png",
+    "output/playwright/batch02-delete-package-1440.png",
+    "output/playwright/batch02-delete-package-390.png",
+    "output/playwright/batch02-reference-Delete-a-Package.png",
+    "output/playwright/batch02-reference-Edit-a-Package.png",
+    "output/playwright/batch02-reference-Manage-Account-Suspension.png",
+    "output/playwright/batch02-reference-Terminate-Accounts.png",
+    "output/playwright/batch02-reference-Upgrade-Downgrade-an-Account.png",
+    "output/playwright/batch02-suspension-1440.png",
+    "output/playwright/batch02-suspension-390.png",
+    "output/playwright/batch02-terminate-1440.png",
+    "output/playwright/batch02-terminate-390.png"
+  ]
+}

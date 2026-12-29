@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "actions": [
+    "CP.FILES.FILE_MANAGER.SHOW_HIDDEN"
+  ],
+  "scope": "File Manager dotfile visibility preference/list/tree; browser local boolean",
+  "functional_native_accepted": true,
+  "ui_functional_accepted": true,
+  "release_accepted": true,
+  "full_file_manager_accepted": false,
+  "tests": {
+    "frontend_pass": 219,
+    "control_rerun": false,
+    "node_rerun": false,
+    "public_browser_pass": true,
+    "all_native_fixture_file_sha_unchanged": true
+  },
+  "evidence_docs": [
+    "docs/file-hidden-verification.md"
+  ],
+  "backup": "/opt/hosting-native/backups/hidden-files-20261207T104631Z",
+  "assets": [
+    "index-Dzta6oyJ.js",
+    "index-DqLpR1sr.css",
+    "CodeEditor-Ctae3Jhg.js"
+  ],
+  "schema_version": 3,
+  "backend_changed": false,
+  "fixtures_cleaned": true,
+  "persistent_test_credentials_created": false
+}

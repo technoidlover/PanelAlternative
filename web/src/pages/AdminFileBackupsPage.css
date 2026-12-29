@@ -1,0 +1,6 @@
+.admin-file-backups section { margin-top: 16px; }
+.admin-file-backups .file-backup-controls { display: flex; align-items: end; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+.admin-file-backups label { display: grid; gap: 4px; }
+.admin-file-backups fieldset { margin: 16px 0; padding: 12px; border: 1px solid var(--border, #d5d9df); }
+.admin-file-backups td small { display: block; overflow-wrap: anywhere; }
+.admin-file-backups code { overflow-wrap: anywhere; }

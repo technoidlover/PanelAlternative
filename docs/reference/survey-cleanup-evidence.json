@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "existing_account_count_before": 1,
+  "existing_account_count_after": 1,
+  "protected_metadata_unchanged": true,
+  "compared_fields": [
+    "user",
+    "domain",
+    "email",
+    "plan",
+    "owner",
+    "suspended",
+    "theme",
+    "shell",
+    "maxsql",
+    "maxftp",
+    "maxpop",
+    "maxsub",
+    "maxparked",
+    "maxaddons"
+  ],
+  "fixture_account_removed": true,
+  "fixture_package_removed": true,
+  "cleanup_complete": true,
+  "limitations_vi": "Chỉ đối chiếu metadata account; không kiểm byte toàn filesystem, không thu hồi toàn bộ root sessions."
+}

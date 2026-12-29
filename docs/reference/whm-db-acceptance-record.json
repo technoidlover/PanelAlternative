@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-06",
+  "control_top_level_pass": 176,
+  "control_opt_in_native_skipped": 1,
+  "frontend_pass": 185,
+  "schema": 3,
+  "native_protocols": [
+    "postgresql",
+    "mariadb"
+  ],
+  "native_browser_roles": [
+    "admin-scoped",
+    "user-own-hosting"
+  ],
+  "viewports": [
+    1440,
+    900,
+    390
+  ],
+  "themes_user": [
+    "meridian",
+    "jupiter"
+  ],
+  "atomic_ids_accepted": [
+    "CP.DATABASES.MYSQL.DELETE",
+    "CP.DATABASES.MYSQL_USER.CHANGE_PASSWORD",
+    "CP.DATABASES.MYSQL_USER.DELETE",
+    "WHM.THE_WHM_INTERFACE.THE_WHM_INTERFACE.FAVORITES"
+  ],
+  "full_tools_accepted": 0,
+  "deployment_assets": {
+    "js": "index-BDFdksve.js",
+    "css": "index-BYzf-D0k.css"
+  },
+  "native_smoke_log": "/opt/hosting-native/tenant-databases-native-test.log",
+  "verification_doc": "docs/whm-database-verification.md"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-07",
+  "actions": [
+    "CP.FILES.FILE_MANAGER.CREATE_FILE"
+  ],
+  "scope": "single empty-file creation within existing directory in chosen area; not full File Manager",
+  "functional_native_accepted": true,
+  "ui_functional_accepted": true,
+  "release_accepted": true,
+  "full_file_manager_accepted": false,
+  "tests": {
+    "frontend_pass": 233,
+    "control_rerun": false,
+    "node_rerun": false,
+    "native_empty_create_four_areas": true,
+    "public_browser_pass": true,
+    "original_existing_file_sha_unchanged": true,
+    "listing_429_retry_recovery_pass": true
+  },
+  "evidence_docs": [
+    "docs/file-create-verification.md"
+  ],
+  "backup": "/opt/hosting-native/backups/file-create-20261207T105943Z",
+  "assets": [
+    "index-C9qLb1Uw.js",
+    "index-DqLpR1sr.css",
+    "CodeEditor-DnRC9QaG.js"
+  ],
+  "schema_version": 3,
+  "backend_changed": false,
+  "fixtures_cleaned": true,
+  "persistent_test_credentials_created": false
+}

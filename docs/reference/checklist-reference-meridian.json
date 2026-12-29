@@ -1,0 +1,1007 @@
+{
+  "date": "2026-12-06",
+  "product": "cPanel Meridian",
+  "purpose": "read-only UI checklist review",
+  "pages": [
+    {
+      "name": "Dashboard",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "headings": [
+        "Good evening, ckl55e14b7d",
+        "Action Required (2)",
+        "Suggested Next Actions",
+        "Account Overview"
+      ],
+      "links": [
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Manage Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "View Performance",
+          "path": "/frontend/meridian/index.html"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Search…Ctrl K",
+          "expanded": null
+        },
+        {
+          "label": "Classic cPanel Theme",
+          "expanded": null
+        },
+        {
+          "label": "Help",
+          "expanded": "false"
+        },
+        {
+          "label": "Notifications",
+          "expanded": "false"
+        },
+        {
+          "label": "Light",
+          "expanded": null
+        },
+        {
+          "label": "System",
+          "expanded": null
+        },
+        {
+          "label": "Dark",
+          "expanded": null
+        },
+        {
+          "label": "C",
+          "expanded": "false"
+        },
+        {
+          "label": "Collapse",
+          "expanded": null
+        },
+        {
+          "label": "Close navigation",
+          "expanded": null
+        },
+        {
+          "label": "Run Setup Again",
+          "expanded": null
+        },
+        {
+          "label": "Check DNS",
+          "expanded": null
+        },
+        {
+          "label": "Fix SSL Issue",
+          "expanded": null
+        },
+        {
+          "label": "Build ckl55e14b7d.example.testSet up your website.Get Started",
+          "expanded": null
+        },
+        {
+          "label": "Dismiss Build ckl55e14b7d.example.test",
+          "expanded": null
+        },
+        {
+          "label": "Create EmailSet up an email account for your domain.Create",
+          "expanded": null
+        },
+        {
+          "label": "Dismiss Create Email",
+          "expanded": null
+        },
+        {
+          "label": "View PerformanceCheck your site traffic and performance.View Stats",
+          "expanded": null
+        },
+        {
+          "label": "Dismiss View Performance",
+          "expanded": null
+        },
+        {
+          "label": "Close AI Assistant",
+          "expanded": null
+        },
+        {
+          "label": "Ask AI",
+          "expanded": null
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Websites & Apps",
+      "result": "UI_SHELL_ONLY",
+      "headings": [
+        "Websites"
+      ],
+      "links": [
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Search…Ctrl K",
+          "expanded": null
+        },
+        {
+          "label": "Classic cPanel Theme",
+          "expanded": null
+        },
+        {
+          "label": "Help",
+          "expanded": "false"
+        },
+        {
+          "label": "Notifications",
+          "expanded": "false"
+        },
+        {
+          "label": "Light",
+          "expanded": null
+        },
+        {
+          "label": "System",
+          "expanded": null
+        },
+        {
+          "label": "Dark",
+          "expanded": null
+        },
+        {
+          "label": "C",
+          "expanded": "false"
+        },
+        {
+          "label": "Collapse",
+          "expanded": null
+        },
+        {
+          "label": "Close navigation",
+          "expanded": null
+        },
+        {
+          "label": "Columns",
+          "expanded": "false"
+        },
+        {
+          "label": "Add Website",
+          "expanded": null
+        },
+        {
+          "label": "Website",
+          "expanded": null
+        },
+        {
+          "label": "SSL",
+          "expanded": null
+        },
+        {
+          "label": "PHP",
+          "expanded": null
+        },
+        {
+          "label": "Open ckl55e14b7d.example.test in a new tab",
+          "expanded": null
+        },
+        {
+          "label": "Self-signed Self-signed SSL for ckl55e14b7d.example.test. Manage SSL.",
+          "expanded": null
+        },
+        {
+          "label": "8.3",
+          "expanded": null
+        },
+        {
+          "label": "Manage",
+          "expanded": null
+        },
+        {
+          "label": "Close AI Assistant",
+          "expanded": null
+        },
+        {
+          "label": "Ask AI",
+          "expanded": null
+        }
+      ],
+      "fields": [
+        {
+          "name": "",
+          "type": "search",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "name": "Email",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "headings": [
+        "Email"
+      ],
+      "links": [
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Search…Ctrl K",
+          "expanded": null
+        },
+        {
+          "label": "Classic cPanel Theme",
+          "expanded": null
+        },
+        {
+          "label": "Help",
+          "expanded": "false"
+        },
+        {
+          "label": "Notifications",
+          "expanded": "false"
+        },
+        {
+          "label": "Light",
+          "expanded": null
+        },
+        {
+          "label": "System",
+          "expanded": null
+        },
+        {
+          "label": "Dark",
+          "expanded": null
+        },
+        {
+          "label": "C",
+          "expanded": "false"
+        },
+        {
+          "label": "Collapse",
+          "expanded": null
+        },
+        {
+          "label": "Close navigation",
+          "expanded": null
+        },
+        {
+          "label": "Mailboxes0",
+          "expanded": null
+        },
+        {
+          "label": "Forwarders0",
+          "expanded": null
+        },
+        {
+          "label": "Close AI Assistant",
+          "expanded": null
+        },
+        {
+          "label": "Ask AI",
+          "expanded": null
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Files",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "headings": [
+        "Files",
+        "–",
+        "–",
+        "–"
+      ],
+      "links": [
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Search…Ctrl K",
+          "expanded": null
+        },
+        {
+          "label": "Classic cPanel Theme",
+          "expanded": null
+        },
+        {
+          "label": "Help",
+          "expanded": "false"
+        },
+        {
+          "label": "Notifications",
+          "expanded": "false"
+        },
+        {
+          "label": "Light",
+          "expanded": null
+        },
+        {
+          "label": "System",
+          "expanded": null
+        },
+        {
+          "label": "Dark",
+          "expanded": null
+        },
+        {
+          "label": "C",
+          "expanded": "false"
+        },
+        {
+          "label": "Collapse",
+          "expanded": null
+        },
+        {
+          "label": "Close navigation",
+          "expanded": null
+        },
+        {
+          "label": "Manage Disk Usage",
+          "expanded": null
+        },
+        {
+          "label": "View Trash",
+          "expanded": null
+        },
+        {
+          "label": "Manage Backups",
+          "expanded": null
+        },
+        {
+          "label": "File Manager",
+          "expanded": null
+        },
+        {
+          "label": "Disk Usage",
+          "expanded": null
+        },
+        {
+          "label": "Backups",
+          "expanded": null
+        },
+        {
+          "label": "Close AI Assistant",
+          "expanded": null
+        },
+        {
+          "label": "Ask AI",
+          "expanded": null
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Databases",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "headings": [
+        "Databases"
+      ],
+      "links": [
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Search…Ctrl K",
+          "expanded": null
+        },
+        {
+          "label": "Classic cPanel Theme",
+          "expanded": null
+        },
+        {
+          "label": "Help",
+          "expanded": "false"
+        },
+        {
+          "label": "Notifications",
+          "expanded": "false"
+        },
+        {
+          "label": "Light",
+          "expanded": null
+        },
+        {
+          "label": "System",
+          "expanded": null
+        },
+        {
+          "label": "Dark",
+          "expanded": null
+        },
+        {
+          "label": "C",
+          "expanded": "false"
+        },
+        {
+          "label": "Collapse",
+          "expanded": null
+        },
+        {
+          "label": "Close navigation",
+          "expanded": null
+        },
+        {
+          "label": "Close AI Assistant",
+          "expanded": null
+        },
+        {
+          "label": "Ask AI",
+          "expanded": null
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Security",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "headings": [
+        "Security"
+      ],
+      "links": [
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Search…Ctrl K",
+          "expanded": null
+        },
+        {
+          "label": "Classic cPanel Theme",
+          "expanded": null
+        },
+        {
+          "label": "Help",
+          "expanded": "false"
+        },
+        {
+          "label": "Notifications",
+          "expanded": "false"
+        },
+        {
+          "label": "Light",
+          "expanded": null
+        },
+        {
+          "label": "System",
+          "expanded": null
+        },
+        {
+          "label": "Dark",
+          "expanded": null
+        },
+        {
+          "label": "C",
+          "expanded": "false"
+        },
+        {
+          "label": "Collapse",
+          "expanded": null
+        },
+        {
+          "label": "Close navigation",
+          "expanded": null
+        },
+        {
+          "label": "Close AI Assistant",
+          "expanded": null
+        },
+        {
+          "label": "Ask AI",
+          "expanded": null
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Performance",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "headings": [
+        "Performance"
+      ],
+      "links": [
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "cPanel",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Dashboard",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Websites & Apps",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Email",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Files",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Databases",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Security",
+          "path": "/frontend/meridian/index.html"
+        },
+        {
+          "label": "Performance",
+          "path": "/frontend/meridian/index.html"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Search…Ctrl K",
+          "expanded": null
+        },
+        {
+          "label": "Classic cPanel Theme",
+          "expanded": null
+        },
+        {
+          "label": "Help",
+          "expanded": "false"
+        },
+        {
+          "label": "Notifications",
+          "expanded": "false"
+        },
+        {
+          "label": "Light",
+          "expanded": null
+        },
+        {
+          "label": "System",
+          "expanded": null
+        },
+        {
+          "label": "Dark",
+          "expanded": null
+        },
+        {
+          "label": "C",
+          "expanded": "false"
+        },
+        {
+          "label": "Collapse",
+          "expanded": null
+        },
+        {
+          "label": "Close navigation",
+          "expanded": null
+        },
+        {
+          "label": "By Websites",
+          "expanded": null
+        },
+        {
+          "label": "Recent Errors",
+          "expanded": null
+        },
+        {
+          "label": "Close AI Assistant",
+          "expanded": null
+        },
+        {
+          "label": "Ask AI",
+          "expanded": null
+        }
+      ],
+      "fields": []
+    }
+  ]
+}

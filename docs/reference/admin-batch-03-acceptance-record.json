@@ -1,0 +1,170 @@
+{
+  "scope": "Admin WHM batch03; create with initial panel password accepted, finite quota/contact/panel-password operational but not full WHM parity",
+  "deployment": {
+    "host": "150.95.105.71",
+    "admin_url": "https://hostingmail.minhtech.com.vn:2087",
+    "schema": 4,
+    "panel_sha256": "b42c7a45cee00fbf34e3b12ff59f4ce81a45202cf8fc4808076b987b3bc3eff9",
+    "agent_sha256": "dd28aa073ab33de0276a99d06e5c8f67c5cd18ffb2112fcfc81bae9c86d58910",
+    "agent_changed": false,
+    "js_asset": "index-BC52pzTf.js",
+    "css_asset": "index-CgOQy92R.css",
+    "protected_panel_index_db_backup": "/opt/hosting-native/backups/admin-batch-03-20261208T170852Z",
+    "final_ui_backup": "/opt/hosting-native/backups/admin-batch-03-ui-20261208T172924Z"
+  },
+  "migration": {
+    "version": 4,
+    "name": "account-disk-quota",
+    "checksum": "41c302b330ad613c22e27b5ece0fd7ba971b1f59d2af9ec4cc9aeb6f74098670",
+    "previous_migrations_unchanged": true,
+    "rollback_requires_all_overrides_null": true
+  },
+  "tests": {
+    "frontend_pass": 301,
+    "frontend_fail": 0,
+    "linux_postgresql_control_pass": 251,
+    "skipped": [
+      "TestIntegrationTenantDatabaseNativeBothEngines"
+    ],
+    "typescript_vite_build": true,
+    "go_vet": true
+  },
+  "native": {
+    "success": true,
+    "checks": [
+      "optional create password provisions revision 1 atomically; tenant password login succeeds after native job",
+      "own contact update uses expected email, replays exactly and rejects stale comparison",
+      "9 MiB override preserves package; actual kernel limit and HTTP 503, exact replay and stale 409 verified",
+      "over-limit file viewing/shrinking edit/delete work; owned UID trim triggers automatic HTTP 200 recovery",
+      "null restores base 128 MiB; business clears override and bumps revision while preserving billing/admin locks",
+      "own tenant panel password rotation: old password/cookie 401, new password and cookie 200",
+      "disabling own tenant password invalidates current session and rejects password login",
+      "own native account/UID/vhost/slice/quota removed; tenant credentials disabled; no packages created"
+    ],
+    "summary": {
+      "create_time_panel_password_login": true,
+      "automatic_quota_recovery": true,
+      "tenant_password_session_revocation": true,
+      "existing_packages_unchanged": true,
+      "native_account_removed": true,
+      "cleanup_errors": 0
+    },
+    "failure_stage": null,
+    "completed_at": "2026-12-08T17:11:00.904726+00:00"
+  },
+  "rollout_rehearsal": {
+    "pass": true,
+    "isolated_database": true,
+    "checks": [
+      "new binary migrates v4",
+      "old binary refuses v4",
+      "guarded no-override rollback permits old v3",
+      "re-migration succeeds",
+      "custom quota blocks rollback and remains intact",
+      "empty migration ledger blocks rollback"
+    ]
+  },
+  "native_browser_cleanup": {
+    "pass": true,
+    "browser_accounts_native_removed": 6,
+    "credentials_disabled": true,
+    "mutations": false
+  },
+  "public": {
+    "pass": true,
+    "username": "b03uixez4z15",
+    "account_id": "host_76823abf21a35a79dc8129a2",
+    "checks": [
+      "UI creates hosting with initial panel password; native job and user login succeed; secret not persisted",
+      "UI custom 9 MiB quota verifies job, revision and native usage; package unchanged",
+      "UI reset restores package quota with a new revision",
+      "package change explicitly warns and resets custom quota with a new revision",
+      "dedicated Modify Account saves own contact email and confirms readback",
+      "dedicated panel password rotation clears input, rejects old password/session and permits new password",
+      "password disable works; clean saved forms navigate without spurious discard prompts"
+    ],
+    "dialogs": [],
+    "cleanup": true
+  },
+  "public_negative": {
+    "pass": true,
+    "checks": [
+      "Create menu reopens fresh form after cancel",
+      "create 503 masks secret, clears inputs, freezes fields and retries exact key/body with working initial password",
+      "quota 503 freezes request, blocks navigation and safely replays exact key/body",
+      "quota page rejects tenant role before chooser"
+    ],
+    "username": "b03negxeyv401",
+    "account_id": "host_a706bc05bc154483524be0c3",
+    "cleanup": true
+  },
+  "reference": {
+    "host": "118.27.117.204",
+    "version": "11.138.0.37",
+    "mutations": false,
+    "pages": [
+      "Quota Modification",
+      "Password Modification",
+      "Modify an Account",
+      "Create a New Account"
+    ]
+  },
+  "review": {
+    "subagents": 3,
+    "agy": "supplied quota source/rollback SQL review only, surrounding helpers not independently inspected",
+    "fixes": [
+      "initial secret clearing/credential epoch/frozen retry",
+      "same Create menu reopens form with guarded remount",
+      "uncertain close forces fresh username lookup",
+      "accurate embedded dirty callbacks remove spurious navigation prompts",
+      "rollback rejects null migration ledger"
+    ]
+  },
+  "accepted_actions": [
+    "WHM.ACCOUNT_FUNCTIONS.CREATE_A_NEW_ACCOUNT.CREATE"
+  ],
+  "still_open": {
+    "WHM.ACCOUNT_FUNCTIONS.QUOTA_MODIFICATION.SET": "finite 8MiB-8GiB works, Unlimited/bulk/full UI missing",
+    "WHM.ACCOUNT_FUNCTIONS.PASSWORD_MODIFICATION.CHANGE": "panel-only; OS/SFTP/Digest/full WHM workflow missing",
+    "WHM.ACCOUNT_FUNCTIONS.MODIFY_AN_ACCOUNT.IDENTITY": "contact email only; primary domain/locale missing",
+    "WHM.ACCOUNT_FUNCTIONS.CREATE_A_NEW_ACCOUNT.PACKAGE": "package selection works; manual resource limits/full options missing"
+  },
+  "final_health": {
+    "admin_2087": true,
+    "user_2083": true,
+    "panel_active": true,
+    "agent_active": true
+  },
+  "progress_snapshot": {
+    "scope": "WHM admin only; equal-weight checklist counts, not effort/time estimates",
+    "actions_total": 454,
+    "actions_accepted": 7,
+    "actions_remaining": 447,
+    "actions_remaining_percent": 98.46,
+    "tools_total": 255,
+    "tools_complete": 2,
+    "tools_remaining": 253,
+    "tools_remaining_percent": 99.22,
+    "groups_total": 32,
+    "implementation_counts": {
+      "partial": 34,
+      "done": 12,
+      "missing": 408
+    },
+    "implementation_missing_percent": 89.87
+  },
+  "screenshots": [
+    "output/playwright/batch03-contact-1440.png",
+    "output/playwright/batch03-contact-390.png",
+    "output/playwright/batch03-create-password-1440.png",
+    "output/playwright/batch03-create-password-390.png",
+    "output/playwright/batch03-password-1440.png",
+    "output/playwright/batch03-password-390.png",
+    "output/playwright/batch03-quota-custom-1440.png",
+    "output/playwright/batch03-quota-custom-390.png",
+    "output/playwright/batch03-reference-Create-a-New-Account.png",
+    "output/playwright/batch03-reference-Modify-an-Account.png",
+    "output/playwright/batch03-reference-Password-Modification.png",
+    "output/playwright/batch03-reference-Quota-Modification.png"
+  ]
+}

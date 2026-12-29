@@ -1,0 +1,1787 @@
+[
+  {
+    "id": "Account Information|List Accounts",
+    "group": "Account Information",
+    "label": "List Accounts",
+    "source": "https://docs.cpanel.net/whm/account-information/list-accounts/",
+    "legacy": false
+  },
+  {
+    "id": "Account Information|List Parked Domains",
+    "group": "Account Information",
+    "label": "List Parked Domains",
+    "source": "https://docs.cpanel.net/whm/account-information/list-parked-domains/",
+    "legacy": false
+  },
+  {
+    "id": "Account Information|List Subdomains",
+    "group": "Account Information",
+    "label": "List Subdomains",
+    "source": "https://docs.cpanel.net/whm/account-information/list-subdomains/",
+    "legacy": false
+  },
+  {
+    "id": "Account Information|List Suspended Accounts",
+    "group": "Account Information",
+    "label": "List Suspended Accounts",
+    "source": "https://docs.cpanel.net/whm/account-information/list-suspended-accounts/",
+    "legacy": false
+  },
+  {
+    "id": "Account Information|Show Accounts Over Quota",
+    "group": "Account Information",
+    "label": "Show Accounts Over Quota",
+    "source": "https://docs.cpanel.net/whm/account-information/show-accounts-over-quota/",
+    "legacy": false
+  },
+  {
+    "id": "Account Information|View Bandwidth Usage",
+    "group": "Account Information",
+    "label": "View Bandwidth Usage",
+    "source": "https://docs.cpanel.net/whm/account-information/view-bandwidth-usage/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Change Site's IP Address",
+    "group": "Account Functions",
+    "label": "Change Site's IP Address",
+    "source": "https://docs.cpanel.net/whm/account-functions/change-site-ip-address/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Create a New Account",
+    "group": "Account Functions",
+    "label": "Create a New Account",
+    "source": "https://docs.cpanel.net/whm/account-functions/create-a-new-account/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Email All Users",
+    "group": "Account Functions",
+    "label": "Email All Users",
+    "source": "https://docs.cpanel.net/whm/account-functions/email-all-users/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Force Password Change",
+    "group": "Account Functions",
+    "label": "Force Password Change",
+    "source": "https://docs.cpanel.net/whm/account-functions/force-password-change/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Limit Bandwidth Usage",
+    "group": "Account Functions",
+    "label": "Limit Bandwidth Usage",
+    "source": "https://docs.cpanel.net/whm/account-functions/limit-bandwidth-usage/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Manage Account Suspension",
+    "group": "Account Functions",
+    "label": "Manage Account Suspension",
+    "source": "https://docs.cpanel.net/whm/account-functions/manage-account-suspension/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Manage Demo Mode",
+    "group": "Account Functions",
+    "label": "Manage Demo Mode",
+    "source": "https://docs.cpanel.net/whm/account-functions/manage-demo-mode/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Manage Shell Access",
+    "group": "Account Functions",
+    "label": "Manage Shell Access",
+    "source": "https://docs.cpanel.net/whm/account-functions/manage-shell-access/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Modify an Account",
+    "group": "Account Functions",
+    "label": "Modify an Account",
+    "source": "https://docs.cpanel.net/whm/account-functions/modify-an-account/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Password Modification",
+    "group": "Account Functions",
+    "label": "Password Modification",
+    "source": "https://docs.cpanel.net/whm/account-functions/password-modification/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Quota Modification",
+    "group": "Account Functions",
+    "label": "Quota Modification",
+    "source": "https://docs.cpanel.net/whm/account-functions/quota-modification/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Raw Apache Log Download",
+    "group": "Account Functions",
+    "label": "Raw Apache Log Download",
+    "source": "https://docs.cpanel.net/whm/account-functions/raw-apache-log-download/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Raw FTP Log Download",
+    "group": "Account Functions",
+    "label": "Raw FTP Log Download",
+    "source": "https://docs.cpanel.net/whm/account-functions/raw-ftp-log-download/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Raw NGINX Log Download",
+    "group": "Account Functions",
+    "label": "Raw NGINX Log Download",
+    "source": "https://docs.cpanel.net/whm/account-functions/raw-nginx-log-download/",
+    "legacy": true
+  },
+  {
+    "id": "Account Functions|Rearrange an Account",
+    "group": "Account Functions",
+    "label": "Rearrange an Account",
+    "source": "https://docs.cpanel.net/whm/account-functions/rearrange-an-account/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Reset Account Bandwidth Limit",
+    "group": "Account Functions",
+    "label": "Reset Account Bandwidth Limit",
+    "source": "https://docs.cpanel.net/whm/account-functions/reset-account-bandwidth-limit/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Skeleton Directory",
+    "group": "Account Functions",
+    "label": "Skeleton Directory",
+    "source": "https://docs.cpanel.net/whm/account-functions/skeleton-directory/",
+    "legacy": true
+  },
+  {
+    "id": "Account Functions|Terminate Accounts",
+    "group": "Account Functions",
+    "label": "Terminate Accounts",
+    "source": "https://docs.cpanel.net/whm/account-functions/terminate-accounts/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Unsuspend Bandwidth Exceeders",
+    "group": "Account Functions",
+    "label": "Unsuspend Bandwidth Exceeders",
+    "source": "https://docs.cpanel.net/whm/account-functions/unsuspend-bandwidth-exceeders/",
+    "legacy": false
+  },
+  {
+    "id": "Account Functions|Upgrade/Downgrade an Account",
+    "group": "Account Functions",
+    "label": "Upgrade/Downgrade an Account",
+    "source": "https://docs.cpanel.net/whm/account-functions/upgrade-downgrade-an-account/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Add a DNS Zone",
+    "group": "DNS Functions",
+    "label": "Add a DNS Zone",
+    "source": "https://docs.cpanel.net/whm/dns-functions/add-a-dns-zone/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Add an A Entry for Your Hostname",
+    "group": "DNS Functions",
+    "label": "Add an A Entry for Your Hostname",
+    "source": "https://docs.cpanel.net/whm/dns-functions/add-an-a-entry-for-your-hostname/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Delete a DNS Zone",
+    "group": "DNS Functions",
+    "label": "Delete a DNS Zone",
+    "source": "https://docs.cpanel.net/whm/dns-functions/delete-a-dns-zone/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|DNS Zone Manager",
+    "group": "DNS Functions",
+    "label": "DNS Zone Manager",
+    "source": "https://docs.cpanel.net/whm/dns-functions/dns-zone-manager/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Edit Zone Templates",
+    "group": "DNS Functions",
+    "label": "Edit Zone Templates",
+    "source": "https://docs.cpanel.net/whm/dns-functions/edit-zone-templates/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Email DNS Record Manager",
+    "group": "DNS Functions",
+    "label": "Email DNS Record Manager",
+    "source": "https://docs.cpanel.net/whm/dns-functions/email-dns-record-manager/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Email Routing Configuration",
+    "group": "DNS Functions",
+    "label": "Email Routing Configuration",
+    "source": "https://docs.cpanel.net/whm/dns-functions/email-routing-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Enable DKIM/SPF Globally",
+    "group": "DNS Functions",
+    "label": "Enable DKIM/SPF Globally",
+    "source": "https://docs.cpanel.net/whm/dns-functions/enable-dkim-spf-globally/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Nameserver Record Report",
+    "group": "DNS Functions",
+    "label": "Nameserver Record Report",
+    "source": "https://docs.cpanel.net/whm/dns-functions/nameserver-record-report/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Park a Domain",
+    "group": "DNS Functions",
+    "label": "Park a Domain",
+    "source": "https://docs.cpanel.net/whm/dns-functions/park-a-domain/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Perform a DNS Cleanup",
+    "group": "DNS Functions",
+    "label": "Perform a DNS Cleanup",
+    "source": "https://docs.cpanel.net/whm/dns-functions/perform-a-dns-cleanup/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Set Zone Time to Live (TTL)",
+    "group": "DNS Functions",
+    "label": "Set Zone Time to Live (TTL)",
+    "source": "https://docs.cpanel.net/whm/dns-functions/set-zone-time-to-live/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Setup/Edit Domain Forwarding",
+    "group": "DNS Functions",
+    "label": "Setup/Edit Domain Forwarding",
+    "source": "https://docs.cpanel.net/whm/dns-functions/setup-edit-domain-forwarding/",
+    "legacy": false
+  },
+  {
+    "id": "DNS Functions|Synchronize DNS Records",
+    "group": "DNS Functions",
+    "label": "Synchronize DNS Records",
+    "source": "https://docs.cpanel.net/whm/dns-functions/synchronize-dns-records/",
+    "legacy": false
+  },
+  {
+    "id": "System Health|Background Process Killer",
+    "group": "System Health",
+    "label": "Background Process Killer",
+    "source": "https://docs.cpanel.net/whm/system-health/background-process-killer/",
+    "legacy": false
+  },
+  {
+    "id": "System Health|Process Manager",
+    "group": "System Health",
+    "label": "Process Manager",
+    "source": "https://docs.cpanel.net/whm/system-health/process-manager/",
+    "legacy": false
+  },
+  {
+    "id": "System Health|Show Current Disk Usage",
+    "group": "System Health",
+    "label": "Show Current Disk Usage",
+    "source": "https://docs.cpanel.net/whm/system-health/show-current-disk-usage/",
+    "legacy": false
+  },
+  {
+    "id": "System Health|Show Current Running Processes",
+    "group": "System Health",
+    "label": "Show Current Running Processes",
+    "source": "https://docs.cpanel.net/whm/system-health/show-current-running-processes/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Basic WebHost Manager Setup",
+    "group": "Server Configuration",
+    "label": "Basic WebHost Manager Setup",
+    "source": "https://docs.cpanel.net/whm/server-configuration/basic-webhost-manager-setup/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Change Root Password",
+    "group": "Server Configuration",
+    "label": "Change Root Password",
+    "source": "https://docs.cpanel.net/whm/server-configuration/change-root-password/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|CloudLinux Manager",
+    "group": "Server Configuration",
+    "label": "CloudLinux Manager",
+    "source": "https://docs.cpanel.net/whm/server-configuration/cloudlinux-manager/",
+    "legacy": true
+  },
+  {
+    "id": "Server Configuration|Configure cPanel Analytics",
+    "group": "Server Configuration",
+    "label": "Configure cPanel Analytics",
+    "source": "https://docs.cpanel.net/whm/server-configuration/configure-cpanel-analytics/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Configure cPanel Cron Jobs",
+    "group": "Server Configuration",
+    "label": "Configure cPanel Cron Jobs",
+    "source": "https://docs.cpanel.net/whm/server-configuration/configure-cpanel-cron-jobs/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Enable Quotas on a Virtuozzo VPS",
+    "group": "Server Configuration",
+    "label": "Enable Quotas on a Virtuozzo VPS",
+    "source": "https://docs.cpanel.net/whm/server-configuration/enable-quotas-on-a-virtuozzo-vps/",
+    "legacy": true
+  },
+  {
+    "id": "Server Configuration|Initial Quota Setup",
+    "group": "Server Configuration",
+    "label": "Initial Quota Setup",
+    "source": "https://docs.cpanel.net/whm/server-configuration/initial-quota-setup/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Link Server Nodes",
+    "group": "Server Configuration",
+    "label": "Link Server Nodes",
+    "source": "https://docs.cpanel.net/whm/server-configuration/link-server-nodes/",
+    "legacy": true
+  },
+  {
+    "id": "Server Configuration|Server Profile",
+    "group": "Server Configuration",
+    "label": "Server Profile",
+    "source": "https://docs.cpanel.net/whm/server-configuration/server-profile/",
+    "legacy": true
+  },
+  {
+    "id": "Server Configuration|Statistics Software Configuration",
+    "group": "Server Configuration",
+    "label": "Statistics Software Configuration",
+    "source": "https://docs.cpanel.net/whm/server-configuration/statistics-software-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Terminal in WHM",
+    "group": "Server Configuration",
+    "label": "Terminal in WHM",
+    "source": "https://docs.cpanel.net/whm/server-configuration/terminal-in-whm/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|The WHM Marketplace",
+    "group": "Server Configuration",
+    "label": "The WHM Marketplace",
+    "source": "https://docs.cpanel.net/whm/server-configuration/whm-marketplace/",
+    "legacy": true
+  },
+  {
+    "id": "Server Configuration|Tweak Settings",
+    "group": "Server Configuration",
+    "label": "Tweak Settings",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Update Preferences",
+    "group": "Server Configuration",
+    "label": "Update Preferences",
+    "source": "https://docs.cpanel.net/whm/server-configuration/update-preferences/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Email Deliverability in WHM",
+    "group": "Email",
+    "label": "Email Deliverability in WHM",
+    "source": "https://docs.cpanel.net/whm/email/email-deliverability-in-whm/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Filter Incoming Emails by Country",
+    "group": "Email",
+    "label": "Filter Incoming Emails by Country",
+    "source": "https://docs.cpanel.net/whm/email/filter-incoming-emails-by-country/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Filter Incoming Emails by Domain",
+    "group": "Email",
+    "label": "Filter Incoming Emails by Domain",
+    "source": "https://docs.cpanel.net/whm/email/filter-incoming-emails-by-domain/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Greylisting",
+    "group": "Email",
+    "label": "Greylisting",
+    "source": "https://docs.cpanel.net/whm/email/greylisting/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Mail Delivery Reports",
+    "group": "Email",
+    "label": "Mail Delivery Reports",
+    "source": "https://docs.cpanel.net/whm/email/mail-delivery-reports/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Mail Queue Manager",
+    "group": "Email",
+    "label": "Mail Queue Manager",
+    "source": "https://docs.cpanel.net/whm/email/mail-queue-manager/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Mail Troubleshooter",
+    "group": "Email",
+    "label": "Mail Troubleshooter",
+    "source": "https://docs.cpanel.net/whm/email/mail-troubleshooter/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Mailbox Conversion",
+    "group": "Email",
+    "label": "Mailbox Conversion",
+    "source": "https://docs.cpanel.net/whm/email/mailbox-conversion/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Repair Mailbox Permissions",
+    "group": "Email",
+    "label": "Repair Mailbox Permissions",
+    "source": "https://docs.cpanel.net/whm/email/repair-mailbox-permissions/",
+    "legacy": false
+  },
+  {
+    "id": "Email|Spamd Startup Configuration",
+    "group": "Email",
+    "label": "Spamd Startup Configuration",
+    "source": "https://docs.cpanel.net/whm/email/spamd-startup-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Email|View Mail Statistics Summary",
+    "group": "Email",
+    "label": "View Mail Statistics Summary",
+    "source": "https://docs.cpanel.net/whm/email/view-mail-statistics-summary/",
+    "legacy": false
+  },
+  {
+    "id": "Email|View Relayers",
+    "group": "Email",
+    "label": "View Relayers",
+    "source": "https://docs.cpanel.net/whm/email/view-relayers/",
+    "legacy": false
+  },
+  {
+    "id": "Email|View Sent Summary",
+    "group": "Email",
+    "label": "View Sent Summary",
+    "source": "https://docs.cpanel.net/whm/email/view-sent-summary/",
+    "legacy": false
+  },
+  {
+    "id": "The WHM Interface|Getting Started in WHM",
+    "group": "The WHM Interface",
+    "label": "Getting Started in WHM",
+    "source": "https://docs.cpanel.net/whm/the-whm-interface/getting-started/",
+    "legacy": false
+  },
+  {
+    "id": "The WHM Interface|The WHM Interface",
+    "group": "The WHM Interface",
+    "label": "The WHM Interface",
+    "source": "https://docs.cpanel.net/whm/the-whm-interface/the-whm-interface/",
+    "legacy": false
+  },
+  {
+    "id": "Backup|Backup Configuration",
+    "group": "Backup",
+    "label": "Backup Configuration",
+    "source": "https://docs.cpanel.net/whm/backup/backup-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Backup|Backup Restoration",
+    "group": "Backup",
+    "label": "Backup Restoration",
+    "source": "https://docs.cpanel.net/whm/backup/backup-restoration/",
+    "legacy": false
+  },
+  {
+    "id": "Backup|Backup System Migration",
+    "group": "Backup",
+    "label": "Backup System Migration",
+    "source": "https://docs.cpanel.net/whm/backup/backup-system-migration/",
+    "legacy": true
+  },
+  {
+    "id": "Backup|Backup User Selection",
+    "group": "Backup",
+    "label": "Backup User Selection",
+    "source": "https://docs.cpanel.net/whm/backup/backup-user-selection/",
+    "legacy": false
+  },
+  {
+    "id": "Backup|File and Directory Restoration for WHM",
+    "group": "Backup",
+    "label": "File and Directory Restoration for WHM",
+    "source": "https://docs.cpanel.net/whm/backup/file-and-directory-restoration-for-whm/",
+    "legacy": false
+  },
+  {
+    "id": "Clusters|Configuration Cluster",
+    "group": "Clusters",
+    "label": "Configuration Cluster",
+    "source": "https://docs.cpanel.net/whm/clusters/configuration-cluster/",
+    "legacy": false
+  },
+  {
+    "id": "Clusters|DNS Cluster",
+    "group": "Clusters",
+    "label": "DNS Cluster",
+    "source": "https://docs.cpanel.net/whm/clusters/dns-cluster/",
+    "legacy": false
+  },
+  {
+    "id": "Clusters|Remote Access Key",
+    "group": "Clusters",
+    "label": "Remote Access Key",
+    "source": "https://docs.cpanel.net/whm/clusters/remote-access-key/",
+    "legacy": true
+  },
+  {
+    "id": "cPanel|Change Log",
+    "group": "cPanel",
+    "label": "Change Log",
+    "source": "https://docs.cpanel.net/whm/cpanel/change-log/",
+    "legacy": false
+  },
+  {
+    "id": "cPanel|Customization",
+    "group": "cPanel",
+    "label": "Customization",
+    "source": "https://docs.cpanel.net/whm/cpanel/customization/",
+    "legacy": false
+  },
+  {
+    "id": "cPanel|Install cPAddons Site Software",
+    "group": "cPanel",
+    "label": "Install cPAddons Site Software",
+    "source": "https://docs.cpanel.net/whm/cpanel/install-cpaddons-site-software/",
+    "legacy": false
+  },
+  {
+    "id": "cPanel|Manage cPAddons Site Software",
+    "group": "cPanel",
+    "label": "Manage cPAddons Site Software",
+    "source": "https://docs.cpanel.net/whm/cpanel/manage-cpaddons-site-software/",
+    "legacy": true
+  },
+  {
+    "id": "cPanel|Manage Plugins",
+    "group": "cPanel",
+    "label": "Manage Plugins",
+    "source": "https://docs.cpanel.net/whm/cpanel/manage-plugins/",
+    "legacy": false
+  },
+  {
+    "id": "cPanel|Modify cPanel & WHM News",
+    "group": "cPanel",
+    "label": "Modify cPanel & WHM News",
+    "source": "https://docs.cpanel.net/whm/cpanel/modify-cpanel-whm-news/",
+    "legacy": false
+  },
+  {
+    "id": "cPanel|Reset a Mailman Password",
+    "group": "cPanel",
+    "label": "Reset a Mailman Password",
+    "source": "https://docs.cpanel.net/whm/cpanel/reset-a-mailman-password/",
+    "legacy": true
+  },
+  {
+    "id": "cPanel|Upgrade to Latest Version",
+    "group": "cPanel",
+    "label": "Upgrade to Latest Version",
+    "source": "https://docs.cpanel.net/whm/cpanel/upgrade-to-latest-version/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Change Database Root Password",
+    "group": "Database Services",
+    "label": "Change Database Root Password",
+    "source": "https://docs.cpanel.net/whm/database-services/change-database-root-password/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Change Database User Password",
+    "group": "Database Services",
+    "label": "Change Database User Password",
+    "source": "https://docs.cpanel.net/whm/database-services/change-database-user-password/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Configure PostgreSQL",
+    "group": "Database Services",
+    "label": "Configure PostgreSQL",
+    "source": "https://docs.cpanel.net/whm/database-services/configure-postgresql/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Database Map Tool",
+    "group": "Database Services",
+    "label": "Database Map Tool",
+    "source": "https://docs.cpanel.net/whm/database-services/database-map-tool/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Edit Database Configuration",
+    "group": "Database Services",
+    "label": "Edit Database Configuration",
+    "source": "https://docs.cpanel.net/whm/database-services/edit-database-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Manage Database Access Hosts",
+    "group": "Database Services",
+    "label": "Manage Database Access Hosts",
+    "source": "https://docs.cpanel.net/whm/database-services/manage-database-access-hosts/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Manage Database Profiles",
+    "group": "Database Services",
+    "label": "Manage Database Profiles",
+    "source": "https://docs.cpanel.net/whm/database-services/manage-database-profiles/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Manage Database Users",
+    "group": "Database Services",
+    "label": "Manage Database Users",
+    "source": "https://docs.cpanel.net/whm/database-services/manage-database-users/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Manage Databases",
+    "group": "Database Services",
+    "label": "Manage Databases",
+    "source": "https://docs.cpanel.net/whm/database-services/manage-databases/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Repair Databases",
+    "group": "Database Services",
+    "label": "Repair Databases",
+    "source": "https://docs.cpanel.net/whm/database-services/repair-databases/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Show Database Processes",
+    "group": "Database Services",
+    "label": "Show Database Processes",
+    "source": "https://docs.cpanel.net/whm/database-services/show-database-processes/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|Upgrade Database Version",
+    "group": "Database Services",
+    "label": "Upgrade Database Version",
+    "source": "https://docs.cpanel.net/whm/database-services/upgrade-database-version/",
+    "legacy": false
+  },
+  {
+    "id": "Development|API Shell for WHM",
+    "group": "Development",
+    "label": "API Shell for WHM",
+    "source": "https://docs.cpanel.net/whm/development/api-shell-for-whm/",
+    "legacy": false
+  },
+  {
+    "id": "Development|Apps Managed by AppConfig",
+    "group": "Development",
+    "label": "Apps Managed by AppConfig",
+    "source": "https://docs.cpanel.net/whm/development/apps-managed-by-appconfig/",
+    "legacy": false
+  },
+  {
+    "id": "Development|cPanel Plugin File Generator",
+    "group": "Development",
+    "label": "cPanel Plugin File Generator",
+    "source": "https://docs.cpanel.net/whm/development/cpanel-plugin-file-generator/",
+    "legacy": false
+  },
+  {
+    "id": "Development|Manage API Tokens in WHM",
+    "group": "Development",
+    "label": "Manage API Tokens in WHM",
+    "source": "https://docs.cpanel.net/whm/development/manage-api-tokens-in-whm/",
+    "legacy": false
+  },
+  {
+    "id": "Development|Manage Hooks",
+    "group": "Development",
+    "label": "Manage Hooks",
+    "source": "https://docs.cpanel.net/whm/development/manage-hooks/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|Add a New IP Address",
+    "group": "IP Functions",
+    "label": "Add a New IP Address",
+    "source": "https://docs.cpanel.net/whm/ip-functions/add-a-new-ip-address/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|Assign IPv6 Address",
+    "group": "IP Functions",
+    "label": "Assign IPv6 Address",
+    "source": "https://docs.cpanel.net/whm/ip-functions/assign-ipv6-address/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|Configure Remote Service IPs",
+    "group": "IP Functions",
+    "label": "Configure Remote Service IPs",
+    "source": "https://docs.cpanel.net/whm/ip-functions/configure-remote-service-ips/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|IP Migration Wizard",
+    "group": "IP Functions",
+    "label": "IP Migration Wizard",
+    "source": "https://docs.cpanel.net/whm/ip-functions/ip-migration-wizard/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|IPv6 Address Ranges",
+    "group": "IP Functions",
+    "label": "IPv6 Address Ranges",
+    "source": "https://docs.cpanel.net/whm/ip-functions/ipv6-address-ranges/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|Rebuild the IP Address Pool",
+    "group": "IP Functions",
+    "label": "Rebuild the IP Address Pool",
+    "source": "https://docs.cpanel.net/whm/ip-functions/rebuild-the-ip-address-pool/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|Show IP Address Usage",
+    "group": "IP Functions",
+    "label": "Show IP Address Usage",
+    "source": "https://docs.cpanel.net/whm/ip-functions/show-ip-address-usage/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|Show or Delete Current IP Addresses",
+    "group": "IP Functions",
+    "label": "Show or Delete Current IP Addresses",
+    "source": "https://docs.cpanel.net/whm/ip-functions/show-or-delete-current-ip-addresses/",
+    "legacy": false
+  },
+  {
+    "id": "IP Functions|Show/Edit Reserved IPs",
+    "group": "IP Functions",
+    "label": "Show/Edit Reserved IPs",
+    "source": "https://docs.cpanel.net/whm/ip-functions/show-edit-reserved-ips/",
+    "legacy": false
+  },
+  {
+    "id": "Locales|Copy a Locale",
+    "group": "Locales",
+    "label": "Copy a Locale",
+    "source": "https://docs.cpanel.net/whm/locales/copy-a-locale/",
+    "legacy": false
+  },
+  {
+    "id": "Locales|Delete a Locale",
+    "group": "Locales",
+    "label": "Delete a Locale",
+    "source": "https://docs.cpanel.net/whm/locales/delete-a-locale/",
+    "legacy": false
+  },
+  {
+    "id": "Locales|Edit a Locale",
+    "group": "Locales",
+    "label": "Edit a Locale",
+    "source": "https://docs.cpanel.net/whm/locales/edit-a-locale/",
+    "legacy": false
+  },
+  {
+    "id": "Locales|Locale XML Download",
+    "group": "Locales",
+    "label": "Locale XML Download",
+    "source": "https://docs.cpanel.net/whm/locales/locale-xml-download/",
+    "legacy": false
+  },
+  {
+    "id": "Locales|Locale XML Upload",
+    "group": "Locales",
+    "label": "Locale XML Upload",
+    "source": "https://docs.cpanel.net/whm/locales/locale-xml-upload/",
+    "legacy": false
+  },
+  {
+    "id": "Locales|View Available Locales",
+    "group": "Locales",
+    "label": "View Available Locales",
+    "source": "https://docs.cpanel.net/whm/locales/view-available-locales/",
+    "legacy": false
+  },
+  {
+    "id": "Market|Market Provider Manager",
+    "group": "Market",
+    "label": "Market Provider Manager",
+    "source": "https://docs.cpanel.net/whm/market/market-provider-manager/",
+    "legacy": true
+  },
+  {
+    "id": "Multi Account Functions|Change Multiple Sites' IP Addresses",
+    "group": "Multi Account Functions",
+    "label": "Change Multiple Sites' IP Addresses",
+    "source": "https://docs.cpanel.net/whm/multi-account-functions/change-multiple-sites-ip-addresses/",
+    "legacy": false
+  },
+  {
+    "id": "Multi Account Functions|Modify/Upgrade Multiple Accounts",
+    "group": "Multi Account Functions",
+    "label": "Modify/Upgrade Multiple Accounts",
+    "source": "https://docs.cpanel.net/whm/multi-account-functions/modify-upgrade-multiple-accounts/",
+    "legacy": false
+  },
+  {
+    "id": "Networking Setup|Change Hostname",
+    "group": "Networking Setup",
+    "label": "Change Hostname",
+    "source": "https://docs.cpanel.net/whm/networking-setup/change-hostname/",
+    "legacy": false
+  },
+  {
+    "id": "Networking Setup|Resolver Configuration",
+    "group": "Networking Setup",
+    "label": "Resolver Configuration",
+    "source": "https://docs.cpanel.net/whm/networking-setup/resolver-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Packages|Add a Package",
+    "group": "Packages",
+    "label": "Add a Package",
+    "source": "https://docs.cpanel.net/whm/packages/add-a-package/",
+    "legacy": false
+  },
+  {
+    "id": "Packages|Delete a Package",
+    "group": "Packages",
+    "label": "Delete a Package",
+    "source": "https://docs.cpanel.net/whm/packages/delete-a-package/",
+    "legacy": false
+  },
+  {
+    "id": "Packages|Edit a Package",
+    "group": "Packages",
+    "label": "Edit a Package",
+    "source": "https://docs.cpanel.net/whm/packages/edit-a-package/",
+    "legacy": false
+  },
+  {
+    "id": "Packages|Feature Manager",
+    "group": "Packages",
+    "label": "Feature Manager",
+    "source": "https://docs.cpanel.net/whm/packages/feature-manager/",
+    "legacy": false
+  },
+  {
+    "id": "Plugins|Comet Backup",
+    "group": "Plugins",
+    "label": "Comet Backup",
+    "source": "https://docs.cpanel.net/whm/plugins/comet-backup/",
+    "legacy": true
+  },
+  {
+    "id": "Plugins|Configure ClamAV Scanner",
+    "group": "Plugins",
+    "label": "Configure ClamAV Scanner",
+    "source": "https://docs.cpanel.net/whm/plugins/configure-clamav-scanner/",
+    "legacy": true
+  },
+  {
+    "id": "Plugins|Server Monitoring (Powered by 360 Monitoring)",
+    "group": "Plugins",
+    "label": "Server Monitoring (Powered by 360 Monitoring)",
+    "source": "https://docs.cpanel.net/whm/plugins/server-monitoring/",
+    "legacy": true
+  },
+  {
+    "id": "Plugins|WP Toolkit for WHM",
+    "group": "Plugins",
+    "label": "WP Toolkit for WHM",
+    "source": "https://docs.cpanel.net/whm/plugins/wp-toolkit-for-whm/",
+    "legacy": true
+  },
+  {
+    "id": "Resellers|Change Ownership of Multiple Accounts",
+    "group": "Resellers",
+    "label": "Change Ownership of Multiple Accounts",
+    "source": "https://docs.cpanel.net/whm/resellers/change-ownership-of-multiple-accounts/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|Edit Reseller Nameservers and Privileges",
+    "group": "Resellers",
+    "label": "Edit Reseller Nameservers and Privileges",
+    "source": "https://docs.cpanel.net/whm/resellers/edit-reseller-nameservers-and-privileges/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|Email All Resellers",
+    "group": "Resellers",
+    "label": "Email All Resellers",
+    "source": "https://docs.cpanel.net/whm/resellers/email-all-resellers/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|Manage Reseller's IP Delegation",
+    "group": "Resellers",
+    "label": "Manage Reseller's IP Delegation",
+    "source": "https://docs.cpanel.net/whm/resellers/manage-resellers-ip-delegation/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|Manage Reseller's Shared IP",
+    "group": "Resellers",
+    "label": "Manage Reseller's Shared IP",
+    "source": "https://docs.cpanel.net/whm/resellers/manage-resellers-shared-ip/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|Reseller Center",
+    "group": "Resellers",
+    "label": "Reseller Center",
+    "source": "https://docs.cpanel.net/whm/resellers/reseller-center/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|Reset Resellers",
+    "group": "Resellers",
+    "label": "Reset Resellers",
+    "source": "https://docs.cpanel.net/whm/resellers/reset-resellers/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|Show Reseller Accounts",
+    "group": "Resellers",
+    "label": "Show Reseller Accounts",
+    "source": "https://docs.cpanel.net/whm/resellers/show-reseller-accounts/",
+    "legacy": false
+  },
+  {
+    "id": "Resellers|View Reseller Usage and Manage Account Status",
+    "group": "Resellers",
+    "label": "View Reseller Usage and Manage Account Status",
+    "source": "https://docs.cpanel.net/whm/resellers/view-reseller-usage-and-manage-account-status/",
+    "legacy": false
+  },
+  {
+    "id": "Restart Services|Restart Services",
+    "group": "Restart Services",
+    "label": "Restart Services",
+    "source": "https://docs.cpanel.net/whm/restart-services/restart-services/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Apache mod_userdir Tweak",
+    "group": "Security Center",
+    "label": "Apache mod_userdir Tweak",
+    "source": "https://docs.cpanel.net/whm/security-center/apache-mod_userdir-tweak/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Compiler Access",
+    "group": "Security Center",
+    "label": "Compiler Access",
+    "source": "https://docs.cpanel.net/whm/security-center/compiler-access/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Configure Security Policies",
+    "group": "Security Center",
+    "label": "Configure Security Policies",
+    "source": "https://docs.cpanel.net/whm/security-center/configure-security-policies/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|cPHulk Brute Force Protection",
+    "group": "Security Center",
+    "label": "cPHulk Brute Force Protection",
+    "source": "https://docs.cpanel.net/whm/security-center/cphulk-brute-force-protection/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Host Access Control",
+    "group": "Security Center",
+    "label": "Host Access Control",
+    "source": "https://docs.cpanel.net/whm/security-center/host-access-control/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Manage External Authentications",
+    "group": "Security Center",
+    "label": "Manage External Authentications",
+    "source": "https://docs.cpanel.net/whm/security-center/manage-external-authentications/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Manage root's SSH Keys",
+    "group": "Security Center",
+    "label": "Manage root's SSH Keys",
+    "source": "https://docs.cpanel.net/whm/security-center/manage-root-ssh-keys/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Manage Sudo Group Users",
+    "group": "Security Center",
+    "label": "Manage Sudo Group Users",
+    "source": "https://docs.cpanel.net/whm/security-center/manage-sudo-group-users/",
+    "legacy": true
+  },
+  {
+    "id": "Security Center|Manage Wheel Group Users",
+    "group": "Security Center",
+    "label": "Manage Wheel Group Users",
+    "source": "https://docs.cpanel.net/whm/security-center/manage-wheel-group-users/",
+    "legacy": true
+  },
+  {
+    "id": "Security Center|ModSecurity Configuration",
+    "group": "Security Center",
+    "label": "ModSecurity Configuration",
+    "source": "https://docs.cpanel.net/whm/security-center/modsecurity-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|ModSecurity Tools",
+    "group": "Security Center",
+    "label": "ModSecurity Tools",
+    "source": "https://docs.cpanel.net/whm/security-center/modsecurity-tools/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|ModSecurity Vendors",
+    "group": "Security Center",
+    "label": "ModSecurity Vendors",
+    "source": "https://docs.cpanel.net/whm/security-center/modsecurity-vendors/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Password Strength Configuration",
+    "group": "Security Center",
+    "label": "Password Strength Configuration",
+    "source": "https://docs.cpanel.net/whm/security-center/password-strength-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Security Advisor",
+    "group": "Security Center",
+    "label": "Security Advisor",
+    "source": "https://docs.cpanel.net/whm/security-center/security-advisor/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Security Questions",
+    "group": "Security Center",
+    "label": "Security Questions",
+    "source": "https://docs.cpanel.net/whm/security-center/security-questions/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Shell Fork Bomb Protection",
+    "group": "Security Center",
+    "label": "Shell Fork Bomb Protection",
+    "source": "https://docs.cpanel.net/whm/security-center/shell-fork-bomb-protection/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|SMTP Restrictions",
+    "group": "Security Center",
+    "label": "SMTP Restrictions",
+    "source": "https://docs.cpanel.net/whm/security-center/smtp-restrictions/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|SSH Password Authorization Tweak",
+    "group": "Security Center",
+    "label": "SSH Password Authorization Tweak",
+    "source": "https://docs.cpanel.net/whm/security-center/ssh-password-authorization-tweak/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Traceroute Enable/Disable",
+    "group": "Security Center",
+    "label": "Traceroute Enable/Disable",
+    "source": "https://docs.cpanel.net/whm/security-center/traceroute-enable-disable/",
+    "legacy": false
+  },
+  {
+    "id": "Security Center|Two-Factor Authentication for WHM",
+    "group": "Security Center",
+    "label": "Two-Factor Authentication for WHM",
+    "source": "https://docs.cpanel.net/whm/security-center/two-factor-authentication-for-whm/",
+    "legacy": false
+  },
+  {
+    "id": "Server Contacts|Contact Manager",
+    "group": "Server Contacts",
+    "label": "Contact Manager",
+    "source": "https://docs.cpanel.net/whm/server-contacts/contact-manager/",
+    "legacy": false
+  },
+  {
+    "id": "Server Contacts|Edit System Mail Preferences",
+    "group": "Server Contacts",
+    "label": "Edit System Mail Preferences",
+    "source": "https://docs.cpanel.net/whm/server-contacts/edit-system-mail-preferences/",
+    "legacy": false
+  },
+  {
+    "id": "Server Status|Apache Status",
+    "group": "Server Status",
+    "label": "Apache Status",
+    "source": "https://docs.cpanel.net/whm/server-status/apache-status/",
+    "legacy": false
+  },
+  {
+    "id": "Server Status|Daily Process Log",
+    "group": "Server Status",
+    "label": "Daily Process Log",
+    "source": "https://docs.cpanel.net/whm/server-status/daily-process-log/",
+    "legacy": false
+  },
+  {
+    "id": "Server Status|Server Information",
+    "group": "Server Status",
+    "label": "Server Information",
+    "source": "https://docs.cpanel.net/whm/server-status/server-information/",
+    "legacy": false
+  },
+  {
+    "id": "Server Status|Service Status",
+    "group": "Server Status",
+    "label": "Service Status",
+    "source": "https://docs.cpanel.net/whm/server-status/service-status/",
+    "legacy": false
+  },
+  {
+    "id": "Server Status|Task Queue Monitor",
+    "group": "Server Status",
+    "label": "Task Queue Monitor",
+    "source": "https://docs.cpanel.net/whm/server-status/task-queue-monitor/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Apache Configuration",
+    "group": "Service Configuration",
+    "label": "Apache Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/apache-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|cPanel Log Rotation Configuration",
+    "group": "Service Configuration",
+    "label": "cPanel Log Rotation Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/cpanel-log-rotation-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|cPanel Web Disk Configuration",
+    "group": "Service Configuration",
+    "label": "cPanel Web Disk Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/cpanel-web-disk-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|cPanel Web Services Configuration",
+    "group": "Service Configuration",
+    "label": "cPanel Web Services Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/cpanel-web-services-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|DirectoryIndex Priority",
+    "group": "Service Configuration",
+    "label": "DirectoryIndex Priority",
+    "source": "https://docs.cpanel.net/whm/service-configuration/directoryindex-priority/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Exim Configuration Manager",
+    "group": "Service Configuration",
+    "label": "Exim Configuration Manager",
+    "source": "https://docs.cpanel.net/whm/service-configuration/exim-configuration-manager/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Exim Configuration Manager Basic Editor",
+    "group": "Service Configuration",
+    "label": "Exim Configuration Manager Basic Editor",
+    "source": "https://docs.cpanel.net/whm/service-configuration/exim-configuration-manager-basic-editor/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|FTP Server Configuration",
+    "group": "Service Configuration",
+    "label": "FTP Server Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/ftp-server-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|FTP Server Selection",
+    "group": "Service Configuration",
+    "label": "FTP Server Selection",
+    "source": "https://docs.cpanel.net/whm/service-configuration/ftp-server-selection/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Global Configuration",
+    "group": "Service Configuration",
+    "label": "Global Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/global-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Include Editor",
+    "group": "Service Configuration",
+    "label": "Include Editor",
+    "source": "https://docs.cpanel.net/whm/service-configuration/include-editor/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Log Rotation",
+    "group": "Service Configuration",
+    "label": "Log Rotation",
+    "source": "https://docs.cpanel.net/whm/service-configuration/log-rotation/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Mailserver Configuration",
+    "group": "Service Configuration",
+    "label": "Mailserver Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/mailserver-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Manage Service SSL Certificates",
+    "group": "Service Configuration",
+    "label": "Manage Service SSL Certificates",
+    "source": "https://docs.cpanel.net/whm/service-configuration/manage-service-ssl-certificates/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Memory Usage Restrictions",
+    "group": "Service Configuration",
+    "label": "Memory Usage Restrictions",
+    "source": "https://docs.cpanel.net/whm/service-configuration/memory-usage-restrictions/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Nameserver Selection",
+    "group": "Service Configuration",
+    "label": "Nameserver Selection",
+    "source": "https://docs.cpanel.net/whm/service-configuration/nameserver-selection/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Piped Log Configuration",
+    "group": "Service Configuration",
+    "label": "Piped Log Configuration",
+    "source": "https://docs.cpanel.net/whm/service-configuration/piped-log-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Reserved IP Address Editor",
+    "group": "Service Configuration",
+    "label": "Reserved IP Address Editor",
+    "source": "https://docs.cpanel.net/whm/service-configuration/reserved-ip-address-editor/",
+    "legacy": false
+  },
+  {
+    "id": "Service Configuration|Service Manager",
+    "group": "Service Configuration",
+    "label": "Service Manager",
+    "source": "https://docs.cpanel.net/whm/service-configuration/service-manager/",
+    "legacy": false
+  },
+  {
+    "id": "Software|EasyApache 4 Interface",
+    "group": "Software",
+    "label": "EasyApache 4 Interface",
+    "source": "https://docs.cpanel.net/whm/software/easyapache-4-interface/",
+    "legacy": false
+  },
+  {
+    "id": "Software|Install a Perl Module",
+    "group": "Software",
+    "label": "Install a Perl Module",
+    "source": "https://docs.cpanel.net/whm/software/install-a-perl-module/",
+    "legacy": false
+  },
+  {
+    "id": "Software|Install Distro Packages",
+    "group": "Software",
+    "label": "Install Distro Packages",
+    "source": "https://docs.cpanel.net/whm/software/install-distro-packages/",
+    "legacy": false
+  },
+  {
+    "id": "Software|Module Installers",
+    "group": "Software",
+    "label": "Module Installers",
+    "source": "https://docs.cpanel.net/whm/software/module-installers/",
+    "legacy": false
+  },
+  {
+    "id": "Software|MultiPHP INI Editor for WHM",
+    "group": "Software",
+    "label": "MultiPHP INI Editor for WHM",
+    "source": "https://docs.cpanel.net/whm/software/multiphp-ini-editor/",
+    "legacy": false
+  },
+  {
+    "id": "Software|MultiPHP Manager for WHM",
+    "group": "Software",
+    "label": "MultiPHP Manager for WHM",
+    "source": "https://docs.cpanel.net/whm/software/multiphp-manager-for-whm/",
+    "legacy": false
+  },
+  {
+    "id": "Software|MultiPHP Manager for WHM System Settings",
+    "group": "Software",
+    "label": "MultiPHP Manager for WHM System Settings",
+    "source": "https://docs.cpanel.net/whm/software/multiphp-manager-for-whm-system-settings/",
+    "legacy": false
+  },
+  {
+    "id": "Software|MultiPHP Manager for WHM User Domain Settings",
+    "group": "Software",
+    "label": "MultiPHP Manager for WHM User Domain Settings",
+    "source": "https://docs.cpanel.net/whm/software/multiphp-manager-for-whm-user-domain-settings/",
+    "legacy": false
+  },
+  {
+    "id": "Software|NGINX Manager",
+    "group": "Software",
+    "label": "NGINX Manager",
+    "source": "https://docs.cpanel.net/whm/software/nginx-manager/",
+    "legacy": true
+  },
+  {
+    "id": "Software|PHP Extensions and Applications Package",
+    "group": "Software",
+    "label": "PHP Extensions and Applications Package",
+    "source": "https://docs.cpanel.net/whm/software/php-extensions-and-applications-package/",
+    "legacy": false
+  },
+  {
+    "id": "Software|PHP PECL",
+    "group": "Software",
+    "label": "PHP PECL",
+    "source": "https://docs.cpanel.net/whm/software/php-pecl/",
+    "legacy": false
+  },
+  {
+    "id": "Software|Rebuild RPM Database",
+    "group": "Software",
+    "label": "Rebuild RPM Database",
+    "source": "https://docs.cpanel.net/whm/software/rebuild-rpm-database/",
+    "legacy": true
+  },
+  {
+    "id": "Software|Ruby Gem Installer",
+    "group": "Software",
+    "label": "Ruby Gem Installer",
+    "source": "https://docs.cpanel.net/whm/software/ruby-gem-installer/",
+    "legacy": true
+  },
+  {
+    "id": "Software|System Update",
+    "group": "Software",
+    "label": "System Update",
+    "source": "https://docs.cpanel.net/whm/software/system-update/",
+    "legacy": false
+  },
+  {
+    "id": "Software|Update Server Software",
+    "group": "Software",
+    "label": "Update Server Software",
+    "source": "https://docs.cpanel.net/whm/software/update-server-software/",
+    "legacy": false
+  },
+  {
+    "id": "SQL Services (legacy)|Additional MySQL Access Hosts",
+    "group": "SQL Services (legacy)",
+    "label": "Additional MySQL Access Hosts",
+    "source": "https://docs.cpanel.net/whm/sql-services/additional-mysql-access-hosts/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Change MySQL User Password",
+    "group": "SQL Services (legacy)",
+    "label": "Change MySQL User Password",
+    "source": "https://docs.cpanel.net/whm/sql-services/change-mysql-user-password/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Configure PostgreSQL",
+    "group": "SQL Services (legacy)",
+    "label": "Configure PostgreSQL",
+    "source": "https://docs.cpanel.net/whm/sql-services/configure-postgresql/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Database Map Tool",
+    "group": "SQL Services (legacy)",
+    "label": "Database Map Tool",
+    "source": "https://docs.cpanel.net/whm/sql-services/database-map-tool/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Edit SQL Configuration",
+    "group": "SQL Services (legacy)",
+    "label": "Edit SQL Configuration",
+    "source": "https://docs.cpanel.net/whm/sql-services/edit-sql-configuration/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Manage Database Users",
+    "group": "SQL Services (legacy)",
+    "label": "Manage Database Users",
+    "source": "https://docs.cpanel.net/whm/sql-services/manage-database-users/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Manage Databases",
+    "group": "SQL Services (legacy)",
+    "label": "Manage Databases",
+    "source": "https://docs.cpanel.net/whm/sql-services/manage-databases/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Manage MySQL Profiles",
+    "group": "SQL Services (legacy)",
+    "label": "Manage MySQL Profiles",
+    "source": "https://docs.cpanel.net/whm/sql-services/manage-mysql-profiles/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|MySQL Root Password",
+    "group": "SQL Services (legacy)",
+    "label": "MySQL Root Password",
+    "source": "https://docs.cpanel.net/whm/sql-services/mysql-root-password/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|MySQL/MariaDB Upgrade",
+    "group": "SQL Services (legacy)",
+    "label": "MySQL/MariaDB Upgrade",
+    "source": "https://docs.cpanel.net/whm/sql-services/mysql-or-mariadb-upgrade/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Repair a MySQL Database",
+    "group": "SQL Services (legacy)",
+    "label": "Repair a MySQL Database",
+    "source": "https://docs.cpanel.net/whm/sql-services/repair-a-mysql-database/",
+    "legacy": true
+  },
+  {
+    "id": "SQL Services (legacy)|Show MySQL Processes",
+    "group": "SQL Services (legacy)",
+    "label": "Show MySQL Processes",
+    "source": "https://docs.cpanel.net/whm/sql-services/show-mysql-processes/",
+    "legacy": true
+  },
+  {
+    "id": "SSL/TLS|Generate an SSL Certificate and Signing Request",
+    "group": "SSL/TLS",
+    "label": "Generate an SSL Certificate and Signing Request",
+    "source": "https://docs.cpanel.net/whm/ssl-tls/generate-an-ssl-certificate-and-signing-request/",
+    "legacy": false
+  },
+  {
+    "id": "SSL/TLS|Install an SSL Certificate on a Domain",
+    "group": "SSL/TLS",
+    "label": "Install an SSL Certificate on a Domain",
+    "source": "https://docs.cpanel.net/whm/ssl-tls/install-an-ssl-certificate-on-a-domain/",
+    "legacy": false
+  },
+  {
+    "id": "SSL/TLS|Manage AutoSSL",
+    "group": "SSL/TLS",
+    "label": "Manage AutoSSL",
+    "source": "https://docs.cpanel.net/whm/ssl-tls/manage-autossl/",
+    "legacy": false
+  },
+  {
+    "id": "SSL/TLS|Manage SSL Hosts",
+    "group": "SSL/TLS",
+    "label": "Manage SSL Hosts",
+    "source": "https://docs.cpanel.net/whm/ssl-tls/manage-ssl-hosts/",
+    "legacy": false
+  },
+  {
+    "id": "SSL/TLS|Purchase and Install an SSL Certificate",
+    "group": "SSL/TLS",
+    "label": "Purchase and Install an SSL Certificate",
+    "source": "https://docs.cpanel.net/whm/ssl-tls/purchase-and-install-an-ssl-certificate/",
+    "legacy": true
+  },
+  {
+    "id": "SSL/TLS|SSL Storage Manager",
+    "group": "SSL/TLS",
+    "label": "SSL Storage Manager",
+    "source": "https://docs.cpanel.net/whm/ssl-tls/ssl-storage-manager/",
+    "legacy": false
+  },
+  {
+    "id": "SSL/TLS|SSL/TLS Configuration",
+    "group": "SSL/TLS",
+    "label": "SSL/TLS Configuration",
+    "source": "https://docs.cpanel.net/whm/ssl-tls/ssl-tls-configuration/",
+    "legacy": false
+  },
+  {
+    "id": "Support|Create Support Ticket",
+    "group": "Support",
+    "label": "Create Support Ticket",
+    "source": "https://docs.cpanel.net/whm/support/create-support-ticket/",
+    "legacy": false
+  },
+  {
+    "id": "Support|Grant cPanel Support Access",
+    "group": "Support",
+    "label": "Grant cPanel Support Access",
+    "source": "https://docs.cpanel.net/whm/support/grant-cpanel-support-access/",
+    "legacy": false
+  },
+  {
+    "id": "Support|Support Center",
+    "group": "Support",
+    "label": "Support Center",
+    "source": "https://docs.cpanel.net/whm/support/support-center/",
+    "legacy": false
+  },
+  {
+    "id": "System Reboot|System Reboot",
+    "group": "System Reboot",
+    "label": "System Reboot",
+    "source": "https://docs.cpanel.net/whm/system-reboot/system-reboot/",
+    "legacy": false
+  },
+  {
+    "id": "Themes|Theme Manager",
+    "group": "Themes",
+    "label": "Theme Manager",
+    "source": "https://docs.cpanel.net/whm/themes/theme-manager/",
+    "legacy": false
+  },
+  {
+    "id": "Transfers|Transfer Tool",
+    "group": "Transfers",
+    "label": "Transfer Tool",
+    "source": "https://docs.cpanel.net/whm/transfers/transfer-tool/",
+    "legacy": false
+  },
+  {
+    "id": "Transfers|Account Restore",
+    "group": "Transfers",
+    "label": "Account Restore",
+    "source": "https://docs.cpanel.net/whm/transfers/account-restore/",
+    "legacy": false
+  },
+  {
+    "id": "Transfers|Account Transfer",
+    "group": "Transfers",
+    "label": "Account Transfer",
+    "source": "https://docs.cpanel.net/whm/transfers/account-transfer/",
+    "legacy": false
+  },
+  {
+    "id": "Transfers|Convert Addon Domain to Account",
+    "group": "Transfers",
+    "label": "Convert Addon Domain to Account",
+    "source": "https://docs.cpanel.net/whm/transfers/convert-addon-domain-to-account/",
+    "legacy": false
+  },
+  {
+    "id": "Transfers|Review Transfers and Restores",
+    "group": "Transfers",
+    "label": "Review Transfers and Restores",
+    "source": "https://docs.cpanel.net/whm/transfers/review-transfers-and-restores/",
+    "legacy": false
+  },
+  {
+    "id": "Transfers|Transfer or Restore a cPanel Account",
+    "group": "Transfers",
+    "label": "Transfer or Restore a cPanel Account",
+    "source": "https://docs.cpanel.net/whm/transfers/transfer-or-restore-a-cpanel-account/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - compression",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - compression",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/compression/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - cpaddons-site-software",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - cpaddons-site-software",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/cpaddons-site-software/",
+    "legacy": true
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - development",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - development",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/development/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - display",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - display",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/display/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - domains",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - domains",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/domains/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - logging",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - logging",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/logging/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - mail",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - mail",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/mail/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - notifications",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - notifications",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/notifications/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - packages",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - packages",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/packages/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - php",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - php",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/php/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - redirection",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - redirection",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/redirection/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - security",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - security",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/security/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - software",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - software",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/software/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - sql",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - sql",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/sql/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - stats-and-logs",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - stats-and-logs",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/stats-and-logs/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - stats-programs",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - stats-programs",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/stats-programs/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - status",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - status",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/status/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - support",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - support",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/support/",
+    "legacy": false
+  },
+  {
+    "id": "Server Configuration|Tweak Settings - system",
+    "group": "Server Configuration",
+    "label": "Tweak Settings - system",
+    "source": "https://docs.cpanel.net/whm/server-configuration/tweak-settings/system/",
+    "legacy": false
+  },
+  {
+    "id": "Database Services|phpMyAdmin",
+    "group": "Database Services",
+    "label": "phpMyAdmin",
+    "source": "https://docs.cpanel.net/knowledge-base/sql/how-to-delete-a-mysql-database/",
+    "legacy": true
+  }
+]

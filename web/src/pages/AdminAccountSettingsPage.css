@@ -1,0 +1,20 @@
+.admin-account-settings { min-width:0; }
+.settings-account-chooser { margin-block:24px; }
+.settings-account-search, .settings-account-summary { display:flex; align-items:end; flex-wrap:wrap; gap:12px; }
+.settings-account-search label { display:grid; gap:6px; flex:1 1 220px; }
+.settings-account-chooser .table-wrap { overflow-x:auto; }
+.settings-account-chooser table { min-width:680px; }
+.settings-account-chooser td { overflow-wrap:anywhere; }
+.settings-account-chooser small { display:block; }
+.settings-account-pagination { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-block:16px; }
+.settings-account-step { margin-block:24px; }
+.settings-account-step h2:focus { outline:2px solid var(--whm-blue, #0347a8); outline-offset:4px; }
+.settings-account-step .kv-row { flex-wrap:wrap; gap:12px; }
+.settings-account-step dd { margin:0; overflow-wrap:anywhere; }
+.settings-account-step form > fieldset { border:0; margin:0; padding:0; }
+.settings-account-step form > fieldset > label { display:grid; gap:8px; margin-block:16px; }
+.settings-account-step form > fieldset > .settings-quota-reset { display:flex; align-items:center; }
+.settings-embedded-fieldset { border:0; padding:0; margin:0; min-width:0; }
+.settings-quota-progress { margin-block:20px; overflow-wrap:anywhere; }
+.settings-account-step p { overflow-wrap:anywhere; }
+@media(max-width:600px) { .settings-account-pagination span { flex-basis:100%; order:-1; } .settings-account-summary { align-items:start; } }

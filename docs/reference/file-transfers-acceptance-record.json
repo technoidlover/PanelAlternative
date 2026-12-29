@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "schema": 3,
+  "actions": [
+    "CP.FILES.FILE_MANAGER.RENAME",
+    "CP.FILES.FILE_MANAGER.COPY",
+    "CP.FILES.FILE_MANAGER.MOVE"
+  ],
+  "functional_native_accepted": true,
+  "public_ui_functional_accepted": true,
+  "ui_cpanel_parity_accepted": false,
+  "release_accepted": false,
+  "reason_vi": "Toolbar/cây/dialog chưa khớp bản mẫu; giữ release mở.",
+  "tests": {
+    "node_top_level_pass": 164,
+    "node_platform_skipped": 2,
+    "control_top_level_pass": 178,
+    "control_opt_in_native_database_skipped": 1,
+    "frontend_pass": 187
+  },
+  "evidence_docs": [
+    "docs/file-transfers-verification.md"
+  ],
+  "assets": [
+    "index-innyOB4T.js",
+    "index-BYzf-D0k.css"
+  ],
+  "backup_final": "/opt/hosting-native/backups/file-transfer-20261206T164225Z",
+  "fixture_cleanup_confirmed": true
+}

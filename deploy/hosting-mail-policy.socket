@@ -1,0 +1,16 @@
+[Unit]
+Description=Hosting Native staged SMTP EOD policy socket
+
+[Socket]
+ListenStream=/run/hosting-native-smtp/policy
+SocketUser=root
+SocketGroup=postfix
+SocketMode=0660
+DirectoryMode=0755
+RemoveOnStop=yes
+Accept=no
+Service=hosting-mail-policy.service
+FileDescriptorName=policy
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,125 @@
+// Local API fixtures only; run with playwright-cli run-code --filename.
+async (page) => {
+  await page.unrouteAll({ behavior: 'wait' });
+  const check = (value, message) => { if (!value) throw new Error(message); };
+  const base = 'http://127.0.0.1:5227';
+  let role = 'admin', legacy = false, ambiguous = true, holdJob = true;
+  const requests = [], errors = [];
+  const created = '2026-12-05T00:00:00Z';
+  const plan = { name: 'basic', version: 1, cpu_percent: 100, memory_bytes: 268435456, tasks_max: 100, disk_bytes: 1073741824, inodes: 10000, active: true };
+  const account = { id: 'db-fixture', username: 'tenant', hostname: 'example.test', email: 'owner@example.test', plan_name: 'basic', plan_version: 1, plan, lifecycle: 'ready', restrictions: [], created_at: created };
+  const database = engine => ({ id: 'db-' + engine, engine, name: 'app', database_name: 'hn_tenant_' + engine, db_user: 'hp_tenant', state: 'present', created_at: created });
+  const user = (engine, suffix) => ({ id: 'dbu_' + suffix.repeat(24), database_id: 'db-' + engine, engine, name: engine, database_name: database(engine).database_name, db_user: 'hnu_' + suffix.repeat(24), state: 'present', revision: 3, created_at: created });
+  const pg = user('postgresql', 'a'), maria = user('mariadb', 'b');
+  const users = () => ({ data: legacy ? [pg] : [pg, maria], connection: { authentication: 'scram-sha-256', postgresql_socket: '/var/run/postgresql', postgresql_port: 5433, public_listener: false, ...(legacy ? {} : { mariadb_socket: '/run/mysqld/mysqld.sock', mariadb_authentication: 'mysql_native_password' }) }, capabilities: { postgresql: true, mariadb: !legacy, per_user_grants: false, read_write: true }, limits: { max_present: 10, max_records: 40 } });
+  const sessionScopes = () => role === 'user' ? ['*'] : ['hosting.read', 'hosting.database_users'];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.route('**/*', async route => {
+    const req = route.request(), url = new URL(req.url());
+    if (url.origin !== base) throw new Error('Unexpected external request');
+    const respond = json => route.fulfill({ json });
+    if (url.pathname === '/healthz') return respond({ role, status: 'ok' });
+    if (!url.pathname.startsWith('/api/')) return route.continue();
+    if (url.pathname.endsWith('/browser/session')) return respond({ role, scopes: sessionScopes(), csrf_token: 'fixture-csrf', ...(role === 'user' ? { hosting: account } : {}) });
+    if (/\/database-users(?:\/[^/]+(?:\/password)?)?$/.test(url.pathname)) {
+      if (req.method() === 'GET') return respond(users());
+      check(req.headers()['x-csrf-token'] === 'fixture-csrf', 'Missing CSRF');
+      check(!!req.headers()['idempotency-key'], 'Missing retry key');
+      requests.push({ key: req.headers()['idempotency-key'], body: req.postData(), method: req.method(), path: url.pathname });
+      if (ambiguous) { ambiguous = false; return route.fulfill({ status: 503, json: { code: 'unavailable', error: 'Synthetic1234567! must never be rendered' } }); }
+      if (req.method() === 'DELETE') { maria.state = 'absent'; maria.revision++; }
+      return route.fulfill({ status: 202, json: { job_id: 'db-job-' + requests.length, account_id: account.id, status: 'queued' } });
+    }
+    if (url.pathname === '/api/v1/hosting-accounts') return respond({ data: [account] });
+    if (url.pathname.endsWith('/' + account.id)) return respond(account);
+    if (url.pathname.endsWith('/jobs')) return respond({ data: [] });
+    if (/\/jobs\//.test(url.pathname)) return respond({ id: url.pathname.split('/').pop(), account_id: account.id, status: holdJob ? 'running' : 'succeeded', operation: 'apply', attempts: 1, created_at: created });
+    if (url.pathname.endsWith('/plans')) return respond({ data: [plan] });
+    if (url.pathname.endsWith('/databases')) return respond({ data: [database('postgresql'), database('mariadb')], connection: { authentication: 'unix_socket', postgresql_socket: '/var/run/postgresql', postgresql_port: 5433, mariadb_socket: '/run/mysqld/mysqld.sock' }, limits: { per_tenant_database_cgroup: false, password_auth: false }, lifecycle: 'ready', restrictions: [] });
+    if (url.pathname.endsWith('/runtimes')) return respond({ data: [{ id: 'static', version: '', installed: true }] });
+    if (url.pathname.endsWith('/domains')) return respond({ data: [], limits: { max_aliases: 20, max_records: 40 } });
+    return route.fulfill({ status: 503, json: { code: 'fixture_unavailable', error: 'Local fixture: unavailable' } });
+  });
+  const openAdmin = async () => {
+    await page.goto(base);
+    await page.getByRole('button', { name: 'Tài khoản hosting', exact: true }).first().click();
+    await page.getByRole('button', { name: 'Chi tiết', exact: true }).click();
+  };
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await openAdmin();
+  const section = page.getByRole('region', { name: 'Database users', exact: true });
+  const select = section.getByLabel('Cơ sở dữ liệu được gán');
+  await select.selectOption('db-mariadb');
+  check((await select.textContent()).includes('(PostgreSQL)') && (await select.textContent()).includes('(MariaDB)'), 'Mixed engine choices missing');
+  await section.getByLabel('Nhãn DB user', { exact: true }).fill('shop');
+  const password = section.getByLabel('Mật khẩu mới', { exact: true });
+  const create = section.getByRole('button', { name: 'Tạo DB user', exact: true });
+  await password.fill('Synthetic1234567 ');
+  check(await create.isDisabled(), 'Password accepted whitespace');
+  await password.fill('Synthetic1234567!');
+  await create.click();
+  await section.getByRole('button', { name: 'Thử lại cùng yêu cầu' }).waitFor();
+  check(!(await section.textContent()).includes('Synthetic1234567!'), 'Server echoed secret');
+  await section.getByRole('button', { name: 'Thử lại cùng yêu cầu' }).click();
+  await section.getByText('Đã nhận job, chưa xác nhận áp dụng.', { exact: false }).waitFor();
+  check(requests[0].key === requests[1].key && requests[0].body === requests[1].body, 'Retry changed request');
+  check(JSON.stringify(JSON.parse(requests[1].body)) === JSON.stringify({ database_id: 'db-mariadb', name: 'shop', password: 'Synthetic1234567!' }), 'Create payload changed');
+  check(await password.inputValue() === '', 'Password not cleared');
+  check(await create.isDisabled(), 'Queued job allowed create');
+  holdJob = false;
+  const settled = () => page.waitForFunction(() => !document.querySelector('[aria-label="Database users"]').textContent.includes('Đã nhận job, chưa xác nhận áp dụng.'));
+  await settled();
+  await section.getByRole('button', { name: 'Đổi mật khẩu ' + maria.db_user, exact: true }).click();
+  await password.fill('Synthetic7654321!');
+  await section.getByRole('button', { name: 'Đổi mật khẩu', exact: true }).click();
+  await section.getByText('Đã nhận job, chưa xác nhận áp dụng.', { exact: false }).waitFor();
+  await settled();
+  check(JSON.parse(requests[2].body).expected_revision === 3, 'Rotation revision missing');
+  await section.getByRole('button', { name: 'Xóa DB user ' + maria.db_user, exact: true }).click();
+  const confirm = section.getByRole('button', { name: 'Xác nhận xóa DB user' });
+  const typed = section.getByLabel('Nhập chính xác ' + maria.db_user + ' để xác nhận');
+  await typed.fill(maria.db_user + ' ');
+  check(await confirm.isDisabled(), 'Delete accepted extra space');
+  await typed.fill(maria.db_user);
+  check(await confirm.isEnabled(), 'Exact confirmation did not enable delete');
+  await section.getByRole('button', { name: 'Hủy', exact: true }).click();
+  await section.getByRole('button', { name: 'Xóa DB user ' + maria.db_user, exact: true }).click();
+  await typed.fill(maria.db_user);
+  await confirm.click();
+  await section.getByText('xóa DB user (absent)', { exact: false }).waitFor();
+  await settled();
+  check(requests[3].method === 'DELETE' && JSON.parse(requests[3].body).expected_revision === 3, 'Delete revision changed');
+  check(await section.getByRole('button', { name: 'Đổi mật khẩu ' + maria.db_user, exact: true }).count() === 0, 'Tombstone has actions');
+  await section.getByRole('button', { name: 'Làm mới DB user' }).click();
+  await select.waitFor();
+  legacy = true;
+  await section.getByRole('button', { name: 'Làm mới DB user' }).click();
+  await section.getByText('Máy chủ hiện chỉ hỗ trợ', { exact: false }).waitFor();
+  check(!(await select.textContent()).includes('(MariaDB)'), 'Legacy server offered MariaDB');
+  check(!(await section.textContent()).includes('mysql_native_password'), 'Legacy server invented auth');
+  legacy = false;
+  role = 'user';
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(base);
+  await page.getByRole('button', { name: 'Cơ sở dữ liệu', exact: true }).last().click();
+  await section.getByText(maria.db_user, { exact: true }).waitFor();
+  check(await section.locator('form,input,select').count() === 0, 'User got mutation form');
+  check(await section.getByRole('button').count() === 1, 'Wildcard user got mutation actions');
+  const widths = [];
+  for (const width of [390, 900, 1440]) {
+    await page.setViewportSize({ width, height: 1000 });
+    check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Overflow at ' + width);
+    widths.push(width);
+  }
+  await section.getByRole('button', { name: 'Làm mới DB user' }).focus();
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Shift+Tab');
+  check(await section.getByRole('button', { name: 'Làm mới DB user' }).evaluate(el => el.matches(':focus-visible')), 'Keyboard focus not visible');
+  check(await page.evaluate(() => !JSON.stringify([localStorage, sessionStorage]).includes('Synthetic')), 'Secret persisted');
+  check(errors.length === 0, 'Page errors: ' + errors.join(', '));
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: 'D:/HostingPlatformNative/web/tests/browser/database-users-desktop.png', fullPage: true, animations: 'disabled' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.screenshot({ path: 'D:/HostingPlatformNative/web/tests/browser/database-users-mobile.png', fullPage: true, animations: 'disabled' });
+  return { result: 'PASS (local mocks only)', checks: ['independent admin scope', 'mixed selection', 'MariaDB create/rotate/delete', 'stable retry', 'no secret echo or storage', 'queued job gating', 'exact deletion', 'tombstones', 'legacy response', 'wildcard user read-only', 'keyboard focus', 'no overflow'], widths, mutations: requests.length, pageErrors: errors };
+}

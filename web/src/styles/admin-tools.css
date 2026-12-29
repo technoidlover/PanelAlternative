@@ -1,0 +1,31 @@
+.whm-catalog { padding: 0; overflow: hidden; }
+.whm-catalog > .card-head { padding: 16px 20px; margin: 0; }
+.whm-catalog > .section-desc { padding: 12px 20px 0; }
+.whm-tool-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 6px 12px 16px; gap: 2px 10px; }
+.whm-tool { display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 10px; text-align: left; color: var(--text); background: transparent; border: 1px solid transparent; border-radius: 4px; cursor: pointer; font: inherit; }
+.whm-tool:hover:not(:disabled) { background: var(--raised); border-color: var(--border); }
+.whm-tool:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.whm-tool:disabled { opacity: .6; cursor: default; }
+.whm-tool .panel-icon { flex: 0 0 28px; width: 28px; height: 28px; color: var(--accent); }
+.whm-tool span { min-width: 0; }
+.whm-tool strong { display: block; font-weight: 500; }
+.whm-tool small { display: block; margin-top: 4px; font-size: 12px; line-height: 18px; color: var(--muted); }
+.whm-context { gap: 16px; flex-wrap: wrap; }
+.whm-account-choice { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.whm-account-choice label { white-space: nowrap; font-size: 13px; }
+.whm-account-choice select { width: 300px; max-width: 100%; }
+@media(max-width: 1200px) { .whm-tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tool-help { margin: 0 0 16px; color: var(--muted); }
+.tool-help summary { cursor: pointer; min-height: 32px; font-size: 13px; }
+.tool-help p { margin-top: 8px; }
+.jupiter-info-rail .kv-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.jupiter-info-rail .kv-val { text-align: right; }
+@media(max-width: 600px) {
+  .whm-tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  .whm-tool { flex-direction: column; align-items: flex-start; gap: 8px; min-height: 86px; padding: 10px; }
+  .whm-tool small { display: none; }
+  .whm-tool strong { font-size: 13px; line-height: 19px; }
+  .whm-tool .panel-icon { flex-basis: 24px; width: 24px; height: 24px; }
+  .whm-account-choice { width: 100%; align-items: stretch; flex-direction: column; }
+  .whm-account-choice select { width: 100%; }
+}

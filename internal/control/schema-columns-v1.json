@@ -1,0 +1,920 @@
+[
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "username",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "email",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "hostname",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "plan_name",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "lifecycle",
+    "not_null": true
+  },
+  {
+    "type": "jsonb",
+    "table": "accounts",
+    "column": "restrictions",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "accounts",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "runtime",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "runtime_version",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "accounts",
+    "column": "entrypoint",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "accounts",
+    "column": "node_port",
+    "not_null": false
+  },
+  {
+    "type": "boolean",
+    "table": "accounts",
+    "column": "sftp_enabled",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "accounts",
+    "column": "sftp_port",
+    "not_null": false
+  },
+  {
+    "type": "integer",
+    "table": "accounts",
+    "column": "plan_version",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "accounts",
+    "column": "node_generation",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "accounts",
+    "column": "mail_port",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "accounts",
+    "column": "mail_next_expiry",
+    "not_null": false
+  },
+  {
+    "type": "text",
+    "table": "api_keys",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "api_keys",
+    "column": "name",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "api_keys",
+    "column": "secret_hash",
+    "not_null": true
+  },
+  {
+    "type": "jsonb",
+    "table": "api_keys",
+    "column": "scopes",
+    "not_null": true
+  },
+  {
+    "type": "jsonb",
+    "table": "api_keys",
+    "column": "cidrs",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "api_keys",
+    "column": "account_id",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "api_keys",
+    "column": "expires_at",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "api_keys",
+    "column": "revoked_at",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "api_keys",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "audit",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "audit",
+    "column": "actor",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "audit",
+    "column": "action",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "audit",
+    "column": "account_id",
+    "not_null": false
+  },
+  {
+    "type": "text",
+    "table": "audit",
+    "column": "request_id",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "audit",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "database_backup_tasks",
+    "column": "job_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "database_backup_tasks",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "database_backup_tasks",
+    "column": "backup_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "database_backup_tasks",
+    "column": "target_database_id",
+    "not_null": false
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "source_database_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "engine",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "source_database_name",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "label",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "status",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "hosting_database_backups",
+    "column": "size_bytes",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_backups",
+    "column": "sha256",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_database_backups",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_users",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_users",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_users",
+    "column": "database_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_users",
+    "column": "name",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_users",
+    "column": "password_hash",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_database_users",
+    "column": "state",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "hosting_database_users",
+    "column": "revision",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_database_users",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_databases",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_databases",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_databases",
+    "column": "engine",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_databases",
+    "column": "name",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_databases",
+    "column": "database_name",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_databases",
+    "column": "db_user",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_databases",
+    "column": "state",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_databases",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_domains",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_domains",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_domains",
+    "column": "hostname",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_domains",
+    "column": "kind",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_domains",
+    "column": "state",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_domains",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mail_domains",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mail_domains",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mail_domains",
+    "column": "domain_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mail_domains",
+    "column": "state",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "hosting_mail_domains",
+    "column": "revision",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mail_domains",
+    "column": "challenge_value",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_mail_domains",
+    "column": "challenge_expires_at",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_mail_domains",
+    "column": "verified_at",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_mail_domains",
+    "column": "verification_expires_at",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_mail_domains",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mailboxes",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mailboxes",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mailboxes",
+    "column": "mail_domain_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mailboxes",
+    "column": "local_part",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mailboxes",
+    "column": "password_hash",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_mailboxes",
+    "column": "state",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "hosting_mailboxes",
+    "column": "revision",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_mailboxes",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_sftp_keys",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_sftp_keys",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_sftp_keys",
+    "column": "name",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_sftp_keys",
+    "column": "public_key",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_sftp_keys",
+    "column": "fingerprint",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "hosting_sftp_keys",
+    "column": "state",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "hosting_sftp_keys",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "idempotency",
+    "column": "key_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "idempotency",
+    "column": "request_key",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "idempotency",
+    "column": "fingerprint",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "idempotency",
+    "column": "job_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "jobs",
+    "column": "id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "jobs",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "jobs",
+    "column": "operation",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "jobs",
+    "column": "status",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "jobs",
+    "column": "attempts",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "jobs",
+    "column": "lease_until",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "jobs",
+    "column": "run_after",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "jobs",
+    "column": "error",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "jobs",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "jobs",
+    "column": "updated_at",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "jobs",
+    "column": "generation",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "login_tokens",
+    "column": "secret_hash",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "login_tokens",
+    "column": "account_id",
+    "not_null": false
+  },
+  {
+    "type": "text",
+    "table": "login_tokens",
+    "column": "role",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "login_tokens",
+    "column": "expires_at",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "login_tokens",
+    "column": "consumed_at",
+    "not_null": false
+  },
+  {
+    "type": "text",
+    "table": "login_tokens",
+    "column": "source_key_id",
+    "not_null": false
+  },
+  {
+    "type": "jsonb",
+    "table": "login_tokens",
+    "column": "scopes",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "panel_credentials",
+    "column": "account_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "panel_credentials",
+    "column": "password_hash",
+    "not_null": true
+  },
+  {
+    "type": "boolean",
+    "table": "panel_credentials",
+    "column": "enabled",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "panel_credentials",
+    "column": "revision",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "panel_credentials",
+    "column": "failed_attempts",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "panel_credentials",
+    "column": "blocked_until",
+    "not_null": false
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "panel_credentials",
+    "column": "updated_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "plan_idempotency",
+    "column": "key_id",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "plan_idempotency",
+    "column": "request_key",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "plan_idempotency",
+    "column": "fingerprint",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "plan_idempotency",
+    "column": "status",
+    "not_null": true
+  },
+  {
+    "type": "jsonb",
+    "table": "plan_idempotency",
+    "column": "response",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "plan_idempotency",
+    "column": "created_at",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "plan_versions",
+    "column": "name",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "plan_versions",
+    "column": "version",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "plan_versions",
+    "column": "cpu_percent",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "plan_versions",
+    "column": "memory_bytes",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "plan_versions",
+    "column": "tasks_max",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "plan_versions",
+    "column": "disk_bytes",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "plan_versions",
+    "column": "inodes",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "plans",
+    "column": "name",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "plans",
+    "column": "version",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "plans",
+    "column": "cpu_percent",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "plans",
+    "column": "memory_bytes",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "plans",
+    "column": "tasks_max",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "plans",
+    "column": "disk_bytes",
+    "not_null": true
+  },
+  {
+    "type": "bigint",
+    "table": "plans",
+    "column": "inodes",
+    "not_null": true
+  },
+  {
+    "type": "boolean",
+    "table": "plans",
+    "column": "active",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "sessions",
+    "column": "secret_hash",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "sessions",
+    "column": "account_id",
+    "not_null": false
+  },
+  {
+    "type": "text",
+    "table": "sessions",
+    "column": "role",
+    "not_null": true
+  },
+  {
+    "type": "timestamp with time zone",
+    "table": "sessions",
+    "column": "expires_at",
+    "not_null": true
+  },
+  {
+    "type": "boolean",
+    "table": "sessions",
+    "column": "browser",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "sessions",
+    "column": "csrf_token",
+    "not_null": true
+  },
+  {
+    "type": "text",
+    "table": "sessions",
+    "column": "source_key_id",
+    "not_null": false
+  },
+  {
+    "type": "jsonb",
+    "table": "sessions",
+    "column": "scopes",
+    "not_null": true
+  },
+  {
+    "type": "integer",
+    "table": "sessions",
+    "column": "password_revision",
+    "not_null": false
+  }
+]

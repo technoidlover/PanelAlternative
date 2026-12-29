@@ -1,0 +1,9 @@
+.admin-diagnostics-table { overflow-x: auto; max-width: 100%; margin-block: 16px; }
+.admin-diagnostics-table .data-table { width: 100%; font-variant-numeric: tabular-nums; }
+.admin-diagnostics-table td { overflow-wrap: anywhere; min-width: 5rem; vertical-align: top; }
+.admin-diagnostics-search { display: grid; gap: 6px; max-width: 28rem; margin-block: 16px; }
+.admin-diagnostics h2 { margin-block: 24px 12px; }
+.admin-diagnostics-table:focus-visible { outline: 2px solid var(--accent, #1b6c80); outline-offset: 2px; }
+
+.diagnostic-process-name { display:block; min-width:14rem; }
+.diagnostic-process-name small { color:var(--text-muted, #586574); }

@@ -1,0 +1,15 @@
+.local/
+.env
+bin/
+web/node_modules/
+web/dist/
+output/
+.playwright-cli/
+.taste-skill/inspect*/
+*.exe
+__pycache__/
+*.py[cod]
+.env.*
+!.env.example
+.taste-skill/
+*.log

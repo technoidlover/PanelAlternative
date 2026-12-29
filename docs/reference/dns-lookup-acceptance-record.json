@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "actions": ["CP.ADVANCED.TRACK_DNS.LOOKUP"],
+  "scope": "account-scoped read-only Domain Lookup; real system resolver; two user themes",
+  "functional_native_accepted": true,
+  "ui_functional_accepted": true,
+  "release_accepted": true,
+  "full_track_dns_accepted": false,
+  "full_cpanel_pixel_parity_accepted": false,
+  "tests": {
+    "frontend_pass": 213,
+    "control_linux_postgresql_top_level_pass": 202,
+    "control_native_db_opt_in_skipped": 1,
+    "node_linux_top_level_pass": 197,
+    "node_nonlinux_skipped": 2,
+    "public_browser_pass": true,
+    "reference_lookup_submitted": true
+  },
+  "evidence_docs": ["docs/dns-lookup-verification.md", "docs/opensource-integrations.md"],
+  "dependency": "github.com/miekg/dns v1.1.74",
+  "license": "BSD-3-Clause",
+  "license_notice": "web/public/assets/miekg-dns-LICENSE-v1.1.74.txt",
+  "backup": "/opt/hosting-native/backups/dns-20261207T065813Z",
+  "assets": ["index-B_ZvoTzG.js", "index-B0jOwWJV.css", "CodeEditor-Be2AkLH4.js"],
+  "schema_version": 3,
+  "panel_sha256": "d422d07793c4a62c3b2db7c42440ccf124ee5f54086b0bc979c9709b8e093686",
+  "hosting-agent_sha256": "dd28aa073ab33de0276a99d06e5c8f67c5cd18ffb2112fcfc81bae9c86d58910",
+  "fixtures_cleaned": true,
+  "persistent_test_passwords_or_keys_created": false,
+  "remaining": ["Trace Route", "authoritative DNS Zone Editor", "full shell/visual parity", "DNSSEC verification", "PTR lookup UI"]
+}

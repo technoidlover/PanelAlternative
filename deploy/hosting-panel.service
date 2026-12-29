@@ -1,0 +1,24 @@
+[Unit]
+Description=Hosting Native control plane
+After=network.target postgresql.service hosting-agent.service
+Requires=postgresql.service hosting-agent.service
+
+[Service]
+Type=simple
+User=hostingpanel
+Group=hosting-panel
+EnvironmentFile=/etc/hosting-native/panel.env
+ExecStart=/opt/hosting-native/bin/panel --tls-cert /etc/hosting-native/tls/cert.pem --tls-key /etc/hosting-native/tls/key.pem --web-dir /opt/hosting-native/web
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+RestrictSUIDSGID=true
+UMask=0077
+MemoryMax=256M
+TasksMax=128
+
+[Install]
+WantedBy=multi-user.target

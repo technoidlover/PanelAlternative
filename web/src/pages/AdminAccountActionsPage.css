@@ -1,0 +1,18 @@
+.admin-account-actions { min-width:0; }
+.account-action-chooser { margin-block:24px; }
+.account-action-search { display:flex; align-items:end; flex-wrap:wrap; gap:12px; }
+.account-action-search label { display:grid; gap:6px; flex:1 1 240px; }
+.admin-account-actions .table-wrap { overflow-x:auto; }
+.account-action-chooser table { min-width:700px; }
+.admin-account-actions td { overflow-wrap:anywhere; }
+.admin-account-actions td small { display:block; }
+.account-action-pagination { display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap; margin-block:16px; }
+.account-action-editor { padding:20px; margin-block:24px; }
+.account-action-editor label { display:grid; gap:8px; margin-block:16px; }
+.account-action-editor caption { text-align:left; padding-block:16px; }
+.account-action-editor .card-head { flex-wrap:wrap; gap:12px; }
+.account-action-editor p { overflow-wrap:anywhere; }
+.account-action-locks > div { display:flex; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid var(--border, #dce0e7); padding-block:16px; }
+.account-action-locks h3 { font-size:inherit; margin:0; }
+.account-action-progress { margin-block:24px; overflow-wrap:anywhere; }
+@media(max-width:600px) { .account-action-editor { padding:12px; } .account-action-locks > div { flex-wrap:wrap; } .account-action-pagination span { flex-basis:100%; order:-1; } }

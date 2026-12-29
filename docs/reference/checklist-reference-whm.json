@@ -1,0 +1,3616 @@
+{
+  "date": "2026-12-06",
+  "product": "WHM",
+  "purpose": "read-only UI checklist review",
+  "nav": [
+    {
+      "name": "Analytics",
+      "path": "void(0);"
+    },
+    {
+      "name": "cPanel & WHM Privacy Policy",
+      "path": "/privacy"
+    },
+    {
+      "name": "Learn more here.",
+      "path": "/analytics"
+    },
+    {
+      "name": "Server Configuration",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Basic WebHost Manager® Setup",
+      "path": "/scripts/editsets"
+    },
+    {
+      "name": "Change Root Password",
+      "path": "/scripts/chrootpass"
+    },
+    {
+      "name": "Configure cPanel Analytics",
+      "path": "/scripts6/configure_cpanel_analytics"
+    },
+    {
+      "name": "Configure cPanel Cron Jobs",
+      "path": "/scripts/cronconfig"
+    },
+    {
+      "name": "Initial Quota Setup",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Link Server Nodes",
+      "path": "/scripts7/link-server-nodes"
+    },
+    {
+      "name": "Server Profile",
+      "path": "/scripts7/server_profile"
+    },
+    {
+      "name": "Server Time",
+      "path": "/scripts/edittime"
+    },
+    {
+      "name": "Statistics Software Configuration",
+      "path": "/cgi/statmanager.cgi"
+    },
+    {
+      "name": "Terminal",
+      "path": "/scripts12/terminal"
+    },
+    {
+      "name": "Tweak Settings",
+      "path": "/scripts2/tweaksettings"
+    },
+    {
+      "name": "Update Preferences",
+      "path": "/scripts2/updateconf"
+    },
+    {
+      "name": "WHM Marketplace",
+      "path": "/scripts13/whm-marketplace"
+    },
+    {
+      "name": "Support",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Create Support Ticket",
+      "path": "/scripts7/create_support_ticket"
+    },
+    {
+      "name": "Grant cPanel Support Access",
+      "path": "/scripts7/authorizesupport"
+    },
+    {
+      "name": "Support Center",
+      "path": "/scripts2/submitsupport"
+    },
+    {
+      "name": "Networking Setup",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Change Hostname",
+      "path": "/scripts2/changehostname"
+    },
+    {
+      "name": "Resolver Configuration",
+      "path": "/scripts2/setupresolvconf"
+    },
+    {
+      "name": "Security Center",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Apache mod_userdir Tweak",
+      "path": "/scripts2/tweakmoduserdir"
+    },
+    {
+      "name": "SMTP Restrictions",
+      "path": "/scripts2/smtpmailgidonly"
+    },
+    {
+      "name": "Compiler Access",
+      "path": "/scripts2/tweakcompilers"
+    },
+    {
+      "name": "Configure Security Policies",
+      "path": "/securitypolicy_configure"
+    },
+    {
+      "name": "cPHulk Brute Force Protection",
+      "path": "/scripts7/cphulk"
+    },
+    {
+      "name": "Host Access Control",
+      "path": "/cgi/hostaccess.cgi"
+    },
+    {
+      "name": "Manage External Authentications",
+      "path": "/scripts2/manage_external_auth"
+    },
+    {
+      "name": "Manage root’s SSH Keys",
+      "path": "/scripts2/sshkeys"
+    },
+    {
+      "name": "Manage Wheel Group Users",
+      "path": "/scripts/modwheel"
+    },
+    {
+      "name": "ModSecurity™ Configuration",
+      "path": "/scripts2/config_mod_security"
+    },
+    {
+      "name": "ModSecurity™ Tools",
+      "path": "/scripts2/show_mod_security"
+    },
+    {
+      "name": "ModSecurity™ Vendors",
+      "path": "/scripts2/manage_mod_security_vendors"
+    },
+    {
+      "name": "Password Strength Configuration",
+      "path": "/scripts/minpwstrength"
+    },
+    {
+      "name": "Security Advisor",
+      "path": "/cgi/securityadvisor/index.cgi"
+    },
+    {
+      "name": "Security Questions",
+      "path": "/scripts2/edit_sourceipcheck"
+    },
+    {
+      "name": "Shell Fork Bomb Protection",
+      "path": "/scripts2/modlimits"
+    },
+    {
+      "name": "SSH Password Authorization Tweak",
+      "path": "/scripts2/tweaksshauth"
+    },
+    {
+      "name": "Traceroute Enable/Disable",
+      "path": "/scripts/settrace"
+    },
+    {
+      "name": "Two-Factor Authentication",
+      "path": "/scripts7/twofactorauth"
+    },
+    {
+      "name": "Server Contacts",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Contact Manager",
+      "path": "/scripts2/editcontact"
+    },
+    {
+      "name": "Edit System Mail Preferences",
+      "path": "/scripts/rootmail"
+    },
+    {
+      "name": "Resellers",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Change Ownership of an Account",
+      "path": "/scripts/ownerlist"
+    },
+    {
+      "name": "Change Ownership of Multiple Accounts",
+      "path": "/scripts2/multichangeowner"
+    },
+    {
+      "name": "Edit Reseller Nameservers and Privileges",
+      "path": "/scripts2/editres"
+    },
+    {
+      "name": "Email All Resellers",
+      "path": "/scripts/emailall"
+    },
+    {
+      "name": "Manage Reseller’s IP Delegation",
+      "path": "/scripts2/delegateips"
+    },
+    {
+      "name": "Manage Reseller’s Shared IP",
+      "path": "/scripts2/delegatemainip"
+    },
+    {
+      "name": "Reseller Center",
+      "path": "/scripts2/resellerlist"
+    },
+    {
+      "name": "Reset Resellers",
+      "path": "/scripts/resetresellers"
+    },
+    {
+      "name": "Show Reseller Accounts",
+      "path": "/scripts/reslist"
+    },
+    {
+      "name": "View Reseller Usage and Manage Account Status",
+      "path": "/scripts2/statres"
+    },
+    {
+      "name": "Service Configuration",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Apache Configuration",
+      "path": "/scripts2/displayapachesetup"
+    },
+    {
+      "name": "cPanel Log Rotation Configuration",
+      "path": "/cgi/cpanel_log_rotation.pl"
+    },
+    {
+      "name": "cPanel Web Disk Configuration",
+      "path": "/scripts2/cpdavdconfiguration"
+    },
+    {
+      "name": "cPanel Web Services Configuration",
+      "path": "/scripts2/cpsrvdconfiguration"
+    },
+    {
+      "name": "Exim Configuration Manager",
+      "path": "/scripts2/displayeximconfforedit"
+    },
+    {
+      "name": "FTP Server Selection",
+      "path": "/scripts2/tweakftp"
+    },
+    {
+      "name": "Mailserver Configuration",
+      "path": "/scripts2/mailserversetup"
+    },
+    {
+      "name": "Manage Service SSL Certificates",
+      "path": "/scripts2/manageservicecrts"
+    },
+    {
+      "name": "Nameserver Selection",
+      "path": "/scripts/nameserverconfig"
+    },
+    {
+      "name": "Service Manager",
+      "path": "/scripts/srvmng"
+    },
+    {
+      "name": "Locales",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Configure Application Locales",
+      "path": "/scripts9/choose_3rdparty_locale"
+    },
+    {
+      "name": "Copy a Locale",
+      "path": "/scripts9/locale_duplicate_form"
+    },
+    {
+      "name": "Delete a Locale",
+      "path": "/scripts9/delete_locale_form"
+    },
+    {
+      "name": "Edit a Locale",
+      "path": "/scripts9/locale_edit_options"
+    },
+    {
+      "name": "Locale XML Download",
+      "path": "/scripts9/download_locale_form"
+    },
+    {
+      "name": "Locale XML Upload",
+      "path": "/scripts9/upload_locale_form"
+    },
+    {
+      "name": "View Available Locales",
+      "path": "/scripts9/view_available_locales"
+    },
+    {
+      "name": "Backup",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Backup Configuration",
+      "path": "/scripts/backup_configuration"
+    },
+    {
+      "name": "Backup Restoration",
+      "path": "/scripts5/restoremenu"
+    },
+    {
+      "name": "Backup User Selection",
+      "path": "/scripts/backup_user_selection"
+    },
+    {
+      "name": "File and Directory Restoration",
+      "path": "/scripts5/file_and_directory_restoration"
+    },
+    {
+      "name": "Clusters",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Configuration Cluster",
+      "path": "/scripts7/setupcluster"
+    },
+    {
+      "name": "DNS Cluster",
+      "path": "/scripts7/clusterstatus"
+    },
+    {
+      "name": "System Reboot",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Forceful Server Reboot",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Graceful Server Reboot",
+      "path": "/scripts/graceful_reboot_landing"
+    },
+    {
+      "name": "Server Status",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Apache Status",
+      "path": "/scripts2/apachestatus"
+    },
+    {
+      "name": "Daily Process Log",
+      "path": "/scripts2/showcpuusage"
+    },
+    {
+      "name": "Server Information",
+      "path": "/scripts/serverstats"
+    },
+    {
+      "name": "Service Status",
+      "path": "/scripts/servup"
+    },
+    {
+      "name": "Task Queue Monitor",
+      "path": "/scripts12/task_queue_monitor"
+    },
+    {
+      "name": "Account Information",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "List Accounts",
+      "path": "/scripts4/listaccts"
+    },
+    {
+      "name": "List Parked Domains",
+      "path": "/scripts2/listparked"
+    },
+    {
+      "name": "List Subdomains",
+      "path": "/scripts2/listsubdomains"
+    },
+    {
+      "name": "List Suspended Accounts",
+      "path": "/scripts/suspendlist"
+    },
+    {
+      "name": "Manage Account Enhancements",
+      "path": "/scripts7/account-enhancements"
+    },
+    {
+      "name": "Show Accounts Over Quota",
+      "path": "/scripts/quotalist"
+    },
+    {
+      "name": "View Bandwidth Usage",
+      "path": "/scripts/showbw"
+    },
+    {
+      "name": "Account Functions",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Change Site’s IP Address",
+      "path": "/scripts2/changeip"
+    },
+    {
+      "name": "Create a New Account",
+      "path": "/scripts5/wwwacctform"
+    },
+    {
+      "name": "Email All Users",
+      "path": "/scripts/emailall"
+    },
+    {
+      "name": "Force Password Change",
+      "path": "/scripts/force_password_change"
+    },
+    {
+      "name": "Limit Bandwidth Usage",
+      "path": "/scripts2/limitbwlist"
+    },
+    {
+      "name": "Manage Account Suspension",
+      "path": "/scripts2/suspendacctlist"
+    },
+    {
+      "name": "Manage Demo Mode",
+      "path": "/scripts/listdemoaccts"
+    },
+    {
+      "name": "Manage Shell Access",
+      "path": "/scripts2/manageshells"
+    },
+    {
+      "name": "Modify an Account",
+      "path": "/scripts/edituser"
+    },
+    {
+      "name": "Password Modification",
+      "path": "/scripts/passwdlist"
+    },
+    {
+      "name": "Quota Modification",
+      "path": "/scripts/quotalistsel"
+    },
+    {
+      "name": "Raw Apache Log Download",
+      "path": "/scripts/downlog"
+    },
+    {
+      "name": "Raw NGINX® Log Download",
+      "path": "/scripts/downlog"
+    },
+    {
+      "name": "Rearrange an Account",
+      "path": "/scripts/rearrangeacctslist"
+    },
+    {
+      "name": "Reset Account Bandwidth Limit",
+      "path": "/scripts2/listbwdescp"
+    },
+    {
+      "name": "Terminate Accounts",
+      "path": "/scripts4/multikillacct"
+    },
+    {
+      "name": "Unsuspend Bandwidth Exceeders",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Upgrade/Downgrade an Account",
+      "path": "/scripts/upacctlist"
+    },
+    {
+      "name": "Web Log Retention",
+      "path": "/scripts7/web-log-retention"
+    },
+    {
+      "name": "Web Template Editor",
+      "path": "/scripts6/template_editor"
+    },
+    {
+      "name": "Multi Account Functions",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Change Multiple Sites’ IP Addresses",
+      "path": "/scripts2/multichangeip"
+    },
+    {
+      "name": "Modify/Upgrade Multiple Accounts",
+      "path": "/scripts2/massmodify"
+    },
+    {
+      "name": "Transfers",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Convert Addon Domain to Account",
+      "path": "/scripts7/convert_addon_to_account"
+    },
+    {
+      "name": "Review Transfers and Restores",
+      "path": "/scripts5/showacctacttlogs"
+    },
+    {
+      "name": "Transfer or Restore a cPanel Account",
+      "path": "/scripts5/transfer-cpanel-account"
+    },
+    {
+      "name": "Transfer Tool",
+      "path": "/scripts5/account_copy_input"
+    },
+    {
+      "name": "Themes",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Theme Manager",
+      "path": "/scripts/thememanager_landing"
+    },
+    {
+      "name": "Packages",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Add a Package",
+      "path": "/scripts/addpkg2"
+    },
+    {
+      "name": "Delete a Package",
+      "path": "/scripts/listdelpgs"
+    },
+    {
+      "name": "Edit a Package",
+      "path": "/scripts/editpkg2"
+    },
+    {
+      "name": "Feature Manager",
+      "path": "/scripts2/featuremanager"
+    },
+    {
+      "name": "DNS Functions",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Add a DNS Zone",
+      "path": "/scripts2/adddns"
+    },
+    {
+      "name": "Add an A Entry for Your Hostname",
+      "path": "/scripts2/addaforhost"
+    },
+    {
+      "name": "Delete a DNS Zone",
+      "path": "/scripts/killdnslist"
+    },
+    {
+      "name": "DNS Zone Manager",
+      "path": "/scripts7/zone_editor"
+    },
+    {
+      "name": "Edit Zone Templates",
+      "path": "/scripts2/editzonetemplatelist"
+    },
+    {
+      "name": "Email DNS Record Manager",
+      "path": "/scripts11/email-dns-record-manager"
+    },
+    {
+      "name": "Email Routing Configuration",
+      "path": "/scripts/editmx"
+    },
+    {
+      "name": "Enable DKIM/SPF Globally",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Nameserver Record Report",
+      "path": "/scripts2/listassignednsips"
+    },
+    {
+      "name": "Park a Domain",
+      "path": "/scripts/prepark"
+    },
+    {
+      "name": "Perform a DNS Cleanup",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Set Zone TTL",
+      "path": "/scripts/setzonettl"
+    },
+    {
+      "name": "Setup/Edit Domain Forwarding",
+      "path": "/scripts/domainfwd"
+    },
+    {
+      "name": "Synchronize DNS Records",
+      "path": "/scripts/makesec"
+    },
+    {
+      "name": "Database Services",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Change Database Root Password",
+      "path": "/scripts2/mysqlrootpass"
+    },
+    {
+      "name": "Change Database User Password",
+      "path": "/scripts/passwdmysqllist"
+    },
+    {
+      "name": "Database Map Tool",
+      "path": "/scripts/dbmapuserlist"
+    },
+    {
+      "name": "Edit Database Configuration",
+      "path": "/scripts7/wh-sql-config"
+    },
+    {
+      "name": "Manage Database Access Hosts",
+      "path": "/scripts2/mysqladdonhosts"
+    },
+    {
+      "name": "Manage Database Profiles",
+      "path": "/scripts5/mysqlhostconfig"
+    },
+    {
+      "name": "Manage Database Users",
+      "path": "/scripts5/manage_database_users"
+    },
+    {
+      "name": "Manage Databases",
+      "path": "/scripts5/manage_databases"
+    },
+    {
+      "name": "phpMyAdmin",
+      "path": "/3rdparty/phpMyAdmin/index.php"
+    },
+    {
+      "name": "Repair Databases",
+      "path": "/scripts/repairmysqllist"
+    },
+    {
+      "name": "Show Database Processes",
+      "path": "/scripts/mysqlcpu"
+    },
+    {
+      "name": "Upgrade Database Version",
+      "path": "/scripts/mysqlupgrade"
+    },
+    {
+      "name": "IP Functions",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "IPv6 Ranges",
+      "path": "/scripts2/ipv6range"
+    },
+    {
+      "name": "Add a New IP Address",
+      "path": "/scripts2/addipform"
+    },
+    {
+      "name": "Assign IPv6 Address",
+      "path": "/scripts2/enableipv6"
+    },
+    {
+      "name": "Configure Remote Service IPs",
+      "path": "/scripts6/editremoteipslist"
+    },
+    {
+      "name": "IP Migration Wizard",
+      "path": "/scripts2/ipmigrate"
+    },
+    {
+      "name": "Rebuild the IP Address Pool",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Show IP Address Usage",
+      "path": "/scripts/ipusage"
+    },
+    {
+      "name": "Show or Delete Current IP Addresses",
+      "path": "/scripts2/listips"
+    },
+    {
+      "name": "Show/Edit Reserved IPs",
+      "path": "/scripts/reservedip"
+    },
+    {
+      "name": "Software",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Install a Perl Module",
+      "path": "/scripts2/module_installers_index"
+    },
+    {
+      "name": "Install Distro Packages",
+      "path": "/scripts2/installpackage"
+    },
+    {
+      "name": "Module Installers",
+      "path": "/scripts2/module_installers_chooser"
+    },
+    {
+      "name": "MultiPHP INI Editor",
+      "path": "/scripts2/multiphp_ini_editor"
+    },
+    {
+      "name": "MultiPHP Manager",
+      "path": "/scripts7/multiphp-manager"
+    },
+    {
+      "name": "NGINX® Manager",
+      "path": "/scripts7/nginx-manager"
+    },
+    {
+      "name": "Rebuild RPM Database",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "System Update",
+      "path": "/scripts7/YumUpdate"
+    },
+    {
+      "name": "Update Server Software",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "EasyApache 4",
+      "path": "/scripts7/EasyApache4"
+    },
+    {
+      "name": "Email",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Email Deliverability",
+      "path": "/scripts11/email_deliverability"
+    },
+    {
+      "name": "Filter Incoming Emails by Country",
+      "path": "/scripts12/mail_blocked_countries"
+    },
+    {
+      "name": "Filter Incoming Emails by Domain",
+      "path": "/scripts12/mail_blocked_domains"
+    },
+    {
+      "name": "Greylisting",
+      "path": "/scripts7/greylist"
+    },
+    {
+      "name": "Mail Delivery Reports",
+      "path": "/scripts11/emailstats_search"
+    },
+    {
+      "name": "Mail Queue Manager",
+      "path": "/scripts11/fetch_mail_queue"
+    },
+    {
+      "name": "Mail Troubleshooter",
+      "path": "/scripts2/mts2"
+    },
+    {
+      "name": "Mailbox Conversion",
+      "path": "/scripts5/mailboxconversion"
+    },
+    {
+      "name": "Repair Mailbox Permissions",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Spamd Startup Configuration",
+      "path": "/scripts/spamdconf"
+    },
+    {
+      "name": "View Mail Statistics Summary",
+      "path": "/scripts2/eximstats"
+    },
+    {
+      "name": "View Relayers",
+      "path": "/scripts11/emailstats_relay_summary"
+    },
+    {
+      "name": "View Sent Summary",
+      "path": "/scripts11/emailstats_faildefer_summary"
+    },
+    {
+      "name": "System Health",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Background Process Killer",
+      "path": "/scripts2/dkillproc"
+    },
+    {
+      "name": "Process Manager",
+      "path": "/scripts2/top"
+    },
+    {
+      "name": "Show Current Disk Usage",
+      "path": "/cgi/diskusage.cgi"
+    },
+    {
+      "name": "Show Current Running Processes",
+      "path": "/scripts/simpleps"
+    },
+    {
+      "name": "cPanel",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Change Log",
+      "path": "/cgi/changelog.cgi"
+    },
+    {
+      "name": "Customization",
+      "path": "/scripts6/customization"
+    },
+    {
+      "name": "Manage Plugins",
+      "path": "/scripts2/manage_plugins"
+    },
+    {
+      "name": "Modify cPanel & WHM News",
+      "path": "/scripts2/editnews"
+    },
+    {
+      "name": "Reset a Mailman Password",
+      "path": "/scripts/resmailman"
+    },
+    {
+      "name": "Upgrade to Latest Version",
+      "path": "/scripts2/upcpform"
+    },
+    {
+      "name": "SSL/TLS",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Generate an SSL Certificate and Signing Request",
+      "path": "/scripts2/gencrthtml"
+    },
+    {
+      "name": "Install an SSL Certificate on a Domain",
+      "path": "/scripts2/installssl"
+    },
+    {
+      "name": "Manage AutoSSL",
+      "path": "/scripts12/autossl"
+    },
+    {
+      "name": "Manage SSL Hosts",
+      "path": "/scripts2/listsslhosts"
+    },
+    {
+      "name": "Purchase and Install an SSL Certificate",
+      "path": "/scripts2/selectbuyssl"
+    },
+    {
+      "name": "SSL Storage Manager",
+      "path": "/scripts2/sslmanager"
+    },
+    {
+      "name": "SSL/TLS Configuration",
+      "path": "/scripts7/ssl-tls-configuration"
+    },
+    {
+      "name": "Market",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Market Provider Manager",
+      "path": "/scripts2/market_provider"
+    },
+    {
+      "name": "Restart Services",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "Database Server",
+      "path": "/scripts/resmysql"
+    },
+    {
+      "name": "DNS Server",
+      "path": "/scripts/resbind"
+    },
+    {
+      "name": "HTTP Server (Apache)",
+      "path": "/scripts/reshttpd"
+    },
+    {
+      "name": "IMAP Server",
+      "path": "/scripts/resimap"
+    },
+    {
+      "name": "Mail Server (Exim)",
+      "path": "/scripts/resexim"
+    },
+    {
+      "name": "Mailing List Manager (Mailman)",
+      "path": "/scripts/restart_mailman"
+    },
+    {
+      "name": "PHP-FPM service for Apache",
+      "path": "/scripts/resphpfpm"
+    },
+    {
+      "name": "SSH Server (OpenSSH)",
+      "path": "/scripts/ressshd"
+    },
+    {
+      "name": "Development",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "OpenAPI Documentation for cPanel",
+      "path": "/scripts12/openapi"
+    },
+    {
+      "name": "OpenAPI Documentation for WHM",
+      "path": "/scripts12/openapi"
+    },
+    {
+      "name": "Apps Managed by AppConfig",
+      "path": "/scripts6/get_appconfig_application_list"
+    },
+    {
+      "name": "cPanel Development Forum",
+      "path": "/cpanel-developers.html"
+    },
+    {
+      "name": "cPanel Plugin File Generator",
+      "path": "/scripts/cpanel_plugin_generator"
+    },
+    {
+      "name": "Developer Documentation",
+      "path": "/devdocs"
+    },
+    {
+      "name": "Manage API Tokens",
+      "path": "/scripts7/apitokens"
+    },
+    {
+      "name": "Manage Hooks",
+      "path": "/scripts6/managehooks"
+    },
+    {
+      "name": "Plugins",
+      "path": "/scripts/command"
+    },
+    {
+      "name": "AI App Hosting",
+      "path": "/cgi/webapp/webapp.cgi"
+    },
+    {
+      "name": "ImunifyAV",
+      "path": "/cgi/imunify/handlers/index.cgi"
+    },
+    {
+      "name": "Server Monitoring",
+      "path": "/cgi/monitoring/whm-360-monitoring.cgi"
+    },
+    {
+      "name": "WP Toolkit",
+      "path": "/cgi/wp-toolkit/index.cgi"
+    },
+    {
+      "name": "Back To Top",
+      "path": "void(0)"
+    },
+    {
+      "name": "cPanel, L.L.C.",
+      "path": "/"
+    },
+    {
+      "name": "EULA",
+      "path": "/scripts10/eula"
+    },
+    {
+      "name": "Trademarks",
+      "path": "/scripts10/trademarks"
+    },
+    {
+      "name": "Privacy Policy",
+      "path": "/privacy"
+    },
+    {
+      "name": "Purchase a License",
+      "path": "/scripts12/license_purchase_status/"
+    },
+    {
+      "name": "End of Life",
+      "path": "/longtermsupport"
+    },
+    {
+      "name": "Update Preferences",
+      "path": "/scripts2/updateconf"
+    },
+    {
+      "name": "Provide Contact Information Add your contact information. This lets cPanel & WHM notify you about problems and status updates.",
+      "path": "/scripts/editsets"
+    },
+    {
+      "name": "Customize Nameservers Optionally, update your nameserver configuration. The system selects default nameservers during installation, but you can customize them before you create domains.",
+      "path": "/scripts/editsets"
+    },
+    {
+      "name": "Customize Ethernet Device Select or enter the Ethernet device that the system will add new IP addresses to.",
+      "path": "/scripts/editsets"
+    },
+    {
+      "name": "DNS Cluster DNS clustering separates your main server from the nameservers that handle DNS requests. This helps to prevent downtime and improve server performance.",
+      "path": "/scripts7/clusterstatus"
+    },
+    {
+      "name": "Tools",
+      "path": "/"
+    },
+    {
+      "name": "List AccountsThis interface lists your server’s accounts and lets you perform certain actions on them.",
+      "path": "/scripts4/listaccts"
+    },
+    {
+      "name": "Process ManagerThis interface displays your server’s active processes and lets you trace and kill any processes.",
+      "path": "/scripts2/top"
+    },
+    {
+      "name": "Create a New AccountThis interface lets you create new cPanel accounts.",
+      "path": "/scripts5/wwwacctform"
+    },
+    {
+      "name": "DNS Zone ManagerManage DNS zones, including adding and removing records from a zone.",
+      "path": "/scripts7/zone_editor"
+    },
+    {
+      "name": "TerminalThis interface provides an in-browser terminal for direct command line access within a WHM session.",
+      "path": "/scripts12/terminal"
+    },
+    {
+      "name": "Mail Queue ManagerThis interface lets you view, delete, and attempt to deliver queued messages that the system has not yet delivered to their destinations.",
+      "path": "/scripts11/fetch_mail_queue"
+    },
+    {
+      "name": "1 min5 min15 min0.250.110.03Load Spike Settling",
+      "path": "/scripts2/top"
+    },
+    {
+      "name": "cPanel & WHM v138.0.36 (STANDARD TRIAL)",
+      "path": "/scripts2/upcpform"
+    },
+    {
+      "name": "Secure sites with “PHP ELS”",
+      "path": "/scripts7/multiphp-manager"
+    },
+    {
+      "name": "5a73414f-3772-4945-9f72-645172444635",
+      "path": "void(0);"
+    },
+    {
+      "name": "Sign up",
+      "path": "/"
+    },
+    {
+      "name": "View reports",
+      "path": "/cgi/monitoring/whm-360-monitoring.cgi"
+    },
+    {
+      "name": "Sign up",
+      "path": "/"
+    },
+    {
+      "name": "Tools",
+      "path": "/"
+    },
+    {
+      "name": "Basic WebHost Manager® Setup",
+      "path": "/scripts/editsets"
+    },
+    {
+      "name": "Link Server Nodes",
+      "path": "/scripts7/link-server-nodes"
+    },
+    {
+      "name": "Server Profile",
+      "path": "/scripts7/server_profile"
+    },
+    {
+      "name": "WHM Marketplace",
+      "path": "/scripts13/whm-marketplace"
+    },
+    {
+      "name": "Terminal",
+      "path": "/scripts12/terminal"
+    },
+    {
+      "name": "Tweak Settings",
+      "path": "/scripts2/tweaksettings"
+    },
+    {
+      "name": "Statistics Software Configuration",
+      "path": "/cgi/statmanager.cgi"
+    },
+    {
+      "name": "Initial Quota Setup",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Change Root Password",
+      "path": "/scripts/chrootpass"
+    },
+    {
+      "name": "Configure cPanel Cron Jobs",
+      "path": "/scripts/cronconfig"
+    },
+    {
+      "name": "Update Preferences",
+      "path": "/scripts2/updateconf"
+    },
+    {
+      "name": "Server Time",
+      "path": "/scripts/edittime"
+    },
+    {
+      "name": "Configure cPanel Analytics",
+      "path": "/scripts6/configure_cpanel_analytics"
+    },
+    {
+      "name": "Support Center",
+      "path": "/scripts2/submitsupport"
+    },
+    {
+      "name": "Create Support Ticket",
+      "path": "/scripts7/create_support_ticket"
+    },
+    {
+      "name": "Grant cPanel Support Access",
+      "path": "/scripts7/authorizesupport"
+    },
+    {
+      "name": "Change Hostname",
+      "path": "/scripts2/changehostname"
+    },
+    {
+      "name": "Resolver Configuration",
+      "path": "/scripts2/setupresolvconf"
+    },
+    {
+      "name": "ModSecurity™ Tools",
+      "path": "/scripts2/show_mod_security"
+    },
+    {
+      "name": "ModSecurity™ Configuration",
+      "path": "/scripts2/config_mod_security"
+    },
+    {
+      "name": "ModSecurity™ Vendors",
+      "path": "/scripts2/manage_mod_security_vendors"
+    },
+    {
+      "name": "Security Advisor",
+      "path": "/cgi/securityadvisor/index.cgi"
+    },
+    {
+      "name": "Password Strength Configuration",
+      "path": "/scripts/minpwstrength"
+    },
+    {
+      "name": "cPHulk Brute Force Protection",
+      "path": "/scripts7/cphulk"
+    },
+    {
+      "name": "Two-Factor Authentication",
+      "path": "/scripts7/twofactorauth"
+    },
+    {
+      "name": "Host Access Control",
+      "path": "/cgi/hostaccess.cgi"
+    },
+    {
+      "name": "SSH Password Authorization Tweak",
+      "path": "/scripts2/tweaksshauth"
+    },
+    {
+      "name": "Apache mod_userdir Tweak",
+      "path": "/scripts2/tweakmoduserdir"
+    },
+    {
+      "name": "Compiler Access",
+      "path": "/scripts2/tweakcompilers"
+    },
+    {
+      "name": "Configure Security Policies",
+      "path": "/securitypolicy_configure"
+    },
+    {
+      "name": "Security Questions",
+      "path": "/scripts2/edit_sourceipcheck"
+    },
+    {
+      "name": "Traceroute Enable/Disable",
+      "path": "/scripts/settrace"
+    },
+    {
+      "name": "SMTP Restrictions",
+      "path": "/scripts2/smtpmailgidonly"
+    },
+    {
+      "name": "Shell Fork Bomb Protection",
+      "path": "/scripts2/modlimits"
+    },
+    {
+      "name": "Manage root’s SSH Keys",
+      "path": "/scripts2/sshkeys"
+    },
+    {
+      "name": "Manage Wheel Group Users",
+      "path": "/scripts/modwheel"
+    },
+    {
+      "name": "Manage External Authentications",
+      "path": "/scripts2/manage_external_auth"
+    },
+    {
+      "name": "Contact Manager",
+      "path": "/scripts2/editcontact"
+    },
+    {
+      "name": "Edit System Mail Preferences",
+      "path": "/scripts/rootmail"
+    },
+    {
+      "name": "Edit Reseller Nameservers and Privileges",
+      "path": "/scripts2/editres"
+    },
+    {
+      "name": "Manage Reseller’s Shared IP",
+      "path": "/scripts2/delegatemainip"
+    },
+    {
+      "name": "Change Ownership of Multiple Accounts",
+      "path": "/scripts2/multichangeowner"
+    },
+    {
+      "name": "View Reseller Usage and Manage Account Status",
+      "path": "/scripts2/statres"
+    },
+    {
+      "name": "Manage Reseller’s IP Delegation",
+      "path": "/scripts2/delegateips"
+    },
+    {
+      "name": "Change Ownership of an Account",
+      "path": "/scripts/ownerlist"
+    },
+    {
+      "name": "Email All Resellers",
+      "path": "/scripts/emailall"
+    },
+    {
+      "name": "Reset Resellers",
+      "path": "/scripts/resetresellers"
+    },
+    {
+      "name": "Reseller Center",
+      "path": "/scripts2/resellerlist"
+    },
+    {
+      "name": "Show Reseller Accounts",
+      "path": "/scripts/reslist"
+    },
+    {
+      "name": "Service Manager",
+      "path": "/scripts/srvmng"
+    },
+    {
+      "name": "Manage Service SSL Certificates",
+      "path": "/scripts2/manageservicecrts"
+    },
+    {
+      "name": "FTP Server Selection",
+      "path": "/scripts2/tweakftp"
+    },
+    {
+      "name": "cPanel Web Services Configuration",
+      "path": "/scripts2/cpsrvdconfiguration"
+    },
+    {
+      "name": "cPanel Web Disk Configuration",
+      "path": "/scripts2/cpdavdconfiguration"
+    },
+    {
+      "name": "Apache Configuration",
+      "path": "/scripts2/displayapachesetup"
+    },
+    {
+      "name": "Exim Configuration Manager",
+      "path": "/scripts2/displayeximconfforedit"
+    },
+    {
+      "name": "Mailserver Configuration",
+      "path": "/scripts2/mailserversetup"
+    },
+    {
+      "name": "Nameserver Selection",
+      "path": "/scripts/nameserverconfig"
+    },
+    {
+      "name": "cPanel Log Rotation Configuration",
+      "path": "/cgi/cpanel_log_rotation.pl"
+    },
+    {
+      "name": "Delete a Locale",
+      "path": "/scripts9/delete_locale_form"
+    },
+    {
+      "name": "Edit a Locale",
+      "path": "/scripts9/locale_edit_options"
+    },
+    {
+      "name": "Copy a Locale",
+      "path": "/scripts9/locale_duplicate_form"
+    },
+    {
+      "name": "Locale XML Upload",
+      "path": "/scripts9/upload_locale_form"
+    },
+    {
+      "name": "Locale XML Download",
+      "path": "/scripts9/download_locale_form"
+    },
+    {
+      "name": "View Available Locales",
+      "path": "/scripts9/view_available_locales"
+    },
+    {
+      "name": "Configure Application Locales",
+      "path": "/scripts9/choose_3rdparty_locale"
+    },
+    {
+      "name": "Backup Configuration",
+      "path": "/scripts/backup_configuration"
+    },
+    {
+      "name": "File and Directory Restoration",
+      "path": "/scripts5/file_and_directory_restoration"
+    },
+    {
+      "name": "Backup Restoration",
+      "path": "/scripts5/restoremenu"
+    },
+    {
+      "name": "Backup User Selection",
+      "path": "/scripts/backup_user_selection"
+    },
+    {
+      "name": "Configuration Cluster",
+      "path": "/scripts7/setupcluster"
+    },
+    {
+      "name": "DNS Cluster",
+      "path": "/scripts7/clusterstatus"
+    },
+    {
+      "name": "Graceful Server Reboot",
+      "path": "/scripts/graceful_reboot_landing"
+    },
+    {
+      "name": "Forceful Server Reboot",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Service Status",
+      "path": "/scripts/servup"
+    },
+    {
+      "name": "Server Information",
+      "path": "/scripts/serverstats"
+    },
+    {
+      "name": "Apache Status",
+      "path": "/scripts2/apachestatus"
+    },
+    {
+      "name": "Daily Process Log",
+      "path": "/scripts2/showcpuusage"
+    },
+    {
+      "name": "Task Queue Monitor",
+      "path": "/scripts12/task_queue_monitor"
+    },
+    {
+      "name": "List Accounts",
+      "path": "/scripts4/listaccts"
+    },
+    {
+      "name": "View Bandwidth Usage",
+      "path": "/scripts/showbw"
+    },
+    {
+      "name": "List Suspended Accounts",
+      "path": "/scripts/suspendlist"
+    },
+    {
+      "name": "Show Accounts Over Quota",
+      "path": "/scripts/quotalist"
+    },
+    {
+      "name": "List Subdomains",
+      "path": "/scripts2/listsubdomains"
+    },
+    {
+      "name": "List Parked Domains",
+      "path": "/scripts2/listparked"
+    },
+    {
+      "name": "Create a New Account",
+      "path": "/scripts5/wwwacctform"
+    },
+    {
+      "name": "Modify an Account",
+      "path": "/scripts/edituser"
+    },
+    {
+      "name": "Upgrade/Downgrade an Account",
+      "path": "/scripts/upacctlist"
+    },
+    {
+      "name": "Rearrange an Account",
+      "path": "/scripts/rearrangeacctslist"
+    },
+    {
+      "name": "Raw Apache Log Download",
+      "path": "/scripts/downlog"
+    },
+    {
+      "name": "Raw NGINX® Log Download",
+      "path": "/scripts/downlog"
+    },
+    {
+      "name": "Limit Bandwidth Usage",
+      "path": "/scripts2/limitbwlist"
+    },
+    {
+      "name": "Manage Account Suspension",
+      "path": "/scripts2/suspendacctlist"
+    },
+    {
+      "name": "Web Template Editor",
+      "path": "/scripts6/template_editor"
+    },
+    {
+      "name": "Quota Modification",
+      "path": "/scripts/quotalistsel"
+    },
+    {
+      "name": "Password Modification",
+      "path": "/scripts/passwdlist"
+    },
+    {
+      "name": "Force Password Change",
+      "path": "/scripts/force_password_change"
+    },
+    {
+      "name": "Email All Users",
+      "path": "/scripts/emailall"
+    },
+    {
+      "name": "Web Log Retention",
+      "path": "/scripts7/web-log-retention"
+    },
+    {
+      "name": "Manage Demo Mode",
+      "path": "/scripts/listdemoaccts"
+    },
+    {
+      "name": "Unsuspend Bandwidth Exceeders",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Change Site’s IP Address",
+      "path": "/scripts2/changeip"
+    },
+    {
+      "name": "Manage Shell Access",
+      "path": "/scripts2/manageshells"
+    },
+    {
+      "name": "Reset Account Bandwidth Limit",
+      "path": "/scripts2/listbwdescp"
+    },
+    {
+      "name": "Terminate Accounts",
+      "path": "/scripts4/multikillacct"
+    },
+    {
+      "name": "Modify/Upgrade Multiple Accounts",
+      "path": "/scripts2/massmodify"
+    },
+    {
+      "name": "Change Multiple Sites’ IP Addresses",
+      "path": "/scripts2/multichangeip"
+    },
+    {
+      "name": "Convert Addon Domain to Account",
+      "path": "/scripts7/convert_addon_to_account"
+    },
+    {
+      "name": "Transfer or Restore a cPanel Account",
+      "path": "/scripts5/transfer-cpanel-account"
+    },
+    {
+      "name": "Transfer Tool",
+      "path": "/scripts5/account_copy_input"
+    },
+    {
+      "name": "Review Transfers and Restores",
+      "path": "/scripts5/showacctacttlogs"
+    },
+    {
+      "name": "Theme Manager",
+      "path": "/scripts/thememanager_landing"
+    },
+    {
+      "name": "Add a Package",
+      "path": "/scripts/addpkg2"
+    },
+    {
+      "name": "Delete a Package",
+      "path": "/scripts/listdelpgs"
+    },
+    {
+      "name": "Edit a Package",
+      "path": "/scripts/editpkg2"
+    },
+    {
+      "name": "Feature Manager",
+      "path": "/scripts2/featuremanager"
+    },
+    {
+      "name": "DNS Zone Manager",
+      "path": "/scripts7/zone_editor"
+    },
+    {
+      "name": "Email DNS Record Manager",
+      "path": "/scripts11/email-dns-record-manager"
+    },
+    {
+      "name": "Add an A Entry for Your Hostname",
+      "path": "/scripts2/addaforhost"
+    },
+    {
+      "name": "Add a DNS Zone",
+      "path": "/scripts2/adddns"
+    },
+    {
+      "name": "Delete a DNS Zone",
+      "path": "/scripts/killdnslist"
+    },
+    {
+      "name": "Set Zone TTL",
+      "path": "/scripts/setzonettl"
+    },
+    {
+      "name": "Email Routing Configuration",
+      "path": "/scripts/editmx"
+    },
+    {
+      "name": "Edit Zone Templates",
+      "path": "/scripts2/editzonetemplatelist"
+    },
+    {
+      "name": "Park a Domain",
+      "path": "/scripts/prepark"
+    },
+    {
+      "name": "Perform a DNS Cleanup",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Setup/Edit Domain Forwarding",
+      "path": "/scripts/domainfwd"
+    },
+    {
+      "name": "Synchronize DNS Records",
+      "path": "/scripts/makesec"
+    },
+    {
+      "name": "Nameserver Record Report",
+      "path": "/scripts2/listassignednsips"
+    },
+    {
+      "name": "Enable DKIM/SPF Globally",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Edit Database Configuration",
+      "path": "/scripts7/wh-sql-config"
+    },
+    {
+      "name": "Manage Database Access Hosts",
+      "path": "/scripts2/mysqladdonhosts"
+    },
+    {
+      "name": "Change Database User Password",
+      "path": "/scripts/passwdmysqllist"
+    },
+    {
+      "name": "Change Database Root Password",
+      "path": "/scripts2/mysqlrootpass"
+    },
+    {
+      "name": "phpMyAdmin",
+      "path": "/3rdparty/phpMyAdmin/index.php"
+    },
+    {
+      "name": "Repair Databases",
+      "path": "/scripts/repairmysqllist"
+    },
+    {
+      "name": "Manage Database Profiles",
+      "path": "/scripts5/mysqlhostconfig"
+    },
+    {
+      "name": "Show Database Processes",
+      "path": "/scripts/mysqlcpu"
+    },
+    {
+      "name": "Upgrade Database Version",
+      "path": "/scripts/mysqlupgrade"
+    },
+    {
+      "name": "Manage Databases",
+      "path": "/scripts5/manage_databases"
+    },
+    {
+      "name": "Manage Database Users",
+      "path": "/scripts5/manage_database_users"
+    },
+    {
+      "name": "Database Map Tool",
+      "path": "/scripts/dbmapuserlist"
+    },
+    {
+      "name": "Assign IPv6 Address",
+      "path": "/scripts2/enableipv6"
+    },
+    {
+      "name": "IPv6 Ranges",
+      "path": "/scripts2/ipv6range"
+    },
+    {
+      "name": "Add a New IP Address",
+      "path": "/scripts2/addipform"
+    },
+    {
+      "name": "IP Migration Wizard",
+      "path": "/scripts2/ipmigrate"
+    },
+    {
+      "name": "Rebuild the IP Address Pool",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Show or Delete Current IP Addresses",
+      "path": "/scripts2/listips"
+    },
+    {
+      "name": "Show/Edit Reserved IPs",
+      "path": "/scripts/reservedip"
+    },
+    {
+      "name": "Show IP Address Usage",
+      "path": "/scripts/ipusage"
+    },
+    {
+      "name": "Configure Remote Service IPs",
+      "path": "/scripts6/editremoteipslist"
+    },
+    {
+      "name": "Install Distro Packages",
+      "path": "/scripts2/installpackage"
+    },
+    {
+      "name": "MultiPHP Manager",
+      "path": "/scripts7/multiphp-manager"
+    },
+    {
+      "name": "NGINX® Manager",
+      "path": "/scripts7/nginx-manager"
+    },
+    {
+      "name": "Rebuild RPM Database",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "EasyApache 4",
+      "path": "/scripts7/EasyApache4"
+    },
+    {
+      "name": "System Update",
+      "path": "/scripts7/YumUpdate"
+    },
+    {
+      "name": "MultiPHP INI Editor",
+      "path": "/scripts2/multiphp_ini_editor"
+    },
+    {
+      "name": "Module Installers",
+      "path": "/scripts2/module_installers_chooser"
+    },
+    {
+      "name": "Install a Perl Module",
+      "path": "/scripts2/module_installers_index"
+    },
+    {
+      "name": "Update Server Software",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Filter Incoming Emails by Domain",
+      "path": "/scripts12/mail_blocked_domains"
+    },
+    {
+      "name": "Greylisting",
+      "path": "/scripts7/greylist"
+    },
+    {
+      "name": "Mail Troubleshooter",
+      "path": "/scripts2/mts2"
+    },
+    {
+      "name": "Mail Queue Manager",
+      "path": "/scripts11/fetch_mail_queue"
+    },
+    {
+      "name": "View Mail Statistics Summary",
+      "path": "/scripts2/eximstats"
+    },
+    {
+      "name": "View Relayers",
+      "path": "/scripts11/emailstats_relay_summary"
+    },
+    {
+      "name": "Filter Incoming Emails by Country",
+      "path": "/scripts12/mail_blocked_countries"
+    },
+    {
+      "name": "View Sent Summary",
+      "path": "/scripts11/emailstats_faildefer_summary"
+    },
+    {
+      "name": "Mail Delivery Reports",
+      "path": "/scripts11/emailstats_search"
+    },
+    {
+      "name": "Mailbox Conversion",
+      "path": "/scripts5/mailboxconversion"
+    },
+    {
+      "name": "Repair Mailbox Permissions",
+      "path": "/scripts/dialog"
+    },
+    {
+      "name": "Spamd Startup Configuration",
+      "path": "/scripts/spamdconf"
+    },
+    {
+      "name": "Email Deliverability",
+      "path": "/scripts11/email_deliverability"
+    },
+    {
+      "name": "Show Current Disk Usage",
+      "path": "/cgi/diskusage.cgi"
+    },
+    {
+      "name": "Process Manager",
+      "path": "/scripts2/top"
+    },
+    {
+      "name": "Background Process Killer",
+      "path": "/scripts2/dkillproc"
+    },
+    {
+      "name": "Show Current Running Processes",
+      "path": "/scripts/simpleps"
+    },
+    {
+      "name": "Manage Plugins",
+      "path": "/scripts2/manage_plugins"
+    },
+    {
+      "name": "Modify cPanel & WHM News",
+      "path": "/scripts2/editnews"
+    },
+    {
+      "name": "Upgrade to Latest Version",
+      "path": "/scripts2/upcpform"
+    },
+    {
+      "name": "Change Log",
+      "path": "/cgi/changelog.cgi"
+    },
+    {
+      "name": "Reset a Mailman Password",
+      "path": "/scripts/resmailman"
+    },
+    {
+      "name": "Customization",
+      "path": "/scripts6/customization"
+    },
+    {
+      "name": "Manage AutoSSL",
+      "path": "/scripts12/autossl"
+    },
+    {
+      "name": "SSL/TLS Configuration",
+      "path": "/scripts7/ssl-tls-configuration"
+    },
+    {
+      "name": "Manage SSL Hosts",
+      "path": "/scripts2/listsslhosts"
+    },
+    {
+      "name": "Purchase and Install an SSL Certificate",
+      "path": "/scripts2/selectbuyssl"
+    },
+    {
+      "name": "Generate an SSL Certificate and Signing Request",
+      "path": "/scripts2/gencrthtml"
+    },
+    {
+      "name": "Install an SSL Certificate on a Domain",
+      "path": "/scripts2/installssl"
+    },
+    {
+      "name": "SSL Storage Manager",
+      "path": "/scripts2/sslmanager"
+    },
+    {
+      "name": "Market Provider Manager",
+      "path": "/scripts2/market_provider"
+    },
+    {
+      "name": "Mail Server (Exim)",
+      "path": "/scripts/resexim"
+    },
+    {
+      "name": "Mailing List Manager (Mailman)",
+      "path": "/scripts/restart_mailman"
+    },
+    {
+      "name": "DNS Server",
+      "path": "/scripts/resbind"
+    },
+    {
+      "name": "Database Server",
+      "path": "/scripts/resmysql"
+    },
+    {
+      "name": "SSH Server (OpenSSH)",
+      "path": "/scripts/ressshd"
+    },
+    {
+      "name": "HTTP Server (Apache)",
+      "path": "/scripts/reshttpd"
+    },
+    {
+      "name": "PHP-FPM service for Apache",
+      "path": "/scripts/resphpfpm"
+    },
+    {
+      "name": "IMAP Server",
+      "path": "/scripts/resimap"
+    },
+    {
+      "name": "Manage Hooks",
+      "path": "/scripts6/managehooks"
+    },
+    {
+      "name": "Manage API Tokens",
+      "path": "/scripts7/apitokens"
+    },
+    {
+      "name": "Apps Managed by AppConfig",
+      "path": "/scripts6/get_appconfig_application_list"
+    },
+    {
+      "name": "cPanel Plugin File Generator",
+      "path": "/scripts/cpanel_plugin_generator"
+    },
+    {
+      "name": "OpenAPI Documentation for cPanel",
+      "path": "/scripts12/openapi"
+    },
+    {
+      "name": "OpenAPI Documentation for WHM",
+      "path": "/scripts12/openapi"
+    },
+    {
+      "name": "Developer Documentation",
+      "path": "/devdocs"
+    },
+    {
+      "name": "cPanel Development Forum",
+      "path": "/cpanel-developers.html"
+    },
+    {
+      "name": "AI App Hosting",
+      "path": "/cgi/webapp/webapp.cgi"
+    },
+    {
+      "name": "ImunifyAV",
+      "path": "/cgi/imunify/handlers/index.cgi"
+    },
+    {
+      "name": "Server Monitoring",
+      "path": "/cgi/monitoring/whm-360-monitoring.cgi"
+    },
+    {
+      "name": "WP Toolkit",
+      "path": "/cgi/wp-toolkit/index.cgi"
+    },
+    {
+      "name": "Server Configuration",
+      "path": "void(0)"
+    },
+    {
+      "name": "Support",
+      "path": "void(0)"
+    },
+    {
+      "name": "Networking Setup",
+      "path": "void(0)"
+    },
+    {
+      "name": "Security Center",
+      "path": "void(0)"
+    },
+    {
+      "name": "Server Contacts",
+      "path": "void(0)"
+    },
+    {
+      "name": "Resellers",
+      "path": "void(0)"
+    },
+    {
+      "name": "Service Configuration",
+      "path": "void(0)"
+    },
+    {
+      "name": "Locales",
+      "path": "void(0)"
+    },
+    {
+      "name": "Backup",
+      "path": "void(0)"
+    },
+    {
+      "name": "Clusters",
+      "path": "void(0)"
+    },
+    {
+      "name": "System Reboot",
+      "path": "void(0)"
+    },
+    {
+      "name": "Server Status",
+      "path": "void(0)"
+    },
+    {
+      "name": "Account Information",
+      "path": "void(0)"
+    },
+    {
+      "name": "Account Functions",
+      "path": "void(0)"
+    },
+    {
+      "name": "Multi Account Functions",
+      "path": "void(0)"
+    },
+    {
+      "name": "Change Multiple Sites’ IP Addresses",
+      "path": "/scripts2/multichangeip"
+    },
+    {
+      "name": "Modify/Upgrade Multiple Accounts",
+      "path": "/scripts2/massmodify"
+    },
+    {
+      "name": "Transfers",
+      "path": "void(0)"
+    },
+    {
+      "name": "Themes",
+      "path": "void(0)"
+    },
+    {
+      "name": "Packages",
+      "path": "void(0)"
+    },
+    {
+      "name": "DNS Functions",
+      "path": "void(0)"
+    },
+    {
+      "name": "Database Services",
+      "path": "void(0)"
+    },
+    {
+      "name": "IP Functions",
+      "path": "void(0)"
+    },
+    {
+      "name": "Software",
+      "path": "void(0)"
+    },
+    {
+      "name": "Email",
+      "path": "void(0)"
+    },
+    {
+      "name": "System Health",
+      "path": "void(0)"
+    },
+    {
+      "name": "cPanel",
+      "path": "void(0)"
+    },
+    {
+      "name": "Change Log",
+      "path": "/cgi/changelog.cgi"
+    },
+    {
+      "name": "Customization",
+      "path": "/scripts6/customization"
+    },
+    {
+      "name": "Manage Plugins",
+      "path": "/scripts2/manage_plugins"
+    },
+    {
+      "name": "Modify cPanel & WHM News",
+      "path": "/scripts2/editnews"
+    },
+    {
+      "name": "Reset a Mailman Password",
+      "path": "/scripts/resmailman"
+    },
+    {
+      "name": "Upgrade to Latest Version",
+      "path": "/scripts2/upcpform"
+    },
+    {
+      "name": "SSL/TLS",
+      "path": "void(0)"
+    },
+    {
+      "name": "Market",
+      "path": "void(0)"
+    },
+    {
+      "name": "Restart Services",
+      "path": "void(0)"
+    },
+    {
+      "name": "Development",
+      "path": "void(0)"
+    },
+    {
+      "name": "Plugins",
+      "path": "void(0)"
+    },
+    {
+      "name": "138.0.36",
+      "path": "/scripts2/upcpform"
+    },
+    {
+      "name": "0.250.110.03",
+      "path": "/scripts2/top"
+    },
+    {
+      "name": "No alerts",
+      "path": "/cgi/monitoring/whm-360-monitoring.cgi"
+    },
+    {
+      "name": "Learn More",
+      "path": "/"
+    },
+    {
+      "name": "Server Monitoring",
+      "path": "/"
+    },
+    {
+      "name": "Home",
+      "path": ""
+    },
+    {
+      "name": "Trademarks",
+      "path": "/scripts10/trademarks"
+    },
+    {
+      "name": "Privacy Policy",
+      "path": "/privacy"
+    },
+    {
+      "name": "News",
+      "path": "/cgi/news.cgi"
+    },
+    {
+      "name": "Documentation",
+      "path": "/whmdocs"
+    },
+    {
+      "name": "cPanel & WHM FAQ",
+      "path": "/allfaq"
+    },
+    {
+      "name": "Support Forums",
+      "path": "/cpforum"
+    },
+    {
+      "name": "cPanel University",
+      "path": "/"
+    }
+  ],
+  "pages": [
+    {
+      "name": "List Accounts",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts4/listaccts",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "List Accounts",
+            "PHP Status"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "name": "search",
+              "type": "text",
+              "label": "Search For:",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "searchtype",
+              "type": "radio",
+              "label": "Username/Domain",
+              "required": false
+            },
+            {
+              "name": "searchtype",
+              "type": "radio",
+              "label": "Domain",
+              "required": false
+            },
+            {
+              "name": "searchtype",
+              "type": "radio",
+              "label": "Username",
+              "required": false
+            },
+            {
+              "name": "searchtype",
+              "type": "radio",
+              "label": "Reseller/Owner",
+              "required": false
+            },
+            {
+              "name": "searchtype",
+              "type": "radio",
+              "label": "Package",
+              "required": false
+            },
+            {
+              "name": "searchtype",
+              "type": "radio",
+              "label": "IP Address",
+              "required": false
+            },
+            {
+              "name": "filtertype",
+              "type": "radio",
+              "label": "None",
+              "required": false
+            },
+            {
+              "name": "filtertype",
+              "type": "radio",
+              "label": "Suspended",
+              "required": false
+            },
+            {
+              "name": "acctp",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "image",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "image",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "acctp",
+              "type": "text",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save",
+            "Find",
+            "Apply Filter"
+          ],
+          "columns": [
+            "Domain",
+            "Quick Links",
+            "IP Address",
+            "Username",
+            "Contact Email",
+            "Setup Date",
+            "Partition",
+            "Quota",
+            "Disk Used",
+            "Package",
+            "Theme",
+            "Reseller/Owner",
+            "Suspended"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Create a New Account",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts5/wwwacctform",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Create a New Account"
+          ],
+          "fields": [
+            {
+              "name": "",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "password",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "domain",
+              "type": "text",
+              "label": "Domain",
+              "required": false
+            },
+            {
+              "name": "username",
+              "type": "text",
+              "label": "Username",
+              "required": false
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "label": "Password",
+              "required": false
+            },
+            {
+              "name": "password2",
+              "type": "password",
+              "label": "Re-type Password",
+              "required": false
+            },
+            {
+              "name": "create_strong_password",
+              "type": "button",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "contactemail",
+              "type": "text",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "name": "msel",
+              "type": "select-one",
+              "label": "Choose a Package",
+              "required": false
+            },
+            {
+              "name": "manual",
+              "type": "checkbox",
+              "label": "Select Options Manually",
+              "required": false
+            },
+            {
+              "name": "savepkg",
+              "type": "checkbox",
+              "label": "Save Manual Settings as a Package",
+              "required": false
+            },
+            {
+              "name": "pkgname",
+              "type": "text",
+              "label": "Package Name",
+              "required": false
+            },
+            {
+              "name": "featurelist",
+              "type": "select-one",
+              "label": "Feature List",
+              "required": false
+            },
+            {
+              "name": "quota_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "quota",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "quota_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "bwlimit_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "bwlimit",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "bwlimit_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxftp_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxftp",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxftp_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxpop_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxpop",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxpop_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxlst_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxlst",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxlst_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxsql_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxsql",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxsql_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxsub_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxsub",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxsub_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxpark_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxpark",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxpark_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxaddon_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxaddon",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxaddon_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "maxpassengerapps_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxpassengerapps",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "maxpassengerapps_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "max_email_per_hour_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "max_email_per_hour",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "max_email_per_hour_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "max_defer_fail_percentage_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "max_defer_fail_percentage",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "max_emailacct_quota_control",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "max_emailacct_quota",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "max_emailacct_quota_control",
+              "type": "radio",
+              "label": "Unlimited",
+              "required": false
+            },
+            {
+              "name": "ip",
+              "type": "checkbox",
+              "label": "Dedicated IP",
+              "required": false
+            },
+            {
+              "name": "customip",
+              "type": "select-one",
+              "label": "Select the IP Address",
+              "required": false
+            },
+            {
+              "name": "hasshell",
+              "type": "checkbox",
+              "label": "Shell Access",
+              "required": false
+            },
+            {
+              "name": "cgi",
+              "type": "checkbox",
+              "label": "CGI Access",
+              "required": false
+            },
+            {
+              "name": "digestauth",
+              "type": "checkbox",
+              "label": "Digest Authentication for Web Disk",
+              "required": false
+            },
+            {
+              "name": "cpmod",
+              "type": "select-one",
+              "label": "cPanel Theme",
+              "required": false
+            },
+            {
+              "name": "language",
+              "type": "select-one",
+              "label": "Locale",
+              "required": false
+            },
+            {
+              "name": "spamassassin",
+              "type": "checkbox",
+              "label": "Enable Apache SpamAssassin™",
+              "required": false
+            },
+            {
+              "name": "spambox",
+              "type": "checkbox",
+              "label": "Enable Spam Box",
+              "required": false
+            },
+            {
+              "name": "mxcheck",
+              "type": "radio",
+              "label": "Automatically Detect Configuration",
+              "required": false
+            },
+            {
+              "name": "mxcheck",
+              "type": "radio",
+              "label": "Local Mail Exchanger",
+              "required": false
+            },
+            {
+              "name": "mxcheck",
+              "type": "radio",
+              "label": "Backup Mail Exchanger",
+              "required": false
+            },
+            {
+              "name": "mxcheck",
+              "type": "radio",
+              "label": "Remote Mail Exchanger",
+              "required": false
+            },
+            {
+              "name": "mxcheck",
+              "type": "radio",
+              "label": "Mail Child Node",
+              "required": false
+            },
+            {
+              "name": "reseller",
+              "type": "checkbox",
+              "label": "Make the account a reseller",
+              "required": false
+            },
+            {
+              "name": "ownerself",
+              "type": "checkbox",
+              "label": "Make the account own itself (i.e., the user can modify the account)",
+              "required": false
+            },
+            {
+              "name": "dkim",
+              "type": "checkbox",
+              "label": "Enable DKIM on this account.",
+              "required": false
+            },
+            {
+              "name": "spf",
+              "type": "checkbox",
+              "label": "Enable SPF on this account.",
+              "required": false
+            },
+            {
+              "name": "dmarc",
+              "type": "checkbox",
+              "label": "Enable DMARC on this account.\n                                (DMARC requires DKIM and SPF to be enabled.)",
+              "required": false
+            },
+            {
+              "name": "useregns",
+              "type": "checkbox",
+              "label": "Use the nameservers specified at the Domain’s Registrar. (Ignore locally specified nameservers.)",
+              "required": false
+            },
+            {
+              "name": "forcedns",
+              "type": "checkbox",
+              "label": "Overwrite any existing DNS zones for the account.",
+              "required": false
+            },
+            {
+              "name": "submit",
+              "type": "submit",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save",
+            "Create"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Modify an Account",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts/edituser",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Modify an Account"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Manage Account Suspension",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts2/suspendacctlist",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Manage Account Suspension"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Edit a Package",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts/editpkg2",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Edit a Package"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "name": "pkg",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "submit-domain",
+              "type": "submit",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save",
+            "Edit"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Feature Manager",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts2/featuremanager",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Feature Manager"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Backup Configuration",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts/backup_configuration",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Backup Configuration"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Service Manager",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts/srvmng",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Service Manager"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "name": "tailwatchd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "tailwatchd-subopt",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "tailwatchd-subopt",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "tailwatchd-subopt",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "tailwatchd-subopt",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "tailwatchd-subopt",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "tailwatchd-subopt",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "tailwatchd-subopt",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cpanel_php_fpm",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cpanel_php_fpmmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cpdavd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cpdavdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cpgreylistd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cpgreylistdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cphulkd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cphulkdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "crond",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "crondmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "dnsadmin",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "dnsadminmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "exim",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "eximmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "exim-altport",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "exim-altportmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "exim-altportnum",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "httpd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "httpdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "imap",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "imapmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "ipaliases",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "ipaliasesmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "lmtp",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "lmtpmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "mailman",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "mailmanmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "mysql",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "mysqlmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "named",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "namedmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "nscd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "nscdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "p0f",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "p0fmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "pop",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "popmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "spamd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "spamdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "sshd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "sshdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "rsyslogd",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "rsyslogdmonitor",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save",
+            "Save"
+          ],
+          "columns": [
+            "tailwatchd",
+            "Deselect a service to disable it."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Manage Databases",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts5/manage_databases",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Manage Databases"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Manage Database Users",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts5/manage_database_users",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Manage Database Users"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "DNS Zone Manager",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts7/zone_editor",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "DNS Zone Manager"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Transfer Tool",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts5/account_copy_input",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Transfer Tool"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "name": "host",
+              "type": "text",
+              "label": "Remote Server Address:",
+              "required": false
+            },
+            {
+              "name": "server_port",
+              "type": "text",
+              "label": "Remote SSH Port:",
+              "required": false
+            },
+            {
+              "name": "auth",
+              "type": "radio",
+              "label": "Root (default)",
+              "required": false
+            },
+            {
+              "name": "auth",
+              "type": "radio",
+              "label": "User",
+              "required": false
+            },
+            {
+              "name": "authuser",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "authtype",
+              "type": "radio",
+              "label": "Password (default)",
+              "required": false
+            },
+            {
+              "name": "authtype",
+              "type": "radio",
+              "label": "SSH Public Key",
+              "required": false
+            },
+            {
+              "name": "sshkey",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "sshkeypass",
+              "type": "password",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "authpass",
+              "type": "password",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "escmeth",
+              "type": "radio",
+              "label": "su",
+              "required": false
+            },
+            {
+              "name": "escmeth",
+              "type": "radio",
+              "label": "sudo",
+              "required": false
+            },
+            {
+              "name": "rootpass",
+              "type": "password",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "restricted",
+              "type": "checkbox",
+              "label": "Restricted Restore",
+              "required": false
+            },
+            {
+              "name": "remote_server_type",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "unencrypted",
+              "type": "checkbox",
+              "label": "Unencrypted",
+              "required": false
+            },
+            {
+              "name": "compressed",
+              "type": "checkbox",
+              "label": "Compressed Transfers",
+              "required": false
+            },
+            {
+              "name": "low_priority",
+              "type": "checkbox",
+              "label": "Low Priority",
+              "required": false
+            },
+            {
+              "name": "use_backups",
+              "type": "checkbox",
+              "label": "Use Incremental Backups Speed-up",
+              "required": false
+            },
+            {
+              "name": "enable_custom_pkgacct",
+              "type": "checkbox",
+              "label": "Use custom account packaging modules from “/var/cpanel/lib/Whostmgr/Pkgacct”.",
+              "required": false
+            },
+            {
+              "name": "transfer_threads",
+              "type": "number",
+              "label": "Number of Transfer Threads:",
+              "required": false
+            },
+            {
+              "name": "restore_threads",
+              "type": "number",
+              "label": "Number of Restore Threads:",
+              "required": false
+            },
+            {
+              "name": "session_timeout",
+              "type": "number",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "retryContCheck",
+              "type": "checkbox",
+              "label": "I understand the risks. Connect anyway.",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save",
+            "Show",
+            "Scan Remote Server"
+          ],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Reseller Center",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/scripts2/resellerlist",
+      "frames": [
+        {
+          "headings": [
+            "Consent and Privacy",
+            "Trial License",
+            "Reseller Center",
+            "Add Reseller Account Privileges"
+          ],
+          "fields": [
+            {
+              "name": "consent_setting",
+              "type": "checkbox",
+              "label": "By checking this box, you agree that we may collect your usage statistics.  Learn more here.",
+              "required": false
+            },
+            {
+              "name": "find",
+              "type": "text",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "name": "res",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "cowner",
+              "type": "checkbox",
+              "label": "Make the new reseller own their own account.",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Save",
+            "Add"
+          ],
+          "columns": []
+        }
+      ]
+    }
+  ]
+}

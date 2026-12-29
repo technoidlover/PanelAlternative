@@ -1,0 +1,613 @@
+{
+  "CP.DATABASES.MYSQL.CREATE": {
+    "status": "partial",
+    "note_vi": "Cập nhật 06/12: user đã tự tạo/xóa database, tạo/xóa DB user và đổi mật khẩu trên hosting của mình, cả MariaDB/PostgreSQL, có native verification. Chưa đủ toàn bộ cPanel: prefix tùy chỉnh, package DB quota, rename/check/repair, custom grants, multi-DB user, import/export và SQL web client còn thiếu. Xem nghiệm thu từng thao tác riêng trong release checklist.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.DATABASES.MYSQL.DELETE": {
+    "status": "done",
+    "note_vi": "User xác nhận đúng physical DB name; tên sai không cho gửi, có user đang gắn bị chặn. Native xóa đúng fixture, tài nguyên khác giữ nguyên; current account boundary vẫn áp dụng.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.DATABASES.MYSQL_USER.CREATE": {
+    "status": "partial",
+    "note_vi": "Cập nhật 06/12: user đã tự tạo/xóa database, tạo/xóa DB user và đổi mật khẩu trên hosting của mình, cả MariaDB/PostgreSQL, có native verification. Chưa đủ toàn bộ cPanel: prefix tùy chỉnh, package DB quota, rename/check/repair, custom grants, multi-DB user, import/export và SQL web client còn thiếu. Xem nghiệm thu từng thao tác riêng trong release checklist.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.DATABASES.MYSQL_USER.CHANGE_PASSWORD": {
+    "status": "done",
+    "note_vi": "Form user đổi mật khẩu với revision, xóa secret khỏi input, job được áp dụng. Native MariaDB xác nhận mật khẩu cũ bị từ chối và mật khẩu mới truy vấn được. Chưa có custom grants hoặc nhiều DB/user.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.DATABASES.MYSQL_USER.DELETE": {
+    "status": "done",
+    "note_vi": "User xác nhận đúng danh tính trước xóa. Native MariaDB user không còn xác thực được, dữ liệu DB giữ nguyên; quyền foreign ID bị từ chối. Chưa đóng toàn Manage My Databases.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.DATABASES.POSTGRESQL.CREATE": {
+    "status": "partial",
+    "note_vi": "Cập nhật 06/12: user đã tự tạo/xóa database, tạo/xóa DB user và đổi mật khẩu trên hosting của mình, cả MariaDB/PostgreSQL, có native verification. Chưa đủ toàn bộ cPanel: prefix tùy chỉnh, package DB quota, rename/check/repair, custom grants, multi-DB user, import/export và SQL web client còn thiếu. Xem nghiệm thu từng thao tác riêng trong release checklist.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.DATABASES.POSTGRESQL.CREATE_USER": {
+    "status": "partial",
+    "note_vi": "Cập nhật 06/12: user đã tự tạo/xóa database, tạo/xóa DB user và đổi mật khẩu trên hosting của mình, cả MariaDB/PostgreSQL, có native verification. Chưa đủ toàn bộ cPanel: prefix tùy chỉnh, package DB quota, rename/check/repair, custom grants, multi-DB user, import/export và SQL web client còn thiếu. Xem nghiệm thu từng thao tác riêng trong release checklist.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.DATABASES.POSTGRESQL.DELETE": {
+    "status": "partial",
+    "note_vi": "Cập nhật 06/12: user đã tự tạo/xóa database, tạo/xóa DB user và đổi mật khẩu trên hosting của mình, cả MariaDB/PostgreSQL, có native verification. Chưa đủ toàn bộ cPanel: prefix tùy chỉnh, package DB quota, rename/check/repair, custom grants, multi-DB user, import/export và SQL web client còn thiếu. Xem nghiệm thu từng thao tác riêng trong release checklist.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/database-verification.md",
+      "docs/database-users-verification.md",
+      "docs/mariadb-users-verification.md",
+      "docs/account-contact-verification.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "WHM.THE_WHM_INTERFACE.THE_WHM_INTERFACE.FAVORITES": {
+    "status": "done",
+    "note_vi": "Thêm/gỡ Favorites đúng công cụ, reload giữ preference, dữ liệu storage chỉ là ID; scoped identity không thấy công cụ ngoài quyền. Đã thử synthetic và public native. Chưa đóng toàn WHM Interface.",
+    "evidence_docs": [
+      "docs/reference/survey-native-evidence.json",
+      "docs/cpanel-parity-plan.md",
+      "docs/backlog.md",
+      "docs/whm-database-verification.md"
+    ],
+    "date": "2026-12-06"
+  },
+  "CP.FILES.FILE_MANAGER.RENAME": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "07/12: native RENAME đã có toolbar chọn mục + modal nguồn/đích, cây tải lười; public hai theme/ba viewport và keyboard/pending/conflict PASS. Move/rename kiểm đường dẫn con. Đã xem dialog mẫu 11.138.0.37 nhưng chưa nghiệm thu hình thức đầy đủ (File Manager riêng, cột/permissions, font/mật độ); batch/cross-area còn thiếu. Release vẫn mở, không tick từ functional E2E.",
+    "evidence_docs": [
+      "docs/file-transfers-verification.md",
+      "docs/file-workspace-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.COPY": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "07/12: native COPY đã có toolbar chọn mục + modal nguồn/đích, cây tải lười; public hai theme/ba viewport và keyboard/pending/conflict PASS. Move/rename kiểm đường dẫn con. Đã xem dialog mẫu 11.138.0.37 nhưng chưa nghiệm thu hình thức đầy đủ (File Manager riêng, cột/permissions, font/mật độ); batch/cross-area còn thiếu. Release vẫn mở, không tick từ functional E2E.",
+    "evidence_docs": [
+      "docs/file-transfers-verification.md",
+      "docs/file-workspace-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.MOVE": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "07/12: native MOVE đã có toolbar chọn mục + modal nguồn/đích, cây tải lười; public hai theme/ba viewport và keyboard/pending/conflict PASS. Move/rename kiểm đường dẫn con. Đã xem dialog mẫu 11.138.0.37 nhưng chưa nghiệm thu hình thức đầy đủ (File Manager riêng, cột/permissions, font/mật độ); batch/cross-area còn thiếu. Release vẫn mở, không tick từ functional E2E.",
+    "evidence_docs": [
+      "docs/file-transfers-verification.md",
+      "docs/file-workspace-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.SET_PERMISSIONS": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Nghiệm thu atomic rwx đơn mục 0000–0777: toolbar/cột mode thật, ma trận owner/group/world và ba ô octal theo dialog mẫu 11.138.0.37; user thao tác native file/directory, 0000 restore, owner/bytes giữ nguyên, version có mode, CSRF/ownership/scope/unsafe targets và conflict được kiểm. Chưa nghiệm thu toàn File Manager, recursion/ACL/chown hoặc special bits.",
+    "evidence_docs": [
+      "docs/file-permissions-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.COMPRESS": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "07/12: ZIP native hỗ trợ nén một hoặc nhiều nguồn cùng thư mục, preview read-only/CRC và giải nén một archive vào thư mục mới. Chọn tất cả/bỏ chọn, frozen manifest/version, budget chung, stale toàn yêu cầu, ownership/CSRF/exclusive publication đã kiểm native và public hai theme. Chưa có TAR/GZip/BZip2, merge/overwrite/cross-directory/cross-area, batch extract và toàn UI cPanel. Giữ release mở.",
+    "evidence_docs": [
+      "docs/file-zip-verification.md",
+      "docs/file-multi-zip-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.EXTRACT": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "07/12: ZIP native hỗ trợ nén một hoặc nhiều nguồn cùng thư mục, preview read-only/CRC và giải nén một archive vào thư mục mới. Chọn tất cả/bỏ chọn, frozen manifest/version, budget chung, stale toàn yêu cầu, ownership/CSRF/exclusive publication đã kiểm native và public hai theme. Chưa có TAR/GZip/BZip2, merge/overwrite/cross-directory/cross-area, batch extract và toàn UI cPanel. Giữ release mở.",
+    "evidence_docs": [
+      "docs/file-zip-verification.md",
+      "docs/file-multi-zip-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.EDIT_TEXT": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "CodeMirror 6 MIT đã triển khai: syntax/số dòng/search-replace/undo-redo/wrap/Ctrl-S, giữ newline UTF-8, byte gate, CSRF/SHA conflict, readonly và lazy-load fallback đã kiểm public/native hai theme. CSP stylesheet nonce riêng từng document. Chưa có lựa chọn encoding khác UTF-8, nhiều tab và toàn bộ UI/quy trình cPanel; giữ release mở.",
+    "evidence_docs": [
+      "docs/files-verification.md",
+      "docs/file-code-editor-verification.md",
+      "docs/opensource-integrations.md"
+    ]
+  },
+  "CP.ADVANCED.TRACK_DNS.LOOKUP": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Domain Lookup đã triển khai bằng miekg/dns BSD3: A/AAAA/MX tổng quát và CNAME/NS/TXT/SOA/CAA, resolver hệ thống, scope/account boundary, timeout/budget, trạng thái lỗi rõ và cancel/stale guard. Đã submit mẫu cPanel, kiểm native/public hai theme. Nghiệm thu atomic lookup; Trace Route/Zone Editor và toàn shell/pixel parity chưa đạt.",
+    "evidence_docs": [
+      "docs/dns-lookup-verification.md",
+      "docs/opensource-integrations.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.SHOW_HIDDEN": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Settings/draft Save-Cancel-Escape hiện/ẩn dotfiles cho listing/cây lazy, lưu boolean trên trình duyệt; Select All visible-only, reset selection, nearest visible ancestor và dirty editor guard. Kiểm public hai theme/native SHA unchanged và đối chiếu Preferences mẫu. Chỉ SHOW_HIDDEN, không toàn File Manager/Settings/UI parity.",
+    "evidence_docs": [
+      "docs/file-hidden-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.CREATE_FILE": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Toolbar Tệp/dialog tên-thư mục; tạo tệp rỗng bằng native write exclusive hiện có, exact empty SHA/size, path/Unicode validation, conflict inputs/pending/timeout/no retry; editor khác có draft được giữ. Kiểm native bốn vùng và public hai theme. Chỉ CREATE_FILE, không toàn File Manager.",
+    "evidence_docs": [
+      "docs/file-create-verification.md"
+    ]
+  },
+  "CP.FILES.FILE_MANAGER.CREATE_DIRECTORY": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Toolbar Thư mục/dialog tên-cha, bỏ form inline cũ; existing POST native exclusive, traversal/Unicode/path/conflict/pending/timeout và giữ editor khác. Native empty bốn vùng mode0755/0700, public hai theme/mobile và Create File regression PASS. Chỉ CREATE_DIRECTORY, không toàn File Manager.",
+    "evidence_docs": [
+      "docs/directory-create-verification.md"
+    ]
+  },
+  "WHM.DEVELOPMENT.MANAGE_API_TOKENS_IN_WHM.CREATE": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Admin đợt01 đã triển khai và kiểm native/public. native complete; full visual/form/ACL-group parity pending. Xem báo cáo; chưa tick release parity.",
+    "evidence_docs": [
+      "docs/admin-batch-01-verification.md"
+    ]
+  },
+  "WHM.DEVELOPMENT.MANAGE_API_TOKENS_IN_WHM.EDIT": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Admin đợt01 đã triển khai và kiểm native/public. native complete; full visual/form/ACL-group parity pending. Xem báo cáo; chưa tick release parity.",
+    "evidence_docs": [
+      "docs/admin-batch-01-verification.md"
+    ]
+  },
+  "WHM.DEVELOPMENT.MANAGE_API_TOKENS_IN_WHM.REVOKE": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Admin đợt01 đã triển khai và kiểm native/public. native+derived-session rejection verified; full visual workflow parity pending. Xem báo cáo; chưa tick release parity.",
+    "evidence_docs": [
+      "docs/admin-batch-01-verification.md"
+    ]
+  },
+  "WHM.SERVER_STATUS.SERVICE_STATUS.VIEW": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "Admin đợt01 đã triển khai và kiểm native/public. allowlisted systemd view differs from monitored service probes/configuration. Xem báo cáo; chưa tick release parity.",
+    "evidence_docs": [
+      "docs/admin-batch-01-verification.md"
+    ]
+  },
+  "WHM.SYSTEM_HEALTH.SHOW_CURRENT_DISK_USAGE.VIEW": {
+    "status": "partial",
+    "note_vi": "Filesystem và I/O cumulative plus sampled rates thật, unavailable/partial rõ; chưa toàn bộ WHM visual/column parity.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SYSTEM_HEALTH.SHOW_CURRENT_RUNNING_PROCESSES.VIEW": {
+    "status": "partial",
+    "note_vi": "Có cây PID/PPID và CPU sampling; giới hạn500 record/8192scan ghi truncation, chưa pagination/full commandline semantics WHM.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SYSTEM_HEALTH.PROCESS_MANAGER.VIEW": {
+    "status": "partial",
+    "note_vi": "Có PID/PPID tree, user/RSS/CPU% sampled, boot/start identity. Không lộ argv/environment; commandline/trace/full WHM view còn thiếu.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SERVER_STATUS.TASK_QUEUE_MONITOR.VIEW": {
+    "status": "partial",
+    "date": "2026-12-07",
+    "note_vi": "Admin đợt01 đã triển khai và kiểm native/public. native jobs differ from WHM Processing/Pending/Scheduled/Deferred, retries/timeout/command. Xem báo cáo; chưa tick release parity.",
+    "evidence_docs": [
+      "docs/admin-batch-01-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_INFORMATION.LIST_ACCOUNTS.EXPORT": {
+    "status": "done",
+    "date": "2026-12-07",
+    "note_vi": "Admin CSV theo bộ lọc đã submit, toàn bộ trang (27 fixture vượt page25), BOM/CRLF/formula guard/10.000 rows/8MiB; public download usertest đúng một hàng; quyền, bound key, cổng user và invalid query đã kiểm. Chỉ thao tác EXPORT, không toàn List Accounts.",
+    "evidence_docs": [
+      "docs/admin-batch-01-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.UPGRADE_DOWNGRADE_AN_ACCOUNT.CHANGE": {
+    "status": "done",
+    "date": "2026-12-08",
+    "note_vi": "Trang chọn account/gói riêng, đối chiếu giới hạn, preflight, frozen idempotency, job đúng account succeeded và fresh readback. Native hạ 9MiB từ 12MiB dữ liệu trả503, xem/sửa/xóa còn dùng, trim tự hồi200; kernel quota và slice limits đúng. Chỉ assignment gói native hiện có, không suy đủ package settings/database/mail/bandwidth quotas.",
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.MANAGE_ACCOUNT_SUSPENSION.UNSUSPEND": {
+    "status": "done",
+    "date": "2026-12-08",
+    "note_vi": "UI mở billing vẫn giữ admin, sau đó mở admin và đọc lại đủ; native từng lý do độc lập và website503/200 đúng. Kiểm thiếu quyền/admin scope, stale/cross-account job. Chỉ gỡ lý do khóa native, không đóng reseller ACL hoặc toàn Suspension tool.",
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.TERMINATE_ACCOUNTS.DELETE": {
+    "status": "done",
+    "date": "2026-12-08",
+    "note_vi": "UI xác nhận đúng username, worker delete succeeded và fresh lifecycle deleted. Native home/UID/vhost/slice fixture được gỡ; browser fixture cleanup kiểm lại OS. Chỉ một account đúng phạm vi, không bulk/Keep DNS/giữ backup.",
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ]
+  },
+  "WHM.PACKAGES.DELETE_A_PACKAGE.DELETE": {
+    "status": "done",
+    "date": "2026-12-08",
+    "note_vi": "Xóa catalog thật của gói chưa gán; selector/tên xác nhận/version/readback, scope/global/bound/user404/CSRF và replay đã kiểm. Chặn references kể cả deleted, last-active/FK, giữ immutable revisions/audit và tên reserved. Public503 retry cùng payload/key; commit rồi GET lỗi chỉ đọc lại, không lặp DELETE.",
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.MANAGE_ACCOUNT_SUSPENSION.SUSPEND": {
+    "status": "partial",
+    "date": "2026-12-08",
+    "note_vi": "Có UI riêng và native billing/admin khóa độc lập. Chưa nhập lý do văn bản hoặc khóa reseller unsuspend; không đồng nhất admin_suspended với reseller ACL.",
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ]
+  },
+  "WHM.PACKAGES.ADD_A_PACKAGE.CREATE": {
+    "status": "partial",
+    "date": "2026-12-08",
+    "note_vi": "Có form riêng, tạo và kiểm native CPU/RAM/tasks/disk/inode. Bandwidth/mail/database/domain/FTP và full package fields chưa đủ.",
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ]
+  },
+  "WHM.PACKAGES.EDIT_A_PACKAGE.EDIT": {
+    "status": "partial",
+    "date": "2026-12-08",
+    "note_vi": "Có selector/form riêng và publish immutable version. Chưa full WHM fields/options hoặc tự đồng bộ tài khoản đang dùng; account giữ version đã gán.",
+    "evidence_docs": [
+      "docs/admin-batch-02-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.CREATE_A_NEW_ACCOUNT.CREATE": {
+    "status": "done",
+    "date": "2026-12-08",
+    "note_vi": "Tạo account với domain/username/package và mật khẩu panel tùy chọn; transaction credential Argon2 revision1, HMAC replay, không secret trong Account/jobs/audit. Native provision/UID và login200; public initial-password +503 frozen retry/cleared inputs/context/navigation guards, cleanup OS/credential verified. Chỉ CREATE/provision/panel-login; các manual limits/DNS/mail/reseller/enhancement options và OS password vẫn có gate riêng.",
+    "evidence_docs": [
+      "docs/admin-batch-03-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.QUOTA_MODIFICATION.SET": {
+    "status": "done",
+    "note_vi": "Quota riêng hữu hạn/Unlimited=0/reset package=null; public UI 9MiB→0→package, job và kernel readback, revision/CSRF/replay/role guards. Native tenant ghi vượt trần package khi Unlimited, inode vẫn có trần. Không suy đủ bulk quota/WHM shell parity.",
+    "evidence_docs": [
+      "docs/admin-batch-04-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.ACCOUNT_FUNCTIONS.PASSWORD_MODIFICATION.CHANGE": {
+    "status": "partial",
+    "date": "2026-12-08",
+    "note_vi": "Đợt03 native/public đã kiểm: panel-only; OS/SFTP/Digest/full WHM workflow missing. Không tick full row. Xem docs/admin-batch-03-verification.md.",
+    "evidence_docs": [
+      "docs/admin-batch-03-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.MODIFY_AN_ACCOUNT.IDENTITY": {
+    "status": "partial",
+    "date": "2026-12-15",
+    "note_vi": "Workspace ba tab contact/quota/password panel với guard khi điều hướng và quyền từng tab; public đổi email đã đọc lại, quota native job thành công, password tab tải được. Mỗi tab chọn hosting riêng; chưa đổi username/hostname/mailnode/locale/OS password.",
+    "evidence_docs": [
+      "docs/admin-parallel-verification.md"
+    ]
+  },
+  "WHM.ACCOUNT_FUNCTIONS.CREATE_A_NEW_ACCOUNT.PACKAGE": {
+    "status": "partial",
+    "date": "2026-12-08",
+    "note_vi": "Đợt03 native/public đã kiểm: package selection works; manual resource limits/full options missing. Không tick full row. Xem docs/admin-batch-03-verification.md.",
+    "evidence_docs": [
+      "docs/admin-batch-03-verification.md"
+    ]
+  },
+  "WHM.PACKAGES.FEATURE_MANAGER.CREATE": {
+    "status": "done",
+    "note_vi": "Tạo feature list với sáu nhóm native, exact body/replay/audit, public form và native readback. Runtime không nằm trong flag để luôn mở. Chỉ atomic CREATE; toàn catalogue feature/default/disabled/provider vẫn mở ở EDIT và UI context.",
+    "evidence_docs": [
+      "docs/admin-batch-04-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.PACKAGES.FEATURE_MANAGER.DELETE": {
+    "status": "done",
+    "note_vi": "Xóa feature list chưa gán, exact name/version, scope/CSRF/replay; assigned-list conflict được kiểm backend, public sai tên không cho gửi, native/public readback không còn list. Chỉ atomic DELETE, không tuyên bố toàn Feature Manager.",
+    "evidence_docs": [
+      "docs/admin-batch-04-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.PACKAGES.FEATURE_MANAGER.EDIT": {
+    "status": "partial",
+    "note_vi": "Sáu flag native thực sự chặn tenant API/phiên cũ và ẩn công cụ; runtime luôn mở. Chưa đủ cPanel flags/default/disabled/provider semantics.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.MULTI_ACCOUNT_FUNCTIONS.MODIFY_UPGRADE_MULTIPLE_ACCOUNTS.MODIFY": {
+    "status": "partial",
+    "note_vi": "Bulk package tối đa25, CAS4điều kiện cùng transaction, sequential native jobs, frozen retry, pause/resume và fresh readback; public hai account có quota kernel đúng. Owner/locale/theme và thuộc tính khác chưa có.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.DNS_FUNCTIONS.ADD_A_DNS_ZONE.CREATE": {
+    "status": "partial",
+    "note_vi": "Tạo zone BIND native từ SOA/records và đọc SOA thực, cổng53/5353. Chưa có owner/reseller và wizard domain/IP tự sinh đầy đủ như WHM.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.DNS_FUNCTIONS.DELETE_A_DNS_ZONE.DELETE": {
+    "status": "partial",
+    "note_vi": "Xóa từng managed zone có version/exact name/job/native absence; public UI đã thử. Chưa đầy đủ bulk selection/owner và toàn bộ UI WHM.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.DNS_FUNCTIONS.DNS_ZONE_MANAGER.LIST": {
+    "status": "partial",
+    "note_vi": "Tìm và mở zone/bản ghi do app quản lý; version/serial/applied state thật. Chưa nhập và quản lý toàn bộ zone ngoài managed tree hoặc owner/reseller.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.DNS_FUNCTIONS.DNS_ZONE_MANAGER.CREATE": {
+    "status": "partial",
+    "date": "2026-12-13",
+    "note_vi": "Native/public hỗ trợ tám loại A/AAAA/CNAME/MX/NS/TXT/SRV/CAA. SRV priority/weight/port và CAA flags/tag/value có typed validation, native BIND, UDP+TCP truy vấn ngoài VPS trước/sau UI edit. Catalogue yêu cầu nhiều loại khác (AFSDB, ALIAS, DNAME, DS, HINFO, HTTPS, LOC, NAPTR, PTR, RP, SOA editing, SVCB) và DMARC builder chưa đủ, nên không tick CREATE/EDIT.",
+    "evidence_docs": [
+      "docs/admin-batch-06-verification.md"
+    ]
+  },
+  "WHM.DNS_FUNCTIONS.DNS_ZONE_MANAGER.EDIT": {
+    "status": "partial",
+    "date": "2026-12-13",
+    "note_vi": "Native/public hỗ trợ tám loại A/AAAA/CNAME/MX/NS/TXT/SRV/CAA. SRV priority/weight/port và CAA flags/tag/value có typed validation, native BIND, UDP+TCP truy vấn ngoài VPS trước/sau UI edit. Catalogue yêu cầu nhiều loại khác (AFSDB, ALIAS, DNAME, DS, HINFO, HTTPS, LOC, NAPTR, PTR, RP, SOA editing, SVCB) và DMARC builder chưa đủ, nên không tick CREATE/EDIT.",
+    "evidence_docs": [
+      "docs/admin-batch-06-verification.md"
+    ]
+  },
+  "WHM.DNS_FUNCTIONS.DNS_ZONE_MANAGER.DELETE": {
+    "status": "done",
+    "date": "2026-12-13",
+    "note_vi": "Gỡ bản ghi có xác nhận/cancel rõ, bản nháp không đổi DNS trước khi lưu; native/public SRV+CAA removal và readback, giữ nguyên các bản ghi khác; gỡ NS bắt buộc bị chặn cả UI/API; global scope/CSRF/version/replay và cleanup đã kiểm. Chỉ atomic DELETE, không đóng toàn DNS Zone Manager hoặc toàn bộ loại RR.",
+    "evidence_docs": [
+      "docs/admin-batch-06-verification.md"
+    ]
+  },
+  "WHM.SYSTEM_HEALTH.PROCESS_MANAGER.KILL": {
+    "status": "partial",
+    "note_vi": "TERM/KILL trên managed tenant processes bằng pidfd, boot/start identity, owner/cgroup/registry checks và root durable replay. Native isolated tests và app Node/public TERM đã kiểm. Chưa kill theo user hoặc arbitrary system/root processes.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SERVICE_CONFIGURATION.SERVICE_MANAGER.ENABLE": {
+    "status": "partial",
+    "note_vi": "Bảy dịch vụ native có state/actions thực và audit/durable result. NGINX/PostgreSQL start/reload để giữ controller; startup enable/disable và đầy đủ daemon selection chưa có.",
+    "evidence_docs": [
+      "docs/admin-batch-05-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.NETWORKING_SETUP.RESOLVER_CONFIGURATION.CONFIGURE": {
+    "status": "partial",
+    "note_vi": "MVP: xem /etc/resolv.conf và upstream systemd-resolved thực, IP/interface/IPv4 route; chưa sửa resolver hoặc workflow validate/configure WHM.",
+    "evidence_docs": [
+      "docs/admin-session-1-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.IP_FUNCTIONS.SHOW_IP_ADDRESS_USAGE.VIEW": {
+    "status": "partial",
+    "note_vi": "MVP: IP/interface/route native, chưa ánh xạ đầy đủ IP tới website/FTP/services hay dedicated/shared account allocation.",
+    "evidence_docs": [
+      "docs/admin-session-1-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.IP_FUNCTIONS.SHOW_OR_DELETE_CURRENT_IP_ADDRESSES.VIEW": {
+    "status": "partial",
+    "note_vi": "MVP: xem IP/CIDR/interface/flags/MTU thực; chưa public NAT mapping/dedicated allocation. DELETE và NAT mutation không được bật.",
+    "evidence_docs": [
+      "docs/admin-session-1-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SECURITY_CENTER.SECURITY_ADVISOR.SCAN": {
+    "status": "partial",
+    "note_vi": "MVP read-only SSH global defaults/kernel/UFW thực; không CVE/vulnerability scanner, không full WHM Security Advisor recommendations hoặc remediation.",
+    "evidence_docs": [
+      "docs/admin-session-1-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SOFTWARE.INSTALL_DISTRO_PACKAGES.INSTALL": {
+    "status": "partial",
+    "note_vi": "MVP: xem installed package versions của tám daemon nền từ dpkg; chưa tìm/cài/gỡ/update package. Nút install không được tạo.",
+    "evidence_docs": [
+      "docs/admin-session-1-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SSL_TLS.MANAGE_SSL_HOSTS.VIEW": {
+    "status": "partial",
+    "note_vi": "MVP: metadata hai nguồn cert panel public/node, SAN/issuer/hạn dùng/fingerprint; native fingerprint khớp OpenSSL. Chưa inventory SSL mọi tenant vhost.",
+    "evidence_docs": [
+      "docs/admin-session-1-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SSL_TLS.SSL_STORAGE_MANAGER.VIEW": {
+    "status": "partial",
+    "note_vi": "MVP: cert metadata panel, không xuất PEM/private key và không truy cập path tùy ý. Chưa key/CSR/account SSL inventory đầy đủ.",
+    "evidence_docs": [
+      "docs/admin-session-1-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.BACKUP.BACKUP_RESTORATION.ACCOUNT": {
+    "status": "partial",
+    "note_vi": "MVP native ZIP theo vùng public_html/app/private, root-only archive và SHA256, max10snapshot, restore vào private/recovered mới, giữ nguyên live files. Public/native đã kiểm. Chưa full-account/domain/database/mail restore, scheduler hoặc overwrite.",
+    "evidence_docs": [
+      "docs/admin-session-2-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.BACKUP.FILE_AND_DIRECTORY_RESTORATION_FOR_WHM.RESTORE": {
+    "status": "partial",
+    "note_vi": "MVP chọn hosting/backup/vùng đã chụp rồi restore toàn vùng vào private mới; API/private file manager đọc được nội dung và UID ownership đúng. Chưa browse backup tree/chọn từng file/path hoặc restore về vị trí gốc như WHM.",
+    "evidence_docs": [
+      "docs/admin-session-2-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.SSL_TLS.GENERATE_AN_SSL_CERTIFICATE_AND_SIGNING_REQUEST.GENERATE": {
+    "status": "partial",
+    "note_vi": "MVP sinh private ECDSA-P256 key root0600 và public CSR có SAN, signature/DER SHA256 kiểm Go+OpenSSL; replay rootjournal/SQLcache. Chưa self-signed certificate output, RSA/configsubject đầy đủ, cấp/cài/gia hạn/revoke CA certificate.",
+    "evidence_docs": [
+      "docs/admin-session-2-verification.md"
+    ],
+    "date": "2026-12-13"
+  },
+  "WHM.CPANEL.MANAGE_PLUGINS.INSTALL": {
+    "status": "partial",
+    "note_vi": "MVP cài manifest khai báo vào root-only registry, mặc định tắt; bật/tắt CAS, scope/CSRF/idempotency/audit và public/native readback đã kiểm. Không chạy mã plugin, không WHM RPM installer, paid store, license hoặc billing.",
+    "evidence_docs": [
+      "docs/admin-session-3-verification.md"
+    ],
+    "date": "2026-12-14"
+  },
+  "WHM.CPANEL.MANAGE_PLUGINS.UNINSTALL": {
+    "status": "partial",
+    "note_vi": "MVP gỡ extension khai báo sau khi tắt, exact ID + CAS, registry readback và gateway deny đã kiểm. Không gỡ package/plugin thực thi kiểu WHM, không có marketplace lifecycle hoàn chỉnh.",
+    "evidence_docs": [
+      "docs/admin-session-3-verification.md"
+    ],
+    "date": "2026-12-14"
+  },
+  "WHM.DATABASE_SERVICES.MANAGE_DATABASES.VIEW": {
+    "status": "partial",
+    "note_vi": "Admin workspace chọn/tìm hosting rồi xem/tạo/xóa MariaDB/PostgreSQL bằng native jobs; public GUI PostgreSQL và native cả hai engine đã kiểm. Không inventory SQL root toàn máy, rename/repair/grants/import-export đầy đủ; MongoDB/SQL Server chưa có.",
+    "evidence_docs": [
+      "docs/admin-session-3-verification.md"
+    ],
+    "date": "2026-12-14"
+  },
+  "WHM.DATABASE_SERVICES.MANAGE_DATABASE_USERS.VIEW": {
+    "status": "partial",
+    "note_vi": "Admin workspace chọn hosting, xem/tạo/đổi mật khẩu/xóa DB user qua backend hiện có; public tạo PG user và native authentication cả MariaDB/PostgreSQL đã kiểm. Không root-wide SQL inventory, custom grants, shared multi-DB user hoặc remote profiles.",
+    "evidence_docs": [
+      "docs/admin-session-3-verification.md"
+    ],
+    "date": "2026-12-14"
+  },
+  "WHM.DEVELOPMENT.API_SHELL_FOR_WHM.CALL": {
+    "status": "partial",
+    "note_vi": "Developer API có OpenAPI3.1 cho 10 thao tác provisioning và public runner hai GET cố định list_plans/list_accounts. Gateway nhận global API key, kiểm scope/IP và manifest bật. Không arbitrary API shell/WHM API1; request schema còn generic, chưa reseller-bound/plugin-bound keys, webhook, SDK hay plugin execution.",
+    "evidence_docs": [
+      "docs/admin-session-3-verification.md"
+    ],
+    "date": "2026-12-14"
+  },
+  "WHM.BACKUP.BACKUP_USER_SELECTION.SELECT": {
+    "status": "partial",
+    "date": "2026-12-15",
+    "evidence_docs": [
+      "docs/admin-backup-run.md"
+    ],
+    "note_vi": "MVP chọn một hosting và chạy tuần tự ba vùng tệp cùng database MariaDB/PostgreSQL, kết quả từng bước, dừng khi lỗi/chưa rõ, biên bản metadata JSON. Public fixture 3 file + 2 DB snapshot ready đã kiểm. Không chọn policy/lịch backup nhiều user kiểu WHM, không full-account/off-site hoặc snapshot đồng thời."
+  },
+  "WHM.ACCOUNT_FUNCTIONS.MODIFY_AN_ACCOUNT.LIMITS": {
+    "status": "partial",
+    "date": "2026-12-15",
+    "note_vi": "Modify an Account đã nối tab disk quota existingbackend; public áp quota128MiB và terminaljob/readback PASS. CPU/RAM/tasks theo package, chưa đầy đủ mọi hạn mức WHM.",
+    "evidence_docs": [
+      "docs/admin-parallel-verification.md"
+    ]
+  }
+}

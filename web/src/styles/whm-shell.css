@@ -1,0 +1,128 @@
+.whm-shell.app-shell {
+  --whm-ink: #123755;
+  --whm-muted: #53657b;
+  --whm-navy: #222750;
+  --whm-blue: #0347a8;
+  --whm-rule: #dce2e9;
+  --whm-side: 240px;
+  background: #f8f9fa;
+  color: var(--whm-ink);
+  grid-template-columns: var(--whm-side) minmax(0, 1fr);
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+.whm-shell .sidebar {
+  width: var(--whm-side);
+  background: var(--whm-navy);
+  color: #e5e8f3;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+.whm-shell .brand-row { padding: 14px 12px 8px; min-height: 60px; border: 0; }
+.whm-shell .brand-name { color: #fff; font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
+.whm-shell .brand-sub { color: #d2d7e7; font-size: 12px; }
+.whm-sidebar-tools { padding: 4px 12px 12px; border-bottom: 1px solid #737a9b; }
+.whm-sidebar-tools > div { display: flex; gap: 10px; margin-bottom: 12px; }
+.whm-sidebar-tools button { flex: 1; border: 1px solid #a9b1d0; background: transparent; color: #fff; padding: 5px; cursor: pointer; font: inherit; font-size: 13px; border-radius: 2px; }
+.whm-sidebar-tools input { width: 100%; min-width: 0; padding: 6px 8px; border: 1px solid #c9d1e0; border-radius: 2px; color: #163453; background: #f5f7fa; font: inherit; font-size: 14px; }
+.whm-shell .whm-navigation { padding: 0 0 12px; flex: 1; overflow-y: auto; }
+.whm-shell .nav-section { border: 0; margin: 0; }
+.whm-shell .nav-section summary { display: flex; gap: 6px; align-items: center; padding: 8px 16px; font-size: 14px; font-weight: 500; color: #e4e7f0; list-style: none; }
+.app-shell.whm-shell .nav-section summary { font-weight: 500; }
+.whm-shell .nav-section summary::-webkit-details-marker { display: none; }
+.whm-shell .nav-section summary svg { transform: rotate(-90deg); flex: 0 0 auto; }
+.whm-shell .nav-section[open] summary svg { transform: rotate(0); }
+.whm-shell .nav-section summary:hover, .whm-shell .nav-item:hover:not(:disabled) { background: #353d6c; color: #fff; }
+.whm-shell .nav-list { margin: 0; padding: 0; gap: 0; }
+.whm-shell .nav-item { padding: 7px 14px 7px 40px; min-height: 34px; border: 0; border-radius: 0; background: transparent; color: #e4e7f0; width: 100%; font-size: 14px; text-align: left; }
+.whm-shell .nav-list > li > .nav-item { padding-left: 20px; }
+.whm-shell .nav-section .nav-list > li > .nav-item { padding-left: 40px; }
+.whm-shell .nav-item[aria-current=page] { background: #424e82; color: #fff; }
+.whm-shell .nav-item:disabled { opacity: 1; color: #c8ccdd; cursor: not-allowed; }
+.whm-pending-label { display: block; color: #c8ccdd; font-size: 11px; font-weight: 400; }
+.whm-shell .sidebar-footer { padding: 14px 12px; border-top: 1px solid #747d9b; }
+.whm-shell .sidebar-footer .scope-box-title, .whm-shell .sidebar-footer .scope-box-meta { color: #e2e7f0; }
+.whm-shell .sidebar-logout { background: transparent; border-color: #aab5d1; color: #fff; }
+.whm-shell .topbar { padding: 0 24px 10px; min-height: 100px; height: auto; display: grid; grid-template-columns: auto minmax(240px, 1fr) auto; align-items: center; gap: 10px 16px; background: #fff; border: 0; border-bottom: 1px solid var(--whm-rule); color: var(--whm-ink); box-shadow: 0 2px 3px #172c4110; }
+.whm-server-strip { grid-column: 1 / -1; display: flex; gap: 22px; margin: 0; min-width: 0; padding: 4px 0; border-bottom: 1px solid var(--whm-rule); }
+.whm-server-strip > div { min-width: 0; }
+.whm-server-strip > div:last-child { margin-left: auto; text-align: right; }
+.whm-server-strip dt { font-size: 11px; line-height: 16px; font-weight: 400; }
+.whm-server-strip dd { margin: 0; font-size: 12px; line-height: 18px; overflow-wrap: anywhere; }
+.whm-shell .topbar-context { font-size: 12px; color: var(--whm-muted); }
+.whm-shell .topbar-account { color: var(--whm-ink); }
+.whm-shell .tool-search { width: min(100%, 500px); justify-self: end; }
+.whm-shell .tool-search-input { height: 34px; border: 1px solid #3a537c; border-radius: 3px; background: #fff; }
+.app-shell.whm-shell .tool-search-input { border: 1px solid #3a537c; border-radius: 3px; background: #fff; }
+.whm-shell .tool-search input { color: var(--whm-ink); font-size: 14px; }
+.whm-shell .tool-search input::placeholder { color: #586b83; opacity: 1; }
+.whm-shell .tool-search-results { color: var(--whm-ink); background: #fff; }
+.whm-shell .tool-search-result:disabled { opacity: 1; color: #67768a; cursor: not-allowed; background: #f3f5f8; }
+.whm-shell .topbar-right { gap: 12px; }
+.whm-user-menu { position: relative; }
+.whm-user-menu > summary { list-style: none; border: 1px solid #344c77; border-radius: 50%; width: 34px; height: 34px; display: grid; place-items: center; cursor: pointer; }
+.whm-user-menu > summary::-webkit-details-marker { display: none; }
+.whm-user-menu > div { position: absolute; z-index: 30; right: 0; top: 42px; width: 230px; padding: 12px; background: #fff; border: 1px solid #b8c4d5; box-shadow: 0 6px 18px #172c4120; }
+.whm-user-menu button { display: block; border: 0; background: none; color: var(--whm-ink); padding: 10px 0; cursor: pointer; font: inherit; width: 100%; text-align: left; }
+.whm-shell .sheet-wrap { padding: 24px 20px 40px; background: #f8f9fa; }
+.whm-shell .sheet { max-width: none; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.whm-shell .page-header h1 { font-size: 28px; font-weight: 400; color: #173950; }
+.whm-shell .btn-primary { background: var(--whm-blue); border-color: var(--whm-blue); color: #fff; }
+.whm-shell :is(button, input, summary, a):focus-visible { outline: 2px solid #007bb8; outline-offset: 3px; }
+.whm-home { min-width: 0; color: var(--whm-ink); }
+.whm-home h1 { font-size: 28px; font-weight: 400; margin: 0 0 22px; }
+.whm-home h2 { font-size: 25px; font-weight: 400; margin: 0 0 12px; }
+.whm-home p { line-height: 1.55; }
+.whm-home-layout { display: grid; grid-template-columns: minmax(0,1fr) 260px; gap: 24px; align-items: start; }
+.whm-home-primary { min-width: 0; }
+.whm-home-section { margin-bottom: 28px; }
+.whm-section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.whm-favorites { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.whm-favorite { display: flex; position: relative; gap: 12px; min-height: 110px; background: #fff; border: 1px solid #e5e9ee; border-radius: 3px; box-shadow: 0 3px 8px #172c4108; padding: 16px 40px 16px 16px; }
+.whm-favorite > svg { width: 32px; height: 32px; flex: 0 0 auto; color: #ee6929; stroke-width: 1.4; }
+.whm-favorite button:not(.whm-star) { border: 0; background: transparent; padding: 0; font: inherit; font-size: 17px; color: #073e78; text-align: left; cursor: pointer; }
+.whm-favorite p { margin: 7px 0 0; font-size: 14px; color: var(--whm-muted); }
+.whm-star { position: absolute; right: 12px; top: 14px; padding: 3px; background: none; border: 0; color: #425775; cursor: pointer; }
+.whm-statistics { background: #fff; border: 1px solid #e5e9ee; border-radius: 3px; padding: 16px; }
+.whm-statistics dl { margin: 0; }
+.whm-statistics dt { font-size: 14px; margin-top: 14px; font-weight: 500; }
+.whm-statistics dd { margin: 5px 0 0; font-size: 14px; color: var(--whm-muted); overflow-wrap: anywhere; }
+.whm-status-row { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+.whm-status-row svg { width: 16px; color: #34774a; }
+.whm-tools-group { background: #fff; margin: 10px 0; border: 1px solid #e4e8ee; border-radius: 3px; }
+.whm-tools-group > summary { display: flex; gap: 12px; align-items: center; padding: 16px; cursor: pointer; font-size: 16px; list-style: none; }
+.whm-tools-group > summary::-webkit-details-marker { display: none; }
+.whm-tools-group > summary > svg:last-child { margin-left: auto; width: 16px; }
+.whm-home-tool-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); padding: 0 16px 16px; gap: 6px 18px; }
+.whm-home-tool { display: flex; gap: 8px; align-items: start; border-top: 1px solid #e6eaf0; padding: 10px 0; min-width: 0; }
+.whm-home-tool > button:first-child { color: #064889; border: 0; background: transparent; font: inherit; font-size: 14px; padding: 0; text-align: left; cursor: pointer; min-width: 0; overflow-wrap: anywhere; }
+.whm-home-tool > button:first-child:disabled { color: #607088; cursor: not-allowed; }
+.whm-home-tool small { display: block; font-size: 12px; color: #607088; margin-top: 4px; }
+.whm-home-tool .whm-star { position: static; margin-left: auto; flex: 0 0 auto; }
+@media (max-width:1100px) { .whm-home-layout { grid-template-columns: minmax(0,1fr) 220px; } .whm-favorites { grid-template-columns: minmax(0,1fr); } .whm-server-strip { gap: 12px; } }
+@media (max-width:860px) {
+  .whm-shell.app-shell { grid-template-columns: minmax(0,1fr); }
+  .whm-shell .sidebar { width: 280px; }
+  .whm-shell .drawer-close { margin: 4px 12px 12px; background: transparent; color: #fff; border-color: #adb6d1; }
+  .whm-shell .topbar { padding: 0 16px 12px; grid-template-columns: auto 1fr auto; gap: 12px; }
+  .whm-server-strip { overflow: hidden; gap: 12px; }
+  .whm-server-strip > div:nth-child(3), .whm-server-strip > div:nth-child(4) { display: none; }
+  .whm-shell .topbar-identity { display: none; }
+  .whm-shell .tool-search { grid-column: 2; grid-row: 2; width: 100%; }
+  .whm-shell .topbar-left { grid-row: 2; }
+  .whm-shell .topbar-right { grid-row: 2; }
+  .whm-shell .sheet-wrap { padding: 22px 16px; }
+  .whm-home-layout { grid-template-columns: minmax(0,1fr); }
+  .whm-statistics { margin-bottom: 24px; }
+}
+@media (max-width:560px) {
+  .whm-shell .topbar { grid-template-columns: auto minmax(0,1fr) auto; }
+  .whm-server-strip > div:last-child { display: none; }
+  .whm-shell .tool-search-input svg { display: none; }
+  .whm-shell .tool-search input { padding: 7px; font-size: 13px; }
+  .whm-shell .menu-toggle { padding: 7px; }
+  .whm-shell .menu-toggle span { display: none; }
+  .whm-home h1 { font-size: 26px; }
+  .whm-home-tool-list { grid-template-columns: minmax(0,1fr); }
+  .whm-favorite { padding-left: 12px; }
+}

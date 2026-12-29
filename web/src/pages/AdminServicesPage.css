@@ -1,0 +1,33 @@
+.admin-services { min-width: 0; }
+.admin-services .page-header { align-items: flex-start; gap: 16px; }
+.admin-services .page-header > .btn { flex-shrink: 0; white-space: nowrap; }
+.admin-services-filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; margin-block: 24px 16px; }
+.admin-services-filters label { display: grid; gap: 6px; flex: 1 1 220px; min-width: 0; }
+.admin-services .input { width: 100%; min-height: 44px; }
+.admin-services-table-wrap { max-width: 100%; overflow-x: auto; }
+.admin-services-table { width: 100%; border-collapse: collapse; }
+.admin-services-table th, .admin-services-table td { padding: 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.admin-services-table small { display: block; margin-top: 4px; }
+.admin-services .form-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.admin-services button { min-height: 40px; }
+.admin-services button:focus-visible, .admin-services input:focus-visible, .admin-services select:focus-visible, .admin-services summary:focus-visible { outline: 2px solid var(--whm-blue, #0347a8); outline-offset: 3px; }
+.admin-service-confirm, .admin-service-progress { margin-block: 24px; padding: 20px; }
+.admin-service-confirm label { display: grid; gap: 8px; max-width: 420px; margin-block: 16px; }
+.admin-services pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: inherit; }
+.admin-services details { margin-block: 12px; }
+.admin-services summary { cursor: pointer; }
+.admin-services-history { margin-top: 28px; }
+.admin-service-journal { list-style: none; padding: 0; display: grid; gap: 8px; }
+.admin-service-journal li { padding: 14px; background: var(--surface-muted, #f4f6f8); overflow-wrap: anywhere; }
+.admin-service-journal li > span, .admin-service-journal li > small { display: block; margin-top: 4px; }
+.admin-service-journal button { margin-top: 8px; }
+@media (max-width: 640px) {
+  .admin-services-filters label { flex-basis: 100%; }
+  .admin-services-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .admin-services-table, .admin-services-table tbody, .admin-services-table tr, .admin-services-table td { display: block; width: 100%; box-sizing: border-box; }
+  .admin-services-table tr { margin-bottom: 16px; background: var(--surface-muted, #f4f6f8); }
+  .admin-services-table td { padding: 8px 12px; }
+  .admin-services-table td::before { content: attr(data-label); display: block; font-weight: 600; margin-bottom: 4px; }
+  .admin-services .form-actions .btn { min-height: 44px; }
+  .admin-services .card-head { flex-wrap: wrap; gap: 12px; }
+}

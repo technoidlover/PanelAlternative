@@ -1,0 +1,224 @@
+/* Meridian follows the account dashboard; Jupiter follows the compact WHM tool catalog. */
+:root,
+:root[data-theme='meridian'] {
+  color-scheme: light;
+  --ground: #f2f5f8;
+  --surface: #fff;
+  --raised: #f7f9fb;
+  --active: #fcebe1;
+  --border: #dce4ee;
+  --rule: #eaf0f5;
+  --control: #8593a5;
+  --text: #12213a;
+  --muted: #536680;
+  --accent: #245a8d;
+  --accent-hover: #16436d;
+  --accent-ink: #fff;
+  --icon-detail: #c84b12;
+  --sidebar: #fff;
+  --sidebar-hover: #f5f7fa;
+  --sidebar-active: #fcebe1;
+  --nav-ink: #32577b;
+  --nav-active-ink: #12213a;
+  --nav-muted: #536680;
+  --nav-icon-detail: #b5420d;
+  --nav-focus: #245a8d;
+  --sidebar-width: 260px;
+  --topbar-height: 60px;
+  --nav-height: 52px;
+  --nav-gap: 4px;
+  --nav-radius: 8px;
+  --radius-card: 8px;
+  --radius-control: 4px;
+  --radius-sheet: 8px;
+  --fs-body: 14px;
+  --fs-small: 13px;
+  --fs-section: 16px;
+  --fs-title: 24px;
+  --pad: 32px;
+  --gap: 24px;
+  --control-height: 34px;
+  --card-pad: 20px;
+  --card-gap: 16px;
+  --category-pad: 16px 20px;
+  --tool-height: 60px;
+  --tool-gap: 12px;
+  --tool-icon-size: 28px;
+  --table-cell-pad: 12px 14px;
+}
+
+:root[data-theme='jupiter'] {
+  --ground: #f5f5f6;
+  --raised: #f0f2f5;
+  --active: #e8edf5;
+  --border: #dce0e7;
+  --rule: #edf0f4;
+  --control: #7c8797;
+  --text: #233348;
+  --muted: #536174;
+  --accent: #0055b8;
+  --accent-hover: #00408c;
+  --icon-detail: #d14e17;
+  --sidebar: #232852;
+  --sidebar-hover: #30365e;
+  --sidebar-active: #3a416e;
+  --nav-ink: #e1e5f3;
+  --nav-active-ink: #fff;
+  --nav-muted: #c6cce0;
+  --nav-icon-detail: #ffa76a;
+  --nav-focus: #ffb17a;
+  --sidebar-width: 240px;
+  --nav-height: 38px;
+  --nav-gap: 1px;
+  --nav-radius: 3px;
+  --radius-card: 4px;
+  --radius-sheet: 4px;
+  --pad: 20px;
+  --gap: 20px;
+  --card-pad: 16px;
+  --card-gap: 12px;
+  --category-pad: 12px 16px;
+  --tool-height: 64px;
+  --tool-gap: 10px;
+  --tool-icon-size: 32px;
+  --table-cell-pad: 9px 12px;
+}
+
+body { line-height: 1.5; }
+.sidebar {
+  color: var(--nav-ink);
+  border-right: 1px solid var(--border);
+  --icon-detail: var(--nav-icon-detail);
+}
+.brand-row { min-height: var(--topbar-height); padding: 10px 12px; }
+.sidebar .brand-name { color: var(--nav-active-ink); font-size: 20px; line-height: 24px; }
+.sidebar .brand-sub { color: var(--nav-muted); font-size: 12px; line-height: 16px; }
+.sidebar :focus-visible { outline-color: var(--nav-focus); }
+.nav-group-label { color: var(--nav-muted); font-size: 12px; margin-top: 16px; }
+.nav-list { gap: var(--nav-gap); }
+.sidebar nav { min-width: 0; }
+.whm-navigation { padding-top: 12px; }
+.nav-section { margin-top: 6px; }
+.nav-section > summary { padding: 9px 12px; color: var(--nav-muted); cursor: pointer; font-size: 13px; font-weight: 500; }
+.nav-section > summary::marker { font-size: 10px; }
+.nav-section .nav-list { padding-left: 8px; }
+.nav-section .nav-item { font-size: 13px; min-height: 38px; }
+.nav-section > summary:focus-visible { outline: 2px solid var(--nav-focus); outline-offset: -2px; }
+.whm-selected-account { margin: 0; font-size: 13px; }
+.session-details > summary { cursor: pointer; padding: 12px 0; font-weight: 500; }
+.nav-item {
+  min-height: var(--nav-height);
+  padding: 8px 12px;
+  border-radius: var(--nav-radius);
+  color: var(--nav-ink);
+  font-size: 14px;
+  gap: 12px;
+}
+.nav-item .panel-icon { width: 20px; height: 20px; }
+.nav-item:hover { color: var(--nav-active-ink); }
+.nav-item[aria-current='page'] { color: var(--nav-active-ink); }
+.nav-count, .scope-box-meta { color: var(--nav-muted); }
+.scope-box-title { color: var(--nav-active-ink); }
+.sidebar-footer { border-top: 1px solid var(--sidebar-hover); }
+.sidebar .sidebar-logout, .sidebar .drawer-close {
+  color: var(--nav-ink);
+  border-color: var(--nav-muted);
+}
+.topbar { padding: 8px 24px; }
+.topbar-context { font-size: 12px; }
+.topbar-identity { gap: 0; }
+.tool-search { flex-basis: 440px; }
+.tool-search-input { min-height: 36px; }
+.tool-search-input input { padding-block: 6px; font-size: 14px; }
+.tool-search-input .panel-icon { width: 18px; height: 18px; }
+.theme-choice { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.theme-choice label { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.theme-choice select {
+  min-width: 104px;
+  max-width: 100%;
+  min-height: 34px;
+  padding: 4px 8px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--control);
+  border-radius: var(--radius-control);
+  font-size: 14px;
+}
+.card { padding: var(--card-pad); gap: var(--card-gap); }
+.card-muted { padding: var(--card-pad); }
+.card-head { padding-bottom: 12px; }
+.page-header h1 { line-height: 1.3; }
+.input, select.input { min-height: var(--control-height); padding: 6px 10px; }
+.btn-sm { min-height: 34px; }
+table.data-table td { padding: var(--table-cell-pad); }
+.jupiter-tools-layout { gap: var(--gap); }
+.jupiter-tool-groups, .jupiter-info-rail { gap: var(--gap); }
+.jupiter-tool-group { border-radius: var(--radius-card); overflow: clip; }
+.jupiter-tool-group > summary {
+  min-height: 48px;
+  padding: var(--category-pad);
+}
+.jupiter-tool-group > summary h2, .jupiter-tool-heading { font-size: var(--fs-section); line-height: 22px; }
+.jupiter-tool-heading { padding: var(--category-pad); }
+.jupiter-tool-group > .section-desc { padding: 12px 16px; }
+.jupiter-tool-grid { padding: 8px 12px 12px; gap: 4px 12px; }
+.jupiter-tool-link {
+  min-height: var(--tool-height);
+  padding: 8px;
+  gap: var(--tool-gap);
+  font-size: 14px;
+  line-height: 20px;
+}
+.jupiter-tool-link .panel-icon { width: var(--tool-icon-size); height: var(--tool-icon-size); }
+.jupiter-tool-link small { font-size: 13px; }
+.jupiter-info-rail .card { padding: var(--card-pad); }
+.jupiter-info-rail .card-head h2 { font-size: var(--fs-section); }
+.auth-brand .brand-name { color: var(--nav-active-ink); }
+.auth-brand .brand-sub { color: var(--nav-muted); }
+
+:root[data-theme='meridian'] .brand-row { margin-inline: -12px; padding-inline: 24px; border-bottom: 1px solid var(--border); }
+:root[data-theme='meridian'] .nav-item[aria-current='page'] .panel-icon { color: #b5420d; }
+:root[data-theme='meridian'] .tool-search-input { border-color: transparent; background: #f5f6f8; border-radius: 20px; padding-inline: 14px; }
+:root[data-theme='meridian'] .jupiter-tool-group > summary h2 { color: #32577b; font-weight: 500; }
+:root[data-theme='meridian'] .jupiter-tool-grid { grid-template-columns: minmax(0, 1fr); }
+:root[data-theme='jupiter'] .sidebar { border-right-color: #232852; }
+:root[data-theme='jupiter'] .nav-group-label { margin-top: 8px; }
+:root[data-theme='jupiter'] .nav-item { padding-block: 6px; gap: 8px; }
+:root[data-theme='jupiter'] .jupiter-tool-group > summary { background: var(--raised); }
+
+@media (min-width: 1200px) {
+  :root[data-theme='meridian'] .jupiter-tool-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+}
+
+@media (min-width: 861px) and (max-width: 1199px) {
+  .topbar { flex-wrap: wrap; }
+  .topbar-left { flex-basis: 120px; }
+  .tool-search { flex: 1 1 240px; }
+  .topbar-right { margin-left: auto; }
+}
+
+@media (max-width: 860px) {
+  .topbar { padding: 10px 12px; gap: 10px; }
+  .topbar-right { max-width: none; }
+  .theme-choice { flex-direction: column; align-items: stretch; gap: 2px; }
+  .theme-choice label { font-size: 12px; line-height: 16px; }
+  .theme-choice select { min-height: 44px; }
+  .topbar-right .btn { display: none; }
+  .topbar-right .pill { max-width: 120px; }
+  .tool-search { width: 100%; min-width: 0; }
+  .tool-search-input, .tool-search-clear { min-height: 44px; }
+  .sheet { padding: 16px; gap: 20px; }
+  .nav-item, .btn, .btn-sm, .input, select.input, .tab-btn { min-height: 44px; }
+  .sidebar .brand-row { min-height: 60px; }
+  .jupiter-tools-layout, .jupiter-tool-groups { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .card { padding: 16px; }
+  .card.jupiter-tool-group { padding: 0; }
+  .jupiter-tool-grid { grid-template-columns: minmax(0, 1fr); }
+  .jupiter-tool-link { min-height: 56px; }
+  .topbar-right { flex-wrap: nowrap; }
+  .topbar-right .pill { max-width: 90px; font-size: 12px; }
+  .menu-toggle { padding-inline: 8px; }
+}

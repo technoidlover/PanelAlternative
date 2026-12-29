@@ -1,0 +1,2737 @@
+[
+  {
+    "name": "List Accounts",
+    "result": "UI_OPEN",
+    "path": "/scripts4/listaccts",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "List Accounts",
+      "PHP Status"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "search",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "submit",
+        "required": false
+      },
+      {
+        "name": "searchtype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "searchtype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "searchtype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "searchtype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "searchtype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "searchtype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filtertype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filtertype",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acctp",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "image",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "image",
+        "required": false
+      },
+      {
+        "name": "acctp",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Find",
+      "Apply Filter"
+    ]
+  },
+  {
+    "name": "List Suspended Accounts",
+    "result": "UI_OPEN",
+    "path": "/scripts/suspendlist",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Suspended Accounts"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Create a New Account",
+    "result": "UI_OPEN",
+    "path": "/scripts5/wwwacctform",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Create a New Account"
+    ],
+    "fields": [
+      {
+        "name": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "password",
+        "required": false
+      },
+      {
+        "name": "domain",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "username",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "required": false
+      },
+      {
+        "name": "password2",
+        "type": "password",
+        "required": false
+      },
+      {
+        "name": "create_strong_password",
+        "type": "button",
+        "required": false
+      },
+      {
+        "name": "contactemail",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "msel",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "manual",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "savepkg",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "pkgname",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "featurelist",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "quota",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "bwlimit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "bwlimit",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "bwlimit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxftp_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxftp",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxftp_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpop_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpop",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxpop_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxlst_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxlst",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxlst_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsql_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsql",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxsql_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsub_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsub",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxsub_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpark_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpark",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxpark_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxaddon_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxaddon",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxaddon_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpassengerapps_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpassengerapps",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "maxpassengerapps_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_email_per_hour_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_email_per_hour",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "max_email_per_hour_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_defer_fail_percentage_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_defer_fail_percentage",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "max_emailacct_quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_emailacct_quota",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "max_emailacct_quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "ip",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "customip",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "hasshell",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cgi",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "digestauth",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpmod",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "language",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "spamassassin",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "spambox",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "mxcheck",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "mxcheck",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "mxcheck",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "mxcheck",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "mxcheck",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "reseller",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "ownerself",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "dkim",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "spf",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "dmarc",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "useregns",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "forcedns",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "submit",
+        "type": "submit",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Create"
+    ]
+  },
+  {
+    "name": "Modify an Account",
+    "result": "UI_OPEN",
+    "path": "/scripts/edituser",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Modify an Account"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Modify"
+    ]
+  },
+  {
+    "name": "Add a Package",
+    "result": "UI_OPEN",
+    "path": "/scripts/addpkg2",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Add a Package",
+      "Resources",
+      "Settings",
+      "AI App Hosting",
+      "WP Toolkit"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "WEBAPP_MAX_APPS",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "WP_TOOLKIT_VIRTUAL_PATCHES_SUBSCRIPTION_LIMIT",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "WP_TOOLKIT_PROVISION_NEW_SITE",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "WP_TOOLKIT_MANDATORY_SET",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "quota",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "bwlimit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "bwlimit",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "bwlimit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxftp_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxftp",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxftp_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpop_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpop",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxpop_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxlst_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxlst",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxlst_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsql_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsql",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxsql_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsub_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxsub",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxsub_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpark_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpark",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxpark_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxaddon_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxaddon",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxaddon_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpassengerapps_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "maxpassengerapps",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "maxpassengerapps_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_email_per_hour_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_email_per_hour",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "max_email_per_hour_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_defer_fail_percentage_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_defer_fail_percentage",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "max_emailacct_quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_emailacct_quota",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "max_emailacct_quota_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "ip",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "hasshell",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cgi",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "digestauth",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpmod",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "featurelist",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "language",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "_PACKAGE_EXTENSIONS",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "_PACKAGE_EXTENSIONS",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "submit",
+        "type": "submit",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Add"
+    ]
+  },
+  {
+    "name": "Edit a Package",
+    "result": "UI_OPEN",
+    "path": "/scripts/editpkg2",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Edit a Package"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "pkg",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "submit-domain",
+        "type": "submit",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Edit"
+    ]
+  },
+  {
+    "name": "Feature Manager",
+    "result": "UI_OPEN",
+    "path": "/scripts2/featuremanager",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Feature Manager"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "DNS Zone Manager",
+    "result": "UI_OPEN",
+    "path": "/scripts7/zone_editor",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "DNS Zone Manager"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Exim Configuration Manager",
+    "result": "UI_OPEN",
+    "path": "/scripts2/displayeximconfforedit",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Exim Configuration Manager"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "password",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "acl_deny_spam_score_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_deny_spam_score_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_deny_spam_score_over_int_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "acl_dictionary_attack",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dictionary_attack",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_primary_hostname_bl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_primary_hostname_bl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_spam_scan_secondarymx",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_spam_scan_secondarymx",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_ratelimit",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_ratelimit",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_ratelimit_spam_score_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_ratelimit_spam_score_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_ratelimit_spam_score_over_int_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "acl_slow_fail_block",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_slow_fail_block",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelo",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelo",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_delay_unknown_hosts",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_delay_unknown_hosts",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dont_delay_greylisting_trusted_hosts",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dont_delay_greylisting_trusted_hosts",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dont_delay_greylisting_common_mail_providers",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dont_delay_greylisting_common_mail_providers",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelonoforge",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelonoforge",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelonold",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelonold",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelosyntax",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_requirehelosyntax",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dkim_disable",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dkim_disable",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dkim_bl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_dkim_bl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_deny_rcpt_soft_limit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_deny_rcpt_soft_limit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_deny_rcpt_soft_limit_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "acl_deny_rcpt_hard_limit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_deny_rcpt_hard_limit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_deny_rcpt_hard_limit_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "per_domain_mailips",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "per_domain_mailips",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "use_rdns_for_helo",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "use_rdns_for_helo",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "custom_mailhelo",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "custom_mailhelo",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "custom_mailips",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "custom_mailips",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "systemfilter_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "systemfilter_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "systemfilter_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "systemfilter_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "filter_attachments",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filter_attachments",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filter_spam_rewrite",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filter_spam_rewrite",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filter_fail_spam_score_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filter_fail_spam_score_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "filter_fail_spam_score_over_int_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "spam_header_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spam_header_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spam_header_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "acl_0tracksenders",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_0tracksenders",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "callouts",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "callouts",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_routelist_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_routelist_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_routelist_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "smarthost_auth_required",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_auth_required",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_username_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_username_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_username_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "smarthost_password_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_password_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_password_other",
+        "type": "password",
+        "required": false
+      },
+      {
+        "name": "smarthost_autodiscover_spf_include",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smarthost_autodiscover_spf_include",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spf_include_hosts_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spf_include_hosts_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spf_include_hosts_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "arc_signing",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "arc_signing",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rewrite_from",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rewrite_from",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rewrite_from",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "malware_deferok",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "malware_deferok",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "senderverify",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "senderverify",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "setsenderheader",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "setsenderheader",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spam_deferok",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spam_deferok",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "srs",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "srs",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "query_apache_for_nobody_senders",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "query_apache_for_nobody_senders",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "trust_x_php_script",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "trust_x_php_script",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "dsn_advertise_hosts_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "dsn_advertise_hosts_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "dsn_advertise_hosts_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "smtputf8_advertise_hosts_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smtputf8_advertise_hosts_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "smtputf8_advertise_hosts_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "suspended_account_deliveries",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "suspended_account_deliveries",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "suspended_account_deliveries",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "suspended_account_deliveries",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "message_linelength_limit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "message_linelength_limit_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "message_linelength_limit_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "hosts_avoid_pipelining",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "hosts_avoid_pipelining",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "mailbox_quota_query_timeout_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "mailbox_quota_query_timeout_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "mailbox_quota_query_timeout_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "acl_spamcop_rbl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_spamcop_rbl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_spamhaus_rbl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_spamhaus_rbl",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rbl_whitelist_neighbor_netblocks",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rbl_whitelist_neighbor_netblocks",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rbl_whitelist_greylist_common_mail_providers",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rbl_whitelist_greylist_common_mail_providers",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rbl_whitelist_greylist_trusted_netblocks",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rbl_whitelist_greylist_trusted_netblocks",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "rbl_whitelist",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "name": "allowweakciphers",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "allowweakciphers",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "require_secure_auth",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "require_secure_auth",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "openssl_options_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "openssl_options_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "openssl_options_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "tls_require_ciphers_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "tls_require_ciphers_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "tls_require_ciphers_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "globalspamassassin",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "globalspamassassin",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_spam_scan_size_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_spam_scan_size_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "max_spam_scan_size_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "acl_outgoing_spam_scan",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_outgoing_spam_scan",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_outgoing_spam_scan_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_outgoing_spam_scan_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "acl_outgoing_spam_scan_over_int_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam_over_int_control",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam_over_int_other",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam_action",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam_action",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "no_forward_outbound_spam_action",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_BAYES_POISON_DEFENSE",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_BAYES_POISON_DEFENSE",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_P0f",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_P0f",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_KAM",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_KAM",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_CPANEL",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "spamassassin_plugin_CPANEL",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "viz",
+        "type": "button",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "submit",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Continue",
+      "Cancel",
+      "Save"
+    ]
+  },
+  {
+    "name": "Service Manager",
+    "result": "UI_OPEN",
+    "path": "/scripts/srvmng",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Service Manager"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "tailwatchd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "tailwatchd-subopt",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "tailwatchd-subopt",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "tailwatchd-subopt",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "tailwatchd-subopt",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "tailwatchd-subopt",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "tailwatchd-subopt",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "tailwatchd-subopt",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpanel_php_fpm",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpanel_php_fpmmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpdavd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpdavdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpgreylistd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cpgreylistdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cphulkd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "cphulkdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "crond",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "crondmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "dnsadmin",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "dnsadminmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "exim",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "eximmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "exim-altport",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "exim-altportmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "exim-altportnum",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "httpd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "httpdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "imap",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "imapmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "ipaliases",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "ipaliasesmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "lmtp",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "lmtpmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "mailman",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "mailmanmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "mysql",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "mysqlmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "named",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "namedmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "nscd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "nscdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "p0f",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "p0fmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "pop",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "popmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "spamd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "spamdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "sshd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "sshdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "rsyslogd",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "rsyslogdmonitor",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "submit",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Save"
+    ]
+  },
+  {
+    "name": "MultiPHP Manager",
+    "result": "UI_OPEN",
+    "path": "/scripts7/multiphp-manager/system",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "MultiPHP Manager",
+      "PHP Version",
+      "PHP-FPM",
+      "PHP Handlers"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Manage AutoSSL",
+    "result": "UI_OPEN",
+    "path": "/scripts12/autossl",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Manage AutoSSL"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Run AutoSSL For All Users"
+    ]
+  },
+  {
+    "name": "Backup Configuration",
+    "result": "UI_OPEN",
+    "path": "/scripts/backup_configuration",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Backup Configuration"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Contact Manager",
+    "result": "UI_OPEN",
+    "path": "/scripts2/editcontact",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Contact Manager"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "{{contact_method.system_name}}",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "select_all_visable_notifications",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "{{notification.system_name}}_selected",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "c-{{notification.system_name}}",
+        "type": "select-one",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Test",
+      "Toggle Dropdown",
+      "Disabled",
+      "Low",
+      "Medium",
+      "High",
+      "Save"
+    ]
+  },
+  {
+    "name": "cPHulk Brute Force Protection",
+    "result": "UI_OPEN",
+    "path": "/scripts7/cphulk",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "cPHulk Brute Force Protection"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Server Information",
+    "result": "UI_OPEN",
+    "path": "/scripts/serverstats",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Server Information"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Service Status",
+    "result": "UI_OPEN",
+    "path": "/scripts/servup",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Service Status",
+      "Service Information",
+      "System Information",
+      "Disk Information"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Show Current Disk Usage",
+    "result": "UI_OPEN",
+    "path": "/cgi/diskusage.cgi",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Disk Usage"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Database Map Tool",
+    "result": "UI_OPEN",
+    "path": "/scripts/dbmapuserlist",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Database Map Tool"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Select"
+    ]
+  },
+  {
+    "name": "Manage Databases",
+    "result": "UI_OPEN",
+    "path": "/scripts5/manage_databases",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Manage Databases"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Manage Database Users",
+    "result": "UI_OPEN",
+    "path": "/scripts5/manage_database_users",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Manage Database Users"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Security Advisor",
+    "result": "UI_OPEN",
+    "path": "/cgi/securityadvisor/index.cgi",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "cPanel Security Advisor",
+      "Important",
+      "Recommendations",
+      "Information",
+      "Verified"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Scan Again"
+    ]
+  },
+  {
+    "name": "Terminal",
+    "result": "UI_OPEN",
+    "path": "/scripts12/terminal",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Terminal"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "I understand and want to proceed."
+    ]
+  },
+  {
+    "name": "View Mail Statistics Summary",
+    "result": "UI_OPEN",
+    "path": "/scripts2/eximstats",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "View Mail Statistics Summary",
+      "Exim statistics from 2026-12-05 23:44:45 to 2026-12-06 16:47:14",
+      "Grand total summary (Back To Top)",
+      "Deliveries by Transport (Back To Top)",
+      "Messages received per hour (each dot is 1 message) (Back To Top)",
+      "Deliveries per hour (each dot is 1 delivery) (Back To Top)",
+      "Time spent on the queue: all messages (Back To Top)",
+      "Time spent on the queue: messages with at least one remote delivery (Back To Top)",
+      "Relayed messages (Back To Top)",
+      "Top 50 mail rejection reasons by message count (Back To Top)",
+      "Top 50 mail temporary rejection reasons by message count",
+      "Top 50 sending hosts by message count (Back To Top)",
+      "Top 50 sending hosts by volume (Back To Top)",
+      "Top 50 host destinations by message count (Back To Top)",
+      "Top 50 host destinations by volume (Back To Top)",
+      "Top 50 rejected ips by message count (Back To Top)",
+      "Top 50 temporarily rejected ips by message count (Back To Top)"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save"
+    ]
+  },
+  {
+    "name": "Mail Queue Manager",
+    "result": "UI_OPEN",
+    "path": "/scripts11/fetch_mail_queue",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Mail Queue Manager"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "freeform",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "mainkey",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "searchmatch",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "searchmatch",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "searchmatch",
+        "type": "radio",
+        "required": false
+      },
+      {
+        "name": "startdate",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "cpanel-time-selector-hours-1",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "cpanel-time-selector-minutes-1",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "starttime",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "enddate",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "cpanel-time-selector-hours-2",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "cpanel-time-selector-minutes-2",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "endtime",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "yui-pg0-0-jtp16",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "yui-pg0-0-rpp17",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "quicksearch",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "toggle_all_checkbox",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_check",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_time",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_sender",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_msgid",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_recipients",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_size",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_frozen",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "key_actions",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "mailqueue_toggleAll",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "yui-pg0-1-jtp23",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "yui-pg0-1-rpp24",
+        "type": "select-one",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "AM",
+      "PM",
+      "AM",
+      "PM",
+      "Run Report",
+      "Go",
+      "Reset to Default",
+      "Deliver Selected",
+      "Delete Selected",
+      "Deliver All",
+      "Delete All"
+    ]
+  },
+  {
+    "name": "Reseller Center",
+    "result": "UI_OPEN",
+    "path": "/scripts2/resellerlist",
+    "headings": [
+      "Consent and Privacy",
+      "Trial License",
+      "Reseller Center",
+      "Add Reseller Account Privileges"
+    ],
+    "fields": [
+      {
+        "name": "consent_setting",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "find",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "res",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "",
+        "type": "submit",
+        "required": false
+      },
+      {
+        "name": "cowner",
+        "type": "checkbox",
+        "required": false
+      }
+    ],
+    "actions": [
+      "Save",
+      "Add"
+    ]
+  }
+]

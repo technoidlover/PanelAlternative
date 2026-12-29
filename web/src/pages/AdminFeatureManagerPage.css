@@ -1,0 +1,32 @@
+.admin-features { min-width:0; }
+.admin-features p, .admin-features th, .admin-features td, .feature-bindings li { overflow-wrap:anywhere; }
+.feature-section, .feature-editor { margin-block:20px; padding:20px; }
+.feature-section h2, .feature-editor h2 { margin-top:0; }
+.feature-fields { border:0; padding:0; margin:0; display:grid; gap:16px; min-width:0; }
+.feature-fields > label, .feature-editor > label { display:grid; gap:6px; max-width:540px; }
+.feature-fields fieldset { min-width:0; border:1px solid var(--border, #d6dce2); padding:12px; }
+.feature-flags { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr)); gap:8px 16px; }
+.feature-flags label { display:flex; gap:8px; align-items:center; min-height:44px; }
+.feature-flags input { flex-shrink:0; }
+.feature-editor .form-actions { margin-top:16px; flex-wrap:wrap; }
+.feature-table-wrap { max-width:100%; overflow-x:auto; }
+.feature-table { width:100%; }
+.feature-table caption { text-align:left; font-weight:600; padding-bottom:12px; }
+.feature-table th, .feature-table td { text-align:left; vertical-align:top; }
+.feature-table small { display:block; margin-top:6px; }
+.feature-table .form-actions { flex-wrap:wrap; }
+.feature-bindings { list-style:none; padding:0; margin:16px 0 0; }
+.feature-bindings li { display:flex; justify-content:space-between; align-items:center; gap:16px; padding-block:14px; border-top:1px solid var(--border, #d6dce2); }
+.feature-bindings li > div { min-width:0; }
+.feature-bindings span { display:block; margin-top:4px; }
+.feature-bindings strong { font-variant-numeric:tabular-nums; }
+.feature-bindings button { flex-shrink:0; }
+@media(max-width:640px) {
+  .feature-section, .feature-editor { padding:12px; }
+  .feature-table, .feature-table tbody, .feature-table tr, .feature-table td, .feature-table th { display:block; width:auto; min-width:0; }
+  .feature-table thead { display:none; }
+  .feature-table tr { padding-block:12px; border-top:1px solid var(--border, #d6dce2); }
+  .feature-table td, .feature-table th { padding:6px 0; border:0; }
+  .feature-table td::before { content:attr(data-label); display:block; font-weight:600; margin-bottom:4px; }
+  .feature-bindings li { align-items:start; flex-direction:column; gap:10px; }
+}

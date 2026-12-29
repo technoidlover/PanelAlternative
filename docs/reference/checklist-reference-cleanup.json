@@ -1,0 +1,1 @@
+{"fixture_removed": true, "existing_accounts_before": 1, "existing_accounts_after": 1, "protected_metadata_unchanged": true, "scope": "account metadata, not byte-level filesystem comparison"}

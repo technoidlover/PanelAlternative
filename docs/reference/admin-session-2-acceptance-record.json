@@ -1,0 +1,49 @@
+{
+  "recorded_at": "2026-12-13",
+  "scope": "accelerated admin session2 file-area ZIP backups and ECDSA CSR; not full hosting restore or CA certificate issuance",
+  "native": {
+    "pass": true,
+    "checks": [
+      "owned hosting starts with an empty file backup catalogue",
+      "file backup exports tenant data and reports ready",
+      "backup create replay preserves native identity and archive",
+      "backup archive SHA256 and root-only ownership agree with receipt",
+      "restore recovers snapshot bytes into an isolated private directory",
+      "restore preserves the live website file",
+      "restore replay returns the same directory without repeating extraction",
+      "wrong destructive confirmation cannot delete the backup",
+      "backup deletion removes archive with native catalogue readback",
+      "second owned archive exists for account cleanup verification",
+      "deleting hosting purges backup archives and restored account files",
+      "CSR response contains public material only",
+      "CSR DER SHA256 agrees with API fingerprint",
+      "OpenSSL verifies native CSR signature",
+      "CSR private key is retained as a root-only file",
+      "CSR replay preserves key request and public receipt",
+      "owned unpublished CSR fixture artifacts cleaned without touching other requests"
+    ]
+  },
+  "public_browser": {
+    "pass": true,
+    "checks": [
+      "public file backup create requires exact username and independently reads back ready archive",
+      "restore from public UI recovers old bytes into private while preserving changed live website",
+      "public delete confirms native absent state; desktop/mobile has no document overflow",
+      "public CSR exact confirmation, public-only PEM, desktop/mobile without overflow"
+    ],
+    "page_errors": 0
+  },
+  "tests": {
+    "control_linux_postgresql_pass": 303,
+    "control_opt_in_skipped": 1,
+    "final_control_focused_pass": 5,
+    "node_linux_root_pass": 242,
+    "node_default_skipped": 3,
+    "frontend_pass": 378,
+    "frontend_opt_in_skipped": 1,
+    "final_frontend_focused_pass": 10
+  },
+  "new_full_parity_releases": [],
+  "file_backup_restore_mvp_verified": true,
+  "public_only_csr_verified": true
+}

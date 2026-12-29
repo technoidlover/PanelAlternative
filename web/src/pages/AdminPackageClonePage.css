@@ -1,0 +1,7 @@
+.admin-package-clone { max-width: 900px; }
+.admin-package-clone .clone-form { padding: 20px; display: grid; gap: 16px; margin-block: 20px; }
+.admin-package-clone label { display: grid; gap: 8px; }
+.admin-package-clone .clone-limits { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 0; }
+.admin-package-clone dt { color: var(--text-muted); }
+.admin-package-clone dd { margin: 4px 0 0; overflow-wrap: anywhere; }
+.admin-package-clone .clone-form > button { justify-self: start; }

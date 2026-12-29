@@ -1,0 +1,33 @@
+[
+  {
+    "id": "BROWSER-LOGIN-01",
+    "result": "PASS",
+    "verification": "browser_postcondition",
+    "observed": {
+      "pass": true,
+      "fixturePasswordLogin": true,
+      "title": "cPanel - Dashboard"
+    },
+    "scope_vi": "Chỉ account fixture riêng trên máy cPanel mẫu; không nghiệm thu native."
+  },
+  {
+    "id": "BROWSER-UPLOAD-01",
+    "result": "PASS",
+    "verification": "browser_postcondition",
+    "observed": {
+      "http": 200,
+      "uploadStatus": 1,
+      "readStatus": 1,
+      "contentMatches": true,
+      "fields": [
+        "content",
+        "filename",
+        "to_charset",
+        "dir",
+        "path",
+        "from_charset"
+      ]
+    },
+    "scope_vi": "Chỉ account fixture riêng trên máy cPanel mẫu; không nghiệm thu native."
+  }
+]

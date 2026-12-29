@@ -1,0 +1,1268 @@
+{
+  "date": "2026-12-06",
+  "product": "cPanel Jupiter",
+  "purpose": "read-only UI checklist review",
+  "nav": [
+    {
+      "name": "Skip to main content",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "name": "Skip to main content",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "name": "Email Accounts",
+      "path": "/frontend/jupiter/email_accounts/index.html"
+    },
+    {
+      "name": "Forwarders",
+      "path": "/frontend/jupiter/mail/fwds.html"
+    },
+    {
+      "name": "Email Routing",
+      "path": "/frontend/jupiter/mail/email_routing.html"
+    },
+    {
+      "name": "Autoresponders",
+      "path": "/frontend/jupiter/mail/autores.html"
+    },
+    {
+      "name": "Default Address",
+      "path": "/frontend/jupiter/mail/def.html"
+    },
+    {
+      "name": "Mailing Lists",
+      "path": "/frontend/jupiter/mail/lists.html"
+    },
+    {
+      "name": "Track Delivery",
+      "path": "/frontend/jupiter/mail/route.html"
+    },
+    {
+      "name": "Global Email Filters",
+      "path": "/frontend/jupiter/mail/filters/userfilters.html"
+    },
+    {
+      "name": "Email Filters",
+      "path": "/frontend/jupiter/mail/filters/managefilters.html"
+    },
+    {
+      "name": "Email Deliverability",
+      "path": "/frontend/jupiter/email_deliverability/"
+    },
+    {
+      "name": "Address Importer",
+      "path": "/frontend/jupiter/mail/csvimport.html"
+    },
+    {
+      "name": "Spam Filters",
+      "path": "/frontend/jupiter/mail/spam/index.html"
+    },
+    {
+      "name": "Encryption",
+      "path": "/frontend/jupiter/gpg/index.html"
+    },
+    {
+      "name": "BoxTrapper",
+      "path": "/frontend/jupiter/mail/boxtrapper.html"
+    },
+    {
+      "name": "Calendars and Contacts Configuration",
+      "path": "/frontend/jupiter/mail/calendars_and_contacts/index.html"
+    },
+    {
+      "name": "Calendars and Contacts Sharing",
+      "path": "/frontend/jupiter/manage-calendar-access/index.html"
+    },
+    {
+      "name": "Calendars and Contacts Management",
+      "path": "/frontend/jupiter/calendar-contact-management/index.html"
+    },
+    {
+      "name": "Email Disk Usage",
+      "path": "/frontend/jupiter/mail/manage_disk_usage/"
+    },
+    {
+      "name": "File Manager",
+      "path": "/frontend/jupiter/filemanager/index.html"
+    },
+    {
+      "name": "Images",
+      "path": "/frontend/jupiter/cpanelpro/images.html"
+    },
+    {
+      "name": "Directory Privacy",
+      "path": "/frontend/jupiter/htaccess/index.html"
+    },
+    {
+      "name": "Disk Usage",
+      "path": "/frontend/jupiter/diskusage/index.html"
+    },
+    {
+      "name": "Web Disk",
+      "path": "/frontend/jupiter/webdav/accounts_webdav.html"
+    },
+    {
+      "name": "Backup",
+      "path": "/frontend/jupiter/backup/index.html"
+    },
+    {
+      "name": "Backup Wizard",
+      "path": "/frontend/jupiter/backup/wizard.html"
+    },
+    {
+      "name": "Git™ Version Control",
+      "path": "/frontend/jupiter/version_control/index.html"
+    },
+    {
+      "name": "File and Directory Restoration",
+      "path": "/frontend/jupiter/file_and_directory_restoration/index.html"
+    },
+    {
+      "name": "phpMyAdmin",
+      "path": "/frontend/jupiter/sql/PhpMyAdmin.html"
+    },
+    {
+      "name": "Manage My Databases",
+      "path": "/frontend/jupiter/sql/index.html"
+    },
+    {
+      "name": "Database Wizard",
+      "path": "/frontend/jupiter/sql/wizard1.html"
+    },
+    {
+      "name": "Remote Database Access",
+      "path": "/frontend/jupiter/sql/managehost.html"
+    },
+    {
+      "name": "WordPress Management",
+      "path": "/frontend/jupiter/wp-toolkit/index.live.php"
+    },
+    {
+      "name": "Sitejet Builder",
+      "path": "/frontend/jupiter/sitejet/index.html"
+    },
+    {
+      "name": "Social Media Management",
+      "path": "/frontend/jupiter/socialbee/index.html"
+    },
+    {
+      "name": "Search Engine Optimization",
+      "path": "/frontend/jupiter/xovi/index.html"
+    },
+    {
+      "name": "Domains",
+      "path": "/frontend/jupiter/domains/index.html"
+    },
+    {
+      "name": "Redirects",
+      "path": "/frontend/jupiter/mime/redirect.html"
+    },
+    {
+      "name": "Zone Editor",
+      "path": "/frontend/jupiter/zone_editor/index.html"
+    },
+    {
+      "name": "Dynamic DNS",
+      "path": "/frontend/jupiter/dynamic-dns/index.html"
+    },
+    {
+      "name": "Visitors",
+      "path": "/frontend/jupiter/stats/lastvisitors_landing.html"
+    },
+    {
+      "name": "Site Quality Monitoring",
+      "path": "/frontend/jupiter/koality/signup/index.html"
+    },
+    {
+      "name": "Errors",
+      "path": "/frontend/jupiter/stats/errlog.html"
+    },
+    {
+      "name": "Bandwidth",
+      "path": "/frontend/jupiter/stats/bandwidth.html"
+    },
+    {
+      "name": "Raw Access",
+      "path": "/frontend/jupiter/raw/index.html"
+    },
+    {
+      "name": "Awstats",
+      "path": "/frontend/jupiter/stats/awstats_landing.html"
+    },
+    {
+      "name": "Analog Stats",
+      "path": "/frontend/jupiter/stats/analog_landing.html"
+    },
+    {
+      "name": "Webalizer",
+      "path": "/frontend/jupiter/stats/webalizer_landing.html"
+    },
+    {
+      "name": "Metrics Editor",
+      "path": "/frontend/jupiter/statmanager/index.html"
+    },
+    {
+      "name": "SSH Access",
+      "path": "/frontend/jupiter/telnet/index.html"
+    },
+    {
+      "name": "IP Blocker",
+      "path": "/frontend/jupiter/denyip/index.html"
+    },
+    {
+      "name": "SSL/TLS Certificates",
+      "path": "/frontend/jupiter/security/tls_wizard/index.html"
+    },
+    {
+      "name": "Manage API Tokens",
+      "path": "/frontend/jupiter/api_tokens/index.html"
+    },
+    {
+      "name": "Hotlink Protection",
+      "path": "/frontend/jupiter/mime/hotlink.html"
+    },
+    {
+      "name": "Leech Protection",
+      "path": "/frontend/jupiter/htaccess/leechprotect/leechprotect.html"
+    },
+    {
+      "name": "PHP PEAR Packages",
+      "path": "/frontend/jupiter/module_installers/index.html"
+    },
+    {
+      "name": "Perl Modules",
+      "path": "/frontend/jupiter/module_installers/index.html"
+    },
+    {
+      "name": "Optimize Website",
+      "path": "/frontend/jupiter/optimize/index.html"
+    },
+    {
+      "name": "MultiPHP Manager",
+      "path": "/frontend/jupiter/multiphp_manager/index.html"
+    },
+    {
+      "name": "MultiPHP INI Editor",
+      "path": "/frontend/jupiter/multiphp_ini_editor/index.html"
+    },
+    {
+      "name": "Cron Jobs",
+      "path": "/frontend/jupiter/cron/index.html"
+    },
+    {
+      "name": "Track DNS",
+      "path": "/frontend/jupiter/net/index.html"
+    },
+    {
+      "name": "Indexes",
+      "path": "/frontend/jupiter/indexmanager/index.html"
+    },
+    {
+      "name": "Error Pages",
+      "path": "/frontend/jupiter/err/index.html"
+    },
+    {
+      "name": "Apache Handlers",
+      "path": "/frontend/jupiter/mime/handle.html"
+    },
+    {
+      "name": "MIME Types",
+      "path": "/frontend/jupiter/mime/mime.html"
+    },
+    {
+      "name": "Account Preferences",
+      "path": "/frontend/jupiter/account-preferences/index.html"
+    },
+    {
+      "name": "Password & Security",
+      "path": "/frontend/jupiter/passwd/index.html"
+    },
+    {
+      "name": "Change Language",
+      "path": "/frontend/jupiter/setlang/index.html"
+    },
+    {
+      "name": "Contact Information",
+      "path": "/frontend/jupiter/contact/index.html"
+    },
+    {
+      "name": "User Manager",
+      "path": "/frontend/jupiter/user_manager/index.html"
+    },
+    {
+      "name": "Add SSL Certificate",
+      "path": "/frontend/jupiter/security/tls_wizard/index.html"
+    },
+    {
+      "name": "Server Information",
+      "path": "/frontend/jupiter/tools/status.html"
+    },
+    {
+      "name": "Tools",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "name": "Social Media Management",
+      "path": "/frontend/jupiter/socialbee/index.html"
+    },
+    {
+      "name": "Sitejet Builder",
+      "path": "/frontend/jupiter/sitejet/index.html"
+    },
+    {
+      "name": "WordPress Management",
+      "path": "/frontend/jupiter/wp-toolkit/index.live.php"
+    },
+    {
+      "name": "Search Engine Optimization",
+      "path": "/frontend/jupiter/xovi/index.html"
+    },
+    {
+      "name": ".cls-1{fill:#fff;stroke-width:0}Site Quality Monitoring",
+      "path": "/frontend/jupiter/koality/signup/index.html"
+    },
+    {
+      "name": "Home",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "name": "Trademarks",
+      "path": "/frontend/jupiter/trademarks.html"
+    }
+  ],
+  "pages": [
+    {
+      "name": "File Manager",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/frontend/jupiter/filemanager/index.html",
+      "frames": [
+        {
+          "headings": [],
+          "fields": [
+            {
+              "name": "searchdir",
+              "type": "select-one",
+              "label": "Search",
+              "required": false
+            },
+            {
+              "name": "searchbox",
+              "type": "text",
+              "label": "for",
+              "required": false
+            },
+            {
+              "name": "btnSearch",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "location",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "ur",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "gr",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "wr",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "uw",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "gw",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "ww",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "ux",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "gx",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "wx",
+              "type": "checkbox",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "u",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "g",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "w",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "charset",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "compresstype",
+              "type": "radio",
+              "label": "Zip Archive",
+              "required": false
+            },
+            {
+              "name": "compresstype",
+              "type": "radio",
+              "label": "GZip Archive",
+              "required": false
+            },
+            {
+              "name": "compresstype",
+              "type": "radio",
+              "label": "Bzip2 Archive",
+              "required": false
+            },
+            {
+              "name": "compresstype",
+              "type": "radio",
+              "label": "Zip Archive",
+              "required": false
+            },
+            {
+              "name": "compresstype",
+              "type": "radio",
+              "label": "Tar Archive",
+              "required": false
+            },
+            {
+              "name": "compresstype",
+              "type": "radio",
+              "label": "GZiped Tar Archive",
+              "required": false
+            },
+            {
+              "name": "compresstype",
+              "type": "radio",
+              "label": "Bzip2ed Tar Archive",
+              "required": false
+            },
+            {
+              "name": "compressfilepath",
+              "type": "text",
+              "label": "Files to compress:",
+              "required": false
+            },
+            {
+              "name": "copyfilepath",
+              "type": "text",
+              "label": "File path:",
+              "required": false
+            },
+            {
+              "name": "extractfilepath",
+              "type": "text",
+              "label": "Files to extract:",
+              "required": false
+            },
+            {
+              "name": "basedir",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "url",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "charset",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "movefilepath",
+              "type": "text",
+              "label": "Current Path:",
+              "required": false
+            },
+            {
+              "name": "name",
+              "type": "text",
+              "label": "New File Name:",
+              "required": false
+            },
+            {
+              "name": "path",
+              "type": "text",
+              "label": "New file will be created in:",
+              "required": false
+            },
+            {
+              "name": "name",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "path",
+              "type": "text",
+              "label": "New Folder will be created in:",
+              "required": false
+            },
+            {
+              "name": "dirselect",
+              "type": "radio",
+              "label": "Home Directory",
+              "required": false
+            },
+            {
+              "name": "dirselect",
+              "type": "radio",
+              "label": "Web Root (public_html or www)",
+              "required": false
+            },
+            {
+              "name": "dirselect",
+              "type": "radio",
+              "label": "Public FTP Root (public_ftp)",
+              "required": false
+            },
+            {
+              "name": "dirselect",
+              "type": "radio",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "domainselect",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "showhidden",
+              "type": "checkbox",
+              "label": "Show Hidden Files (dotfiles)",
+              "required": false
+            },
+            {
+              "name": "ignorecharencoding",
+              "type": "checkbox",
+              "label": "Disable Character Encoding Verification Dialogs",
+              "required": false
+            },
+            {
+              "name": "newname",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "deleteme",
+              "type": "checkbox",
+              "label": "Skip the trash and permanently delete the files",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Go",
+            "Go",
+            "Collapse All"
+          ],
+          "columns": [
+            "Name",
+            "Size",
+            "Last Modified",
+            "Type",
+            "Permissions",
+            "Name",
+            "Size",
+            "Last Modified",
+            "Type",
+            "Permissions",
+            "Path"
+          ],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Email Accounts",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/email_accounts/index.html",
+      "frames": [
+        {
+          "headings": [
+            "Email Accounts"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Manage My Databases",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/frontend/jupiter/sql/index.html",
+      "frames": [
+        {
+          "headings": [
+            "Manage My Databases",
+            "Create New Database",
+            "Modify Databases",
+            "Current Databases",
+            "Database Users",
+            "Add New User",
+            "Current Users"
+          ],
+          "fields": [
+            {
+              "name": "",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "db",
+              "type": "text",
+              "label": "New Database:",
+              "required": false
+            },
+            {
+              "name": "submit_dbname",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "db",
+              "type": "select-one",
+              "label": "Check Database",
+              "required": false
+            },
+            {
+              "name": "btnCheckDb",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "db",
+              "type": "select-one",
+              "label": "Repair Database",
+              "required": false
+            },
+            {
+              "name": "btnRepairDb",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "searchregex",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "btnSearchGo",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "itemsperpage",
+              "type": "select-one",
+              "label": "Page Size",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "",
+              "type": "password",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "user",
+              "type": "text",
+              "label": "Username",
+              "required": false
+            },
+            {
+              "name": "pass",
+              "type": "password",
+              "label": "Password",
+              "required": false
+            },
+            {
+              "name": "pass2",
+              "type": "password",
+              "label": "Password (Again)",
+              "required": false
+            },
+            {
+              "name": "create_strong_password",
+              "type": "button",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "submit_new_user",
+              "type": "submit",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Create Database",
+            "Check Database",
+            "Repair Database",
+            "Go",
+            "Create User"
+          ],
+          "columns": [
+            "Database",
+            "Size",
+            "Privileged Users",
+            "Actions",
+            "Users",
+            "Actions"
+          ],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Database Wizard",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/frontend/jupiter/sql/wizard1.html",
+      "frames": [
+        {
+          "headings": [
+            "Database Wizard",
+            "Step 1: Create A Database"
+          ],
+          "fields": [
+            {
+              "name": "db",
+              "type": "text",
+              "label": "New Database:",
+              "required": false
+            },
+            {
+              "name": "submit",
+              "type": "submit",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Next Step"
+          ],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Remote Database Access",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/frontend/jupiter/sql/managehost.html",
+      "frames": [
+        {
+          "headings": [
+            "Remote Database Access",
+            "Add Access Host",
+            "Manage Access Hosts"
+          ],
+          "fields": [
+            {
+              "name": "host",
+              "type": "text",
+              "label": "Host (% wildcard is allowed)",
+              "required": false
+            },
+            {
+              "name": "comment",
+              "type": "text",
+              "label": "Comment (optional)",
+              "required": false
+            },
+            {
+              "name": "submit-button",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "comment",
+              "type": "text",
+              "label": "Comment for 118.27.117.204",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Add Host",
+            "Update",
+            "Delete"
+          ],
+          "columns": [
+            "Access Hosts",
+            "Comment",
+            "Remove"
+          ],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Domains",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/domains/index.html",
+      "frames": [
+        {
+          "headings": [
+            "Domains"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Redirects",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/frontend/jupiter/mime/redirect.html",
+      "frames": [
+        {
+          "headings": [
+            "Redirects",
+            "Add Redirect",
+            "Current Redirects"
+          ],
+          "fields": [
+            {
+              "name": "type",
+              "type": "select-one",
+              "label": "Type",
+              "required": false
+            },
+            {
+              "name": "domain",
+              "type": "select-one",
+              "label": "https?://(www.)?",
+              "required": false
+            },
+            {
+              "name": "path",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "url",
+              "type": "text",
+              "label": "Redirects to",
+              "required": false
+            },
+            {
+              "name": "rdwww",
+              "type": "radio",
+              "label": "Only redirect with www.",
+              "required": false
+            },
+            {
+              "name": "rdwww",
+              "type": "radio",
+              "label": "Redirect with or without www.",
+              "required": false
+            },
+            {
+              "name": "rdwww",
+              "type": "radio",
+              "label": "Do Not Redirect www.",
+              "required": false
+            },
+            {
+              "name": "wildcard",
+              "type": "checkbox",
+              "label": "Wild Card Redirect",
+              "required": false
+            },
+            {
+              "name": "submit-button",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "searchregex",
+              "type": "text",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "btnSearchGo",
+              "type": "submit",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "itemsperpage",
+              "type": "select-one",
+              "label": "Page Size",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Add",
+            "Go"
+          ],
+          "columns": [
+            "Domain",
+            "Directory",
+            "Regular Expression",
+            "Redirect URL",
+            "HTTP Status Code",
+            "Type",
+            "Match www.",
+            "Wildcard",
+            "Actions"
+          ],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "MultiPHP Manager",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/multiphp_manager/index.html",
+      "frames": [
+        {
+          "headings": [
+            "MultiPHP Manager"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "MultiPHP INI Editor",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/multiphp_ini_editor/index.html",
+      "frames": [
+        {
+          "headings": [
+            "MultiPHP INI Editor"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Cron Jobs",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/frontend/jupiter/cron/index.html",
+      "frames": [
+        {
+          "headings": [
+            "Cron Jobs",
+            "Cron Email",
+            "Add New Cron Job",
+            "Current Cron Jobs"
+          ],
+          "fields": [
+            {
+              "name": "email",
+              "type": "text",
+              "label": "Email",
+              "required": false
+            },
+            {
+              "name": "update_email",
+              "type": "button",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "common_options",
+              "type": "select-one",
+              "label": "Common Settings",
+              "required": false
+            },
+            {
+              "name": "minute",
+              "type": "text",
+              "label": "Minute:",
+              "required": false
+            },
+            {
+              "name": "minute_options",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "hour",
+              "type": "text",
+              "label": "Hour:",
+              "required": false
+            },
+            {
+              "name": "hour_options",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "day",
+              "type": "text",
+              "label": "Day:",
+              "required": false
+            },
+            {
+              "name": "day_options",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "month",
+              "type": "text",
+              "label": "Month:",
+              "required": false
+            },
+            {
+              "name": "month_options",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "weekday",
+              "type": "text",
+              "label": "Weekday:",
+              "required": false
+            },
+            {
+              "name": "weekday_options",
+              "type": "select-one",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "command",
+              "type": "text",
+              "label": "Command:",
+              "required": false
+            },
+            {
+              "name": "add_new_cron",
+              "type": "button",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "SSL/TLS Status",
+      "result": "NOT_FOUND_IN_FIXTURE_NAV"
+    },
+    {
+      "name": "Backup",
+      "result": "UI_OBSERVED_NOT_SUBMITTED",
+      "path": "/frontend/jupiter/backup/index.html",
+      "frames": [
+        {
+          "headings": [
+            "Backup",
+            "Full Backup",
+            "Account Backups",
+            "Partial Backups",
+            "Download a Home Directory Backup",
+            "Restore a Home Directory Backup",
+            "Download a Database Backup",
+            "Restore a Database Backup",
+            "Download Email Forwarders",
+            "Restore Email Forwarders",
+            "Download Email Filters",
+            "Restore Email Filters"
+          ],
+          "fields": [
+            {
+              "name": "file1",
+              "type": "file",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "restore-db-file",
+              "type": "file",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "file4",
+              "type": "file",
+              "label": "",
+              "required": false
+            },
+            {
+              "name": "file3",
+              "type": "file",
+              "label": "",
+              "required": false
+            }
+          ],
+          "actions": [
+            "Upload",
+            "Upload",
+            "Upload",
+            "Upload"
+          ],
+          "columns": [
+            "Databases",
+            "Forwarders",
+            "System Filter Info"
+          ],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Backup Wizard",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/backup/wizard.html",
+      "frames": [
+        {
+          "headings": [
+            "Backup Wizard",
+            "Steps:"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "SSH Access",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/telnet/index.html",
+      "frames": [
+        {
+          "headings": [
+            "SSH Access",
+            "Manage SSH Keys"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "Git™ Version Control",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/version_control/index.html",
+      "frames": [
+        {
+          "headings": [
+            "Git™ Version Control"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    },
+    {
+      "name": "User Manager",
+      "result": "UI_SHELL_ONLY",
+      "path": "/frontend/jupiter/user_manager/index.html",
+      "frames": [
+        {
+          "headings": [
+            "User Manager"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": [],
+          "tabs": []
+        }
+      ]
+    }
+  ]
+}

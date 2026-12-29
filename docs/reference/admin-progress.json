@@ -1,0 +1,308 @@
+{
+  "scope": "WHM admin only; equal-weight checklist counts, not effort/time estimates",
+  "actions_total": 454,
+  "actions_accepted": 11,
+  "actions_remaining": 443,
+  "actions_remaining_percent": 97.58,
+  "tools_total": 255,
+  "tools_complete": 3,
+  "tools_remaining": 252,
+  "tools_remaining_percent": 98.82,
+  "groups_total": 32,
+  "groups": [
+    {
+      "group": "Account Functions",
+      "tools": 20,
+      "tools_complete": 2,
+      "actions": 30,
+      "accepted": 5,
+      "remaining": 25,
+      "remaining_percent": 83.33
+    },
+    {
+      "group": "Account Information",
+      "tools": 6,
+      "tools_complete": 0,
+      "actions": 10,
+      "accepted": 1,
+      "remaining": 9,
+      "remaining_percent": 90.0
+    },
+    {
+      "group": "Backup",
+      "tools": 5,
+      "tools_complete": 0,
+      "actions": 27,
+      "accepted": 0,
+      "remaining": 27,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Clusters",
+      "tools": 3,
+      "tools_complete": 0,
+      "actions": 9,
+      "accepted": 0,
+      "remaining": 9,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "DNS Functions",
+      "tools": 14,
+      "tools_complete": 0,
+      "actions": 24,
+      "accepted": 1,
+      "remaining": 23,
+      "remaining_percent": 95.83
+    },
+    {
+      "group": "Database Services",
+      "tools": 13,
+      "tools_complete": 0,
+      "actions": 23,
+      "accepted": 0,
+      "remaining": 23,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Development",
+      "tools": 5,
+      "tools_complete": 0,
+      "actions": 7,
+      "accepted": 0,
+      "remaining": 7,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Email",
+      "tools": 13,
+      "tools_complete": 0,
+      "actions": 22,
+      "accepted": 0,
+      "remaining": 22,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "IP Functions",
+      "tools": 9,
+      "tools_complete": 0,
+      "actions": 15,
+      "accepted": 0,
+      "remaining": 15,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Locales",
+      "tools": 6,
+      "tools_complete": 0,
+      "actions": 6,
+      "accepted": 0,
+      "remaining": 6,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Market",
+      "tools": 1,
+      "tools_complete": 0,
+      "actions": 3,
+      "accepted": 0,
+      "remaining": 3,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Multi Account Functions",
+      "tools": 2,
+      "tools_complete": 0,
+      "actions": 2,
+      "accepted": 0,
+      "remaining": 2,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Networking Setup",
+      "tools": 2,
+      "tools_complete": 0,
+      "actions": 2,
+      "accepted": 0,
+      "remaining": 2,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Packages",
+      "tools": 4,
+      "tools_complete": 1,
+      "actions": 9,
+      "accepted": 3,
+      "remaining": 6,
+      "remaining_percent": 66.67
+    },
+    {
+      "group": "Plugins",
+      "tools": 4,
+      "tools_complete": 0,
+      "actions": 11,
+      "accepted": 0,
+      "remaining": 11,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Resellers",
+      "tools": 9,
+      "tools_complete": 0,
+      "actions": 20,
+      "accepted": 0,
+      "remaining": 20,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Restart Services",
+      "tools": 1,
+      "tools_complete": 0,
+      "actions": 10,
+      "accepted": 0,
+      "remaining": 10,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "SQL Services (legacy)",
+      "tools": 12,
+      "tools_complete": 0,
+      "actions": 12,
+      "accepted": 0,
+      "remaining": 12,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "SSL/TLS",
+      "tools": 7,
+      "tools_complete": 0,
+      "actions": 14,
+      "accepted": 0,
+      "remaining": 14,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Security Center",
+      "tools": 20,
+      "tools_complete": 0,
+      "actions": 38,
+      "accepted": 0,
+      "remaining": 38,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Server Configuration",
+      "tools": 33,
+      "tools_complete": 0,
+      "actions": 39,
+      "accepted": 0,
+      "remaining": 39,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Server Contacts",
+      "tools": 2,
+      "tools_complete": 0,
+      "actions": 3,
+      "accepted": 0,
+      "remaining": 3,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Server Status",
+      "tools": 5,
+      "tools_complete": 0,
+      "actions": 5,
+      "accepted": 0,
+      "remaining": 5,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Service Configuration",
+      "tools": 19,
+      "tools_complete": 0,
+      "actions": 35,
+      "accepted": 0,
+      "remaining": 35,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Software",
+      "tools": 15,
+      "tools_complete": 0,
+      "actions": 29,
+      "accepted": 0,
+      "remaining": 29,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Support",
+      "tools": 3,
+      "tools_complete": 0,
+      "actions": 4,
+      "accepted": 0,
+      "remaining": 4,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "System Health",
+      "tools": 4,
+      "tools_complete": 0,
+      "actions": 6,
+      "accepted": 0,
+      "remaining": 6,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "System Reboot",
+      "tools": 1,
+      "tools_complete": 0,
+      "actions": 2,
+      "accepted": 0,
+      "remaining": 2,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "The WHM Interface",
+      "tools": 2,
+      "tools_complete": 0,
+      "actions": 4,
+      "accepted": 1,
+      "remaining": 3,
+      "remaining_percent": 75.0
+    },
+    {
+      "group": "Themes",
+      "tools": 1,
+      "tools_complete": 0,
+      "actions": 5,
+      "accepted": 0,
+      "remaining": 5,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "Transfers",
+      "tools": 6,
+      "tools_complete": 0,
+      "actions": 15,
+      "accepted": 0,
+      "remaining": 15,
+      "remaining_percent": 100.0
+    },
+    {
+      "group": "cPanel",
+      "tools": 8,
+      "tools_complete": 0,
+      "actions": 13,
+      "accepted": 0,
+      "remaining": 13,
+      "remaining_percent": 100.0
+    }
+  ],
+  "implementation_counts": {
+    "partial": 56,
+    "done": 16,
+    "missing": 382
+  },
+  "implementation_missing_percent": 84.14
+}

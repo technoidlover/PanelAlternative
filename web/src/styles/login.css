@@ -1,0 +1,138 @@
+/* Login owns its palette and layout; authenticated panel themes stay independent. */
+.login-footer { margin-top: 28px; color: var(--login-muted); text-align: center; }
+.login-footer p { margin: 12px 0 0; font-size: 12px; }
+.login-languages { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+.login-languages button { border: 0; border-bottom: 1px solid transparent; padding: 6px 0; background: transparent; color: var(--login-muted); font: inherit; cursor: pointer; }
+.login-languages button[aria-pressed='true'] { color: var(--login-ink); border-bottom-color: currentColor; }
+.login-languages button:hover { color: var(--login-ink); }
+.login-languages button:focus-visible { outline: 2px solid var(--login-focus); outline-offset: 4px; }
+.login-page.auth-wrap {
+  --login-ground: #efefef;
+  --login-ink: #35485a;
+  --login-muted: #526476;
+  --login-rule: #b6bec4;
+  --login-brand: #bb4210;
+  --login-focus: #006c9d;
+  min-height: 100svh;
+  padding: 48px 24px;
+  display: grid;
+  place-items: center;
+  background: var(--login-ground);
+  color: var(--login-ink);
+  font-size: 14px;
+  line-height: 1.5;
+  color-scheme: light;
+  accent-color: var(--login-focus);
+}
+
+.login-page[data-service='admin'] {
+  --login-ground: #293b4a;
+  --login-ink: #fff;
+  --login-muted: #d1dce4;
+  --login-rule: #738797;
+  --login-brand: #fff;
+  --login-focus: #86d8ff;
+}
+
+.login-page .auth-sheet {
+  width: 100%;
+  max-width: 320px;
+  min-width: 0;
+  padding: 0;
+  gap: 20px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.login-page .login-heading {
+  text-align: center;
+  margin: 0 0 8px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.login-page .login-brand {
+  color: var(--login-brand);
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.login-page .auth-sheet h1 {
+  margin-top: 12px;
+  color: var(--login-ink);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.login-page .field { gap: 8px; min-width: 0; }
+.login-page .field label { color: var(--login-ink); font-size: 14px; font-weight: 600; }
+.login-page .login-password-form label:not(:first-child) { margin-top: 12px; }
+.login-page .input {
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #7b8893;
+  border-radius: 3px;
+  background: #fff;
+  color: #243746;
+  font-size: 16px;
+  line-height: 22px;
+  caret-color: #006c9d;
+}
+.login-page .input::placeholder { color: #596b79; font-size: 14px; opacity: 1; }
+.login-page .form-actions { margin-top: 16px; }
+.login-page .btn {
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid #006899;
+  border-radius: 3px;
+  background: #007cad;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  white-space: normal;
+}
+.login-page .btn:hover:not(:disabled) { background: #00658f; border-color: #00597e; }
+.login-page .btn:active:not(:disabled) { background: #005376; }
+.login-page .btn:disabled { opacity: 0.65; cursor: wait; }
+.login-page .input:disabled { background: #e6edf1; color: #4b5d6a; opacity: 1; }
+
+.login-page .auth-alternative {
+  min-width: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--login-rule);
+  color: var(--login-muted);
+  font-size: 13px;
+}
+.login-page .auth-alternative + .auth-alternative { margin-top: -12px; border-top: 0; padding-top: 0; }
+.login-page summary { padding: 10px 0; cursor: pointer; line-height: 24px; }
+.login-page details[open] summary { margin-bottom: 8px; }
+.login-page .field-hint { color: var(--login-muted); font-size: 13px; line-height: 20px; }
+.login-page .banner {
+  padding: 12px;
+  border-radius: 3px;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+.login-page .banner.error { background: #fff0ee; border-color: #cb7c75; color: #8b2320; }
+.login-page .banner.info { background: #edf7fc; border-color: #7fa8c0; color: #174b66; }
+.login-page .banner-meta { font-size: 13px; }
+.login-page :is(input, button, summary):focus-visible {
+  outline: 2px solid var(--login-focus);
+  outline-offset: 3px;
+}
+.login-page ::selection { background: #006c9d; color: #fff; }
+
+/* At 390px the 320px form has 35px side margins; short screens scroll naturally. */
+@media (max-width: 420px) {
+  .login-page.auth-wrap { padding: 32px 24px; }
+  .login-page .login-brand { font-size: 30px; }
+}
+@media (max-height: 600px) {
+  .login-page.auth-wrap { align-items: start; }
+}

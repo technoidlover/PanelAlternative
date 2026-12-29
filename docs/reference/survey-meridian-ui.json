@@ -1,0 +1,83 @@
+{
+  "title": "cPanel - Dashboard",
+  "links": [
+    {
+      "label": "cPanel",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Dashboard",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Websites & Apps",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Email",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Files",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Databases",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Security",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Performance",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "cPanel",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Dashboard",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Websites & Apps",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Email",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Files",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Databases",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Security",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Performance",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "Manage Files",
+      "path": "/frontend/meridian/index.html"
+    },
+    {
+      "label": "View Performance",
+      "path": "/frontend/meridian/index.html"
+    }
+  ],
+  "headings": [
+    "Good evening, svy1af7a688",
+    "Action Required (2)",
+    "Suggested Next Actions",
+    "Account Overview"
+  ]
+}

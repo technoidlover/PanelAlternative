@@ -1,0 +1,90 @@
+{
+  "recorded_at": "2026-12-13",
+  "native": {
+    "pass": true,
+    "checks": [
+      "DNS create replay preserves native operation",
+      "BIND config and authoritative SOA readback complete before ready",
+      "managed A is served on probe and standard DNS port",
+      "AAAA and CNAME are served by native BIND",
+      "MX and TXT are served by native BIND",
+      "zone edit increments serial and changes authoritative answer",
+      "stale zone version rejected without changing live answer",
+      "authoritative server refuses unrelated recursive resolution",
+      "guarded package change applies natively without restricting runtime",
+      "pidfd signal reaches only the owned managed hosting process",
+      "signal replay returns durable result even after the original process exits",
+      "native signal has a durable root-only journal",
+      "system/root process rejected by native ownership guard",
+      "owned process fixture hosting removed",
+      "owned DNS zone removed from active authoritative service"
+    ]
+  },
+  "dns_public_browser": [
+    {
+      "pass": true,
+      "checks": [
+        "DNS create through public UI with native version/SOA completion"
+      ]
+    },
+    {
+      "pass": true,
+      "checks": [
+        "public DNS editor changes name, TTL and value with native completion"
+      ]
+    },
+    {
+      "pass": true,
+      "checks": [
+        "record removal via UI verified after native completion",
+        "DNS mobile has no document overflow and closed drawer",
+        "wrong zone confirmation blocked",
+        "whole-zone delete readback and fixture cleanup"
+      ]
+    }
+  ],
+  "bulk_process_browser": {
+    "pass": true,
+    "checks": [
+      "bulk exact confirmation and sequential jobs for two owned accounts",
+      "both accounts have native package quota readback",
+      "bulk desktop/mobile document layout verified",
+      "managed process TERM through public UI confirms native delivery",
+      "process desktop/mobile form verified"
+    ]
+  },
+  "login_browser": {
+    "pass": true,
+    "checks": [
+      "English login persists across reload",
+      "advanced login controls collapsed",
+      "invalid admin credentials rejected and password cleared",
+      "correct user/admin login surfaces",
+      "user port excludes admin API key form",
+      "Vietnamese login persists",
+      "both roles desktop/mobile layouts verified"
+    ]
+  },
+  "process_ui_recheck": {
+    "pass": true,
+    "checks": [
+      "managed process TERM through public UI confirms native delivery",
+      "process desktop/mobile form verified"
+    ]
+  },
+  "external_dns": {
+    "server": "150.95.105.71",
+    "port": 53,
+    "create_answer": "192.0.2.51",
+    "edited_answer": "192.0.2.52",
+    "fixture_removed": true
+  },
+  "tests": {
+    "control_linux_postgresql_pass": 294,
+    "control_opt_in_skipped": 1,
+    "node_linux_root_pass": 218,
+    "frontend_pass": 358,
+    "frontend_opt_in_skipped": 1
+  },
+  "full_whm_complete": false
+}

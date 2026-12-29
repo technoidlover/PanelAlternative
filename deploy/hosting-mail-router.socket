@@ -1,0 +1,16 @@
+[Unit]
+Description=Hosting Native staged SMTP socketmap
+
+[Socket]
+ListenStream=/run/hosting-native-smtp/socketmap
+SocketUser=root
+SocketGroup=postfix
+SocketMode=0660
+DirectoryMode=0755
+RemoveOnStop=yes
+Accept=no
+Service=hosting-mail-router.service
+FileDescriptorName=socketmap
+
+[Install]
+WantedBy=sockets.target

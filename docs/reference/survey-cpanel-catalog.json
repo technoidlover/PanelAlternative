@@ -1,0 +1,4207 @@
+[
+  {
+    "id": "CP.LOGIN.FORM.COMPARE_COMPOSITION",
+    "group": "LOGIN",
+    "feature": "FORM",
+    "action": "COMPARE_COMPOSITION",
+    "description_vi": "Đối chiếu bố cục đăng nhập với ảnh tham chiếu: nhận diện dịch vụ, tên tài khoản, mật khẩu, nút đăng nhập và vùng chọn ngôn ngữ.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/accounts/how-to-log-in-to-your-server-or-account/",
+    "acceptance_vi": "Có bảng đối chiếu từng thành phần với ảnh người dùng; tài liệu chỉ xác nhận chức năng, không xác nhận giống ảnh hay đã sửa giao diện.",
+    "dependencies": [],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.LOGIN.FORM.SIGN_IN",
+    "group": "LOGIN",
+    "feature": "FORM",
+    "action": "SIGN_IN",
+    "description_vi": "Đăng nhập cPanel bằng tên tài khoản và mật khẩu qua HTTPS cổng 2083.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/accounts/how-to-log-in-to-your-server-or-account/",
+    "acceptance_vi": "Thông tin hợp lệ mở phiên đúng tài khoản; thông tin sai không mở phiên và có thông báo có thể hiểu được.",
+    "dependencies": [
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.LOGIN.FORM.SELECT_LOCALE",
+    "group": "LOGIN",
+    "feature": "FORM",
+    "action": "SELECT_LOCALE",
+    "description_vi": "Chọn ngôn ngữ ngay trên trang đăng nhập.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/accounts/how-to-log-in-to-your-server-or-account/",
+    "acceptance_vi": "Ngôn ngữ được chọn áp dụng sau khi tải lại; danh sách mở rộng hiển thị các locale được máy chủ cung cấp.",
+    "dependencies": [],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.LOGIN.FORM.USE_SERVICE_URL",
+    "group": "LOGIN",
+    "feature": "FORM",
+    "action": "USE_SERVICE_URL",
+    "description_vi": "Mở đường dẫn đăng nhập bằng hostname hoặc IP và cổng dịch vụ phù hợp.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/accounts/how-to-log-in-to-your-server-or-account/",
+    "acceptance_vi": "cPanel 2083 và Webmail 2096 dẫn đúng dịch vụ; chỉ dùng tên miền có chứng chỉ hợp lệ khi đánh giá HTTPS.",
+    "dependencies": [],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.LOGIN.EXTERNAL_AUTH.SIGN_IN",
+    "group": "LOGIN",
+    "feature": "EXTERNAL_AUTH",
+    "action": "SIGN_IN",
+    "description_vi": "Đăng nhập qua nhà cung cấp xác thực bên ngoài khi máy chủ đã cấu hình.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/accounts/how-to-log-in-to-your-server-or-account/",
+    "acceptance_vi": "Chỉ hiện nhà cung cấp được bật; tài khoản chưa liên kết phải xác thực cPanel trước khi liên kết; MFA vẫn được yêu cầu nếu bật.",
+    "dependencies": [
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tùy chọn: nhà cung cấp hosting phải bật external authentication; không mặc định có Google, Facebook hay cPanelID."
+  },
+  {
+    "id": "CP.LOGIN.EXTERNAL_AUTH.SELECT_ACCOUNT",
+    "group": "LOGIN",
+    "feature": "EXTERNAL_AUTH",
+    "action": "SELECT_ACCOUNT",
+    "description_vi": "Chọn tài khoản cPanel khi một danh tính ngoài đã liên kết nhiều tài khoản.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/accounts/how-to-log-in-to-your-server-or-account/",
+    "acceptance_vi": "Danh sách chỉ chứa tài khoản đã liên kết và lựa chọn mở đúng phiên.",
+    "dependencies": [
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tùy chọn: nhà cung cấp hosting phải bật external authentication; không mặc định có Google, Facebook hay cPanelID."
+  },
+  {
+    "id": "CP.LOGIN.RECOVERY.REQUEST_CODE",
+    "group": "LOGIN",
+    "feature": "RECOVERY",
+    "action": "REQUEST_CODE",
+    "description_vi": "Yêu cầu mã khôi phục mật khẩu qua email liên hệ.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/security/how-to-reset-a-cpanel-account-password/",
+    "acceptance_vi": "Luồng yêu cầu tên tài khoản và email liên hệ; không coi địa chỉ giả chống dò tài khoản là email khôi phục thực.",
+    "dependencies": [
+      "provider:password_reset_enabled",
+      "account:contact_email",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": "Chỉ có khi WHM bật đặt lại mật khẩu và tài khoản có email liên hệ."
+  },
+  {
+    "id": "CP.LOGIN.RECOVERY.RESET_PASSWORD",
+    "group": "LOGIN",
+    "feature": "RECOVERY",
+    "action": "RESET_PASSWORD",
+    "description_vi": "Đặt mật khẩu mới bằng mã khôi phục trong cùng phiên trình duyệt.",
+    "doc_url": "https://docs.cpanel.net/knowledge-base/security/how-to-reset-a-cpanel-account-password/",
+    "acceptance_vi": "Mã hợp lệ cho phép đặt và xác nhận mật khẩu mới; mã sai không đổi mật khẩu; có đường quay lại đăng nhập.",
+    "dependencies": [
+      "provider:password_reset_enabled",
+      "account:contact_email",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": "Chỉ có khi WHM bật đặt lại mật khẩu và tài khoản có email liên hệ."
+  },
+  {
+    "id": "CP.LOGIN.MFA.CHALLENGE",
+    "group": "LOGIN",
+    "feature": "MFA",
+    "action": "CHALLENGE",
+    "description_vi": "Xác minh mã TOTP sáu chữ số sau bước mật khẩu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/two-factor-authentication-for-cpanel/",
+    "acceptance_vi": "Mã hợp lệ hoàn tất đăng nhập; mã không hợp lệ bị từ chối và phiên chưa được cấp quyền.",
+    "dependencies": [
+      "provider:two_factor_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.LOGIN.MFA.RECOVER_ACCESS",
+    "group": "LOGIN",
+    "feature": "MFA",
+    "action": "RECOVER_ACCESS",
+    "description_vi": "Hiển thị hướng dẫn mất thiết bị xác thực và liên hệ nhà cung cấp để gỡ 2FA.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/two-factor-authentication-for-cpanel/",
+    "acceptance_vi": "Không hứa có mã dự phòng tự phục hồi: tài liệu cPanel yêu cầu nhà cung cấp vô hiệu hóa 2FA khi mất quyền truy cập.",
+    "dependencies": [
+      "provider:two_factor_enabled"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.LOGIN.MFA.VERIFY_SESSION_LOGOUT",
+    "group": "LOGIN",
+    "feature": "MFA",
+    "action": "VERIFY_SESSION_LOGOUT",
+    "description_vi": "Đối chiếu đăng xuất đồng bộ giữa các cửa sổ của tài khoản dùng 2FA.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/two-factor-authentication-for-cpanel/",
+    "acceptance_vi": "Đăng xuất ở một cửa sổ khiến các cửa sổ cPanel khác của tài khoản phải đăng nhập lại.",
+    "dependencies": [
+      "provider:two_factor_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.LOGIN.SESSION.LOG_OUT",
+    "group": "LOGIN",
+    "feature": "SESSION",
+    "action": "LOG_OUT",
+    "description_vi": "Đăng xuất khỏi menu người dùng.",
+    "doc_url": "https://docs.cpanel.net/cpanel/the-cpanel-interface/the-cpanel-interface/",
+    "acceptance_vi": "Phiên cũ không còn truy cập được trang yêu cầu xác thực và trở về điểm đăng nhập.",
+    "dependencies": [
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.DASHBOARD.VIEW_OVERVIEW",
+    "group": "MERIDIAN",
+    "feature": "DASHBOARD",
+    "action": "VIEW_OVERVIEW",
+    "description_vi": "Xem Dashboard với tổng quan tài khoản và tài nguyên.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/navigating-meridian/",
+    "acceptance_vi": "Dung lượng và băng thông có giới hạn tương ứng; số miền, email, cơ sở dữ liệu, sao lưu và trạng thái bảo mật phản ánh dữ liệu tài khoản.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.DASHBOARD.OPEN_REQUIRED_ACTION",
+    "group": "MERIDIAN",
+    "feature": "DASHBOARD",
+    "action": "OPEN_REQUIRED_ACTION",
+    "description_vi": "Mở tác vụ cần xử lý từ Action Required.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/navigating-meridian/",
+    "acceptance_vi": "Từng cảnh báo dẫn đúng công cụ và đúng đối tượng; không tự coi thiếu cảnh báo là đã kiểm thử tính năng.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.DASHBOARD.DISMISS_SUGGESTION",
+    "group": "MERIDIAN",
+    "feature": "DASHBOARD",
+    "action": "DISMISS_SUGGESTION",
+    "description_vi": "Ẩn một đề xuất trong Suggested Next Actions.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/navigating-meridian/",
+    "acceptance_vi": "Đề xuất được chọn biến mất mà không thực hiện tác vụ được gợi ý.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture",
+      "theme:meridian_available"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.DASHBOARD.SEARCH_COMMAND",
+    "group": "MERIDIAN",
+    "feature": "DASHBOARD",
+    "action": "SEARCH_COMMAND",
+    "description_vi": "Tìm và mở công cụ bằng Command Palette.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/navigating-meridian/",
+    "acceptance_vi": "Ctrl+K hoặc Cmd+K mở tìm kiếm; phím mũi tên và Enter chọn đúng công cụ có quyền truy cập.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.DASHBOARD.NAVIGATE_HUBS",
+    "group": "MERIDIAN",
+    "feature": "DASHBOARD",
+    "action": "NAVIGATE_HUBS",
+    "description_vi": "Điều hướng sáu hub và thu gọn thanh bên.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/navigating-meridian/",
+    "acceptance_vi": "Websites, Email, Files, Databases, Security, Performance mở đúng hub; Websites đổi thành Websites & Apps chỉ khi có Web Apps.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.WEBSITES.VIEW_WEBSITE",
+    "group": "MERIDIAN",
+    "feature": "WEBSITES",
+    "action": "VIEW_WEBSITE",
+    "description_vi": "Mở chi tiết một website trong hub Websites.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/websites/managing-your-domains/",
+    "acceptance_vi": "Đúng miền, SSL, phiên bản PHP và các tab quản lý được hiển thị; miền không có quyền không xuất hiện.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.EMAIL.FILTER_ACCOUNTS",
+    "group": "MERIDIAN",
+    "feature": "EMAIL",
+    "action": "FILTER_ACCOUNTS",
+    "description_vi": "Lọc tài khoản email theo trạng thái trong hub Email.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/email/managing-email-accounts/",
+    "acceptance_vi": "Lọc Suspended hoặc Near quota trả về đúng hộp thư và không làm đổi trạng thái hộp thư.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.FILES.OPEN_MANAGER",
+    "group": "MERIDIAN",
+    "feature": "FILES",
+    "action": "OPEN_MANAGER",
+    "description_vi": "Mở File Manager nhúng trong hub Files.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/files/managing-files/",
+    "acceptance_vi": "Trình quản lý mở đúng thư mục tài khoản và giữ quyền truy cập tương ứng.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.DATABASES.SEARCH_DATABASE",
+    "group": "MERIDIAN",
+    "feature": "DATABASES",
+    "action": "SEARCH_DATABASE",
+    "description_vi": "Tìm cơ sở dữ liệu trong hub Databases.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/databases/creating-and-managing-databases/",
+    "acceptance_vi": "Tìm theo tên trả về đúng cơ sở dữ liệu và người dùng được phép quản lý.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.SECURITY.VIEW_SECURITY_SCORE",
+    "group": "MERIDIAN",
+    "feature": "SECURITY",
+    "action": "VIEW_SECURITY_SCORE",
+    "description_vi": "Xem điểm SSL và chi tiết cần khắc phục trong hub Security.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/security/managing-ssl-certificates/",
+    "acceptance_vi": "Điểm và cảnh báo có giải thích theo miền; không diễn giải điểm SSL thành chứng nhận bảo mật toàn hệ thống.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.PERFORMANCE.VIEW_PER_DOMAIN",
+    "group": "MERIDIAN",
+    "feature": "PERFORMANCE",
+    "action": "VIEW_PER_DOMAIN",
+    "description_vi": "Xem mức sử dụng và thống kê theo website.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/performance/checking-traffic-and-resource-usage/",
+    "acceptance_vi": "Đổi miền mở đúng thống kê băng thông và khách truy cập; giới hạn tài nguyên phân biệt dữ liệu hosting cung cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.MERIDIAN.SETUP.RUN_GUIDED_SETUP",
+    "group": "MERIDIAN",
+    "feature": "SETUP",
+    "action": "RUN_GUIDED_SETUP",
+    "description_vi": "Chạy lại Guided Setup từ Dashboard.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/welcome-to-meridian/",
+    "acceptance_vi": "Chỉ đưa ra phương án được gói hosting bật; chọn phương án dẫn tới quy trình tạo website tương ứng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture",
+      "theme:meridian_available"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tùy phiên bản, gói tính năng và lịch sử theme của tài khoản."
+  },
+  {
+    "id": "CP.MERIDIAN.SETUP.SWITCH_THEME",
+    "group": "MERIDIAN",
+    "feature": "SETUP",
+    "action": "SWITCH_THEME",
+    "description_vi": "Chuyển giữa Meridian và Jupiter nếu tài khoản được phép.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/welcome-to-meridian/",
+    "acceptance_vi": "Tài khoản khởi tạo trên Meridian không có tùy chọn tự chuyển nếu chưa được nhà cung cấp chuyển sang Jupiter; không coi đây là lỗi thiếu nút.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture",
+      "theme:meridian_available"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tùy phiên bản, gói tính năng và lịch sử theme của tài khoản."
+  },
+  {
+    "id": "CP.MERIDIAN.AI_ASSISTANT.OPEN_ASSISTANT",
+    "group": "MERIDIAN",
+    "feature": "AI_ASSISTANT",
+    "action": "OPEN_ASSISTANT",
+    "description_vi": "Mở trợ lý AI và kiểm tra giới hạn sử dụng được công bố.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/using-the-ai-assistant/",
+    "acceptance_vi": "Hiển thị khả năng, giới hạn ngày và thông tin dữ liệu; không coi cờ ai-assistant-actions tắt là quyền thực hiện thay đổi.",
+    "dependencies": [
+      "account:authenticated",
+      "theme:meridian_available"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": "Tùy chọn cPanel AI Assistant và quyền do nhà cung cấp bật; cờ inventory không chứng minh UI hay hành động đã hoạt động."
+  },
+  {
+    "id": "CP.MERIDIAN.MCP.LINK_ACCOUNT",
+    "group": "MERIDIAN",
+    "feature": "MCP",
+    "action": "LINK_ACCOUNT",
+    "description_vi": "Liên kết WebPros để lấy cấu hình MCP cho tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/getting-started/connect-to-mcp/",
+    "acceptance_vi": "Có quy trình liên kết, tải cấu hình đúng tài khoản và giải thích cách ngắt kết nối; không ghi token vào checklist.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture",
+      "theme:meridian_available"
+    ],
+    "risk": "fixture",
+    "priority": "P3",
+    "optional_or_legacy": "Tích hợp WebPros MCP tùy quyền và phiên bản; không phải mọi cPanel đều bật."
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.BROWSE",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "BROWSE",
+    "description_vi": "Duyệt cây thư mục và danh sách tệp.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Mở đúng home và document root; phân biệt tệp với thư mục; không truy cập được ngoài phạm vi tài khoản.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.SEARCH",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "SEARCH",
+    "description_vi": "Tìm tệp theo phạm vi tìm kiếm.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Tìm trong thư mục hiện tại hoặc toàn bộ home trả đúng kết quả và đường dẫn.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.SHOW_HIDDEN",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "SHOW_HIDDEN",
+    "description_vi": "Bật hiển thị dotfile trong Settings.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Tệp ẩn xuất hiện khi bật và ẩn khi tắt; không làm thay đổi nội dung tệp.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.CREATE_FILE",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "CREATE_FILE",
+    "description_vi": "Tạo tệp mới tại đường dẫn được chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Tên hợp lệ tạo một tệp rỗng đúng thư mục; trùng tên hoặc đường dẫn sai có thông báo.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.CREATE_DIRECTORY",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "CREATE_DIRECTORY",
+    "description_vi": "Tạo thư mục mới.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Thư mục mới xuất hiện đúng vị trí; đường dẫn ngoài tài khoản bị chặn.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.UPLOAD",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "UPLOAD",
+    "description_vi": "Tải tệp từ máy người dùng lên thư mục đích.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Tệp fixture tải lên giữ nội dung; hiển thị tiến trình và thông báo trùng tên hoặc vượt hạn mức.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.DOWNLOAD",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "DOWNLOAD",
+    "description_vi": "Tải tệp về máy người dùng.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Nội dung tải về khớp tệp fixture và tên tải về đúng.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.VIEW",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "VIEW",
+    "description_vi": "Xem nội dung tệp mà không chỉnh sửa.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Nội dung hiển thị đúng và không làm đổi mtime do ghi tệp.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.EDIT_TEXT",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "EDIT_TEXT",
+    "description_vi": "Sửa nội dung tệp văn bản với lựa chọn encoding.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Lưu rồi mở lại có đúng nội dung và encoding; thay đổi bị hủy không được ghi.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.RENAME",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "RENAME",
+    "description_vi": "Đổi tên tệp hoặc thư mục.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Đối tượng có tên mới và nội dung giữ nguyên; tên đích trùng được xử lý rõ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.COPY",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "COPY",
+    "description_vi": "Sao chép tệp hoặc thư mục.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Bản sao xuất hiện tại đích và nguồn còn nguyên; lỗi quyền không tạo kết quả giả.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.MOVE",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "MOVE",
+    "description_vi": "Di chuyển tệp hoặc thư mục.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Đối tượng xuất hiện ở đích và biến mất ở nguồn; giữ nguyên nội dung fixture.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.SET_PERMISSIONS",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "SET_PERMISSIONS",
+    "description_vi": "Đặt quyền đọc, ghi, thực thi cho đối tượng.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Quyền số khớp lựa chọn owner, group, world sau khi tải lại; không đổi owner tùy tiện.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.COMPRESS",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "COMPRESS",
+    "description_vi": "Nén các đối tượng được chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Archive tạo đúng vị trí và chứa đúng đường dẫn fixture; chỉ đề xuất định dạng máy chủ hỗ trợ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.EXTRACT",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "EXTRACT",
+    "description_vi": "Giải nén archive vào thư mục đích.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Các tệp fixture được giải nén đúng đích; không ghi ra ngoài phạm vi tài khoản.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.TRASH",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "TRASH",
+    "description_vi": "Chuyển đối tượng vào thùng rác.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Đối tượng biến mất khỏi thư mục nguồn và có thể thấy trong Trash.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.RESTORE_TRASH",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "RESTORE_TRASH",
+    "description_vi": "Khôi phục đối tượng từ thùng rác.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Đối tượng trở về vị trí cũ hoặc có thông báo xung đột rõ ràng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.DELETE_PERMANENTLY",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "DELETE_PERMANENTLY",
+    "description_vi": "Xóa vĩnh viễn đối tượng fixture bằng Skip the trash.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Có xác nhận; chỉ đối tượng được chọn bị xóa và không còn khôi phục qua Trash.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.EMPTY_TRASH",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "EMPTY_TRASH",
+    "description_vi": "Dọn thùng rác của tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Cảnh báo phạm vi toàn bộ Trash trước khi xóa; không chạy với dữ liệu dùng chung khi kiểm thử.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_MANAGER.EDIT_HTML",
+    "group": "FILES",
+    "feature": "FILE_MANAGER",
+    "action": "EDIT_HTML",
+    "description_vi": "Mở trình sửa HTML cho tệp HTML.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-manager/",
+    "acceptance_vi": "Trình sửa lưu đúng tệp fixture và giữ cấu trúc HTML hợp lệ; chỉ có khi công cụ được cung cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.IMAGES.THUMBNAIL",
+    "group": "FILES",
+    "feature": "IMAGES",
+    "action": "THUMBNAIL",
+    "description_vi": "Tạo thumbnail từ ảnh trong thư mục.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/images/",
+    "acceptance_vi": "Thumbnail có kích thước đã chọn và không ghi đè ảnh nguồn ngoài lựa chọn.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.IMAGES.SCALE",
+    "group": "FILES",
+    "feature": "IMAGES",
+    "action": "SCALE",
+    "description_vi": "Đổi kích thước ảnh.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/images/",
+    "acceptance_vi": "Ảnh kết quả có đúng chiều rộng, cao và chế độ giữ tỉ lệ đã chọn.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.IMAGES.CONVERT",
+    "group": "FILES",
+    "feature": "IMAGES",
+    "action": "CONVERT",
+    "description_vi": "Chuyển định dạng ảnh.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/images/",
+    "acceptance_vi": "Tệp kết quả dùng đúng định dạng được hỗ trợ và đọc được sau chuyển đổi.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.DIRECTORY_PRIVACY.ENABLE",
+    "group": "FILES",
+    "feature": "DIRECTORY_PRIVACY",
+    "action": "ENABLE",
+    "description_vi": "Bật yêu cầu xác thực cho một thư mục web.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/directory-privacy/",
+    "acceptance_vi": "Truy cập HTTP chưa xác thực bị hỏi tài khoản; thư mục ngoài phạm vi không được chỉnh.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.DIRECTORY_PRIVACY.CREATE_USER",
+    "group": "FILES",
+    "feature": "DIRECTORY_PRIVACY",
+    "action": "CREATE_USER",
+    "description_vi": "Tạo người dùng được phép vào thư mục bảo vệ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/directory-privacy/",
+    "acceptance_vi": "Thông tin mới mở được thư mục được cấp quyền và không cấp quyền sang thư mục khác.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.DIRECTORY_PRIVACY.REMOVE_USER",
+    "group": "FILES",
+    "feature": "DIRECTORY_PRIVACY",
+    "action": "REMOVE_USER",
+    "description_vi": "Xóa người dùng xác thực thư mục.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/directory-privacy/",
+    "acceptance_vi": "Thông tin cũ không còn truy cập được thư mục bảo vệ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.DIRECTORY_PRIVACY.DISABLE",
+    "group": "FILES",
+    "feature": "DIRECTORY_PRIVACY",
+    "action": "DISABLE",
+    "description_vi": "Tắt bảo vệ mật khẩu thư mục.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/directory-privacy/",
+    "acceptance_vi": "Thư mục fixture không còn yêu cầu HTTP authentication sau khi tắt.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.DISK_USAGE.INSPECT",
+    "group": "FILES",
+    "feature": "DISK_USAGE",
+    "action": "INSPECT",
+    "description_vi": "Xem dung lượng theo thư mục và mở File Manager từ kết quả.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/disk-usage/",
+    "acceptance_vi": "Tổng và chi tiết có đơn vị rõ; đường dẫn mở đúng thư mục, không gọi dữ liệu ước tính là số byte chính xác.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.WEB_DISK.CREATE",
+    "group": "FILES",
+    "feature": "WEB_DISK",
+    "action": "CREATE",
+    "description_vi": "Tạo tài khoản Web Disk với thư mục gốc.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/web-disk/",
+    "acceptance_vi": "Tài khoản chỉ nhìn thấy phạm vi được gán và có quyền Read-Only hoặc Read-Write đúng lựa chọn.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.WEB_DISK.CONFIGURE_CLIENT",
+    "group": "FILES",
+    "feature": "WEB_DISK",
+    "action": "CONFIGURE_CLIENT",
+    "description_vi": "Xem hướng dẫn kết nối WebDAV của tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/web-disk/",
+    "acceptance_vi": "Hiển thị hostname, cổng bảo mật và hướng dẫn theo thiết bị; không bắt bật Digest khi không cần.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.WEB_DISK.DELETE",
+    "group": "FILES",
+    "feature": "WEB_DISK",
+    "action": "DELETE",
+    "description_vi": "Xóa tài khoản Web Disk bổ sung.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/web-disk/",
+    "acceptance_vi": "Tài khoản bị thu hồi truy cập; dữ liệu chỉ bị xóa nếu luồng có lựa chọn riêng và xác nhận rõ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FTP.CREATE",
+    "group": "FILES",
+    "feature": "FTP",
+    "action": "CREATE",
+    "description_vi": "Tạo tài khoản FTP với home và quota.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/ftp-accounts/",
+    "acceptance_vi": "Đăng nhập fixture chỉ truy cập thư mục gán; không gán tài khoản FTP quyền SFTP của tài khoản chính.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": "Phải có dịch vụ FTP; quota phụ thuộc FTP daemon."
+  },
+  {
+    "id": "CP.FILES.FTP.CHANGE_PASSWORD",
+    "group": "FILES",
+    "feature": "FTP",
+    "action": "CHANGE_PASSWORD",
+    "description_vi": "Đổi mật khẩu tài khoản FTP.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/ftp-accounts/",
+    "acceptance_vi": "Mật khẩu mới dùng được và mật khẩu cũ không mở phiên mới.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": "Phải có dịch vụ FTP; quota phụ thuộc FTP daemon."
+  },
+  {
+    "id": "CP.FILES.FTP.CHANGE_QUOTA",
+    "group": "FILES",
+    "feature": "FTP",
+    "action": "CHANGE_QUOTA",
+    "description_vi": "Đổi quota FTP nếu máy chủ hỗ trợ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/ftp-accounts/",
+    "acceptance_vi": "Quota được lưu và giới hạn theo FTP daemon; không yêu cầu quota khi dùng ProFTPD không hỗ trợ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Phải có dịch vụ FTP; quota phụ thuộc FTP daemon."
+  },
+  {
+    "id": "CP.FILES.FTP.CONFIGURE_CLIENT",
+    "group": "FILES",
+    "feature": "FTP",
+    "action": "CONFIGURE_CLIENT",
+    "description_vi": "Lấy cấu hình kết nối FTP cho ứng dụng khách.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/ftp-accounts/",
+    "acceptance_vi": "Thông số đúng tài khoản; phân biệt FTP, FTPS và SFTP; không công bố mật khẩu trong catalog.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": "Phải có dịch vụ FTP; quota phụ thuộc FTP daemon."
+  },
+  {
+    "id": "CP.FILES.FTP.DELETE",
+    "group": "FILES",
+    "feature": "FTP",
+    "action": "DELETE",
+    "description_vi": "Xóa tài khoản FTP với lựa chọn xử lý home.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/ftp-accounts/",
+    "acceptance_vi": "Tài khoản ngừng mở phiên mới; chọn xóa home phải có cảnh báo dữ liệu riêng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": "Phải có dịch vụ FTP; quota phụ thuộc FTP daemon."
+  },
+  {
+    "id": "CP.FILES.FTP_CONNECTIONS.VIEW",
+    "group": "FILES",
+    "feature": "FTP_CONNECTIONS",
+    "action": "VIEW",
+    "description_vi": "Xem các phiên FTP đang kết nối.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/ftp-connections/",
+    "acceptance_vi": "Danh sách thể hiện đúng người dùng, IP và phiên; trạng thái rỗng có giải thích.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FTP_CONNECTIONS.DISCONNECT",
+    "group": "FILES",
+    "feature": "FTP_CONNECTIONS",
+    "action": "DISCONNECT",
+    "description_vi": "Ngắt một phiên FTP fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/ftp-connections/",
+    "acceptance_vi": "Chỉ phiên được chọn bị ngắt và danh sách cập nhật.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.ANONYMOUS_FTP.CONFIGURE",
+    "group": "FILES",
+    "feature": "ANONYMOUS_FTP",
+    "action": "CONFIGURE",
+    "description_vi": "Cấu hình truy cập FTP ẩn danh khi nhà cung cấp cho phép.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/anonymous-ftp/",
+    "acceptance_vi": "Trạng thái truy cập và upload được lưu riêng; cảnh báo rủi ro dữ liệu công khai và không bật mặc định.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P3",
+    "optional_or_legacy": "Tùy FTP daemon, IP và cấu hình hosting; không phải mặc định an toàn."
+  },
+  {
+    "id": "CP.FILES.BACKUP.GENERATE_FULL",
+    "group": "FILES",
+    "feature": "BACKUP",
+    "action": "GENERATE_FULL",
+    "description_vi": "Tạo bản sao lưu toàn tài khoản tới đích được hỗ trợ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-for-cpanel/",
+    "acceptance_vi": "Có trạng thái tiến trình và tệp hoàn tất; không coi việc bắt đầu job là backup thành công.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.BACKUP.DOWNLOAD_HOME",
+    "group": "FILES",
+    "feature": "BACKUP",
+    "action": "DOWNLOAD_HOME",
+    "description_vi": "Tải bản sao lưu home directory.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-for-cpanel/",
+    "acceptance_vi": "Archive tải được và chứa nội dung fixture của tài khoản.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.BACKUP.DOWNLOAD_DATABASE",
+    "group": "FILES",
+    "feature": "BACKUP",
+    "action": "DOWNLOAD_DATABASE",
+    "description_vi": "Tải bản sao lưu một cơ sở dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-for-cpanel/",
+    "acceptance_vi": "Dump có đúng dữ liệu fixture và đúng cơ sở dữ liệu được chọn.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.BACKUP.DOWNLOAD_FORWARDERS",
+    "group": "FILES",
+    "feature": "BACKUP",
+    "action": "DOWNLOAD_FORWARDERS",
+    "description_vi": "Tải cấu hình forwarder của miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-for-cpanel/",
+    "acceptance_vi": "Tệp tải về chứa đúng forwarder của miền fixture.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.BACKUP.DOWNLOAD_FILTERS",
+    "group": "FILES",
+    "feature": "BACKUP",
+    "action": "DOWNLOAD_FILTERS",
+    "description_vi": "Tải cấu hình email filter.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-for-cpanel/",
+    "acceptance_vi": "Tệp tải về chứa đúng filter được chọn, không gộp sang tài khoản khác.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.BACKUP.RESTORE_PARTIAL",
+    "group": "FILES",
+    "feature": "BACKUP",
+    "action": "RESTORE_PARTIAL",
+    "description_vi": "Khôi phục một thành phần từ backup một phần.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-for-cpanel/",
+    "acceptance_vi": "Chỉ thành phần fixture đã chọn được phục hồi; giải thích full-account restore cần nhà cung cấp hoặc WHM.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.BACKUP_WIZARD.CREATE_BACKUP",
+    "group": "FILES",
+    "feature": "BACKUP_WIZARD",
+    "action": "CREATE_BACKUP",
+    "description_vi": "Chạy wizard tạo backup theo loại đã chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-wizard/",
+    "acceptance_vi": "Luồng phân biệt Full và Partial, xác nhận phạm vi trước khi tạo và đưa ra tệp hoặc trạng thái kết thúc.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.BACKUP_WIZARD.RESTORE_COMPONENT",
+    "group": "FILES",
+    "feature": "BACKUP_WIZARD",
+    "action": "RESTORE_COMPONENT",
+    "description_vi": "Chạy nhánh Restore cho một thành phần fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/backup-wizard/",
+    "acceptance_vi": "Loại archive phù hợp thành phần; lỗi định dạng không báo thành công hay ghi sang dữ liệu khác.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.FILE_RESTORATION.RESTORE_PATH",
+    "group": "FILES",
+    "feature": "FILE_RESTORATION",
+    "action": "RESTORE_PATH",
+    "description_vi": "Khôi phục một tệp hoặc thư mục từ restore point.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/file-and-directory-restoration-for-cpanel/",
+    "acceptance_vi": "Chỉ các mốc sao lưu có sẵn mới được chọn; hiển thị cảnh báo ghi đè và kết quả cho đường dẫn fixture.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Chỉ có khi hosting cấu hình backup và cung cấp restore point."
+  },
+  {
+    "id": "CP.FILES.GIT.CREATE_REPOSITORY",
+    "group": "FILES",
+    "feature": "GIT",
+    "action": "CREATE_REPOSITORY",
+    "description_vi": "Tạo repository rỗng hoặc clone nguồn được phép.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/git-version-control/",
+    "acceptance_vi": "Repository xuất hiện đúng đường dẫn; lỗi SSH host key hoặc xác thực hiện rõ; không dùng thư mục cPanel cấm.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.GIT.PULL",
+    "group": "FILES",
+    "feature": "GIT",
+    "action": "PULL",
+    "description_vi": "Cập nhật repository từ remote.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/git-version-control/",
+    "acceptance_vi": "Commit hiện tại khớp nguồn fixture; xung đột hoặc xác thực lỗi không bị che thành cập nhật thành công.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.GIT.DEPLOY",
+    "group": "FILES",
+    "feature": "GIT",
+    "action": "DEPLOY",
+    "description_vi": "Triển khai repository đã có cấu hình deployment.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/git-version-control/",
+    "acceptance_vi": "Chỉ nút Deploy phù hợp điều kiện được dùng; nội dung triển khai đúng commit và cấu hình .cpanel.yml.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.GIT.REMOVE",
+    "group": "FILES",
+    "feature": "GIT",
+    "action": "REMOVE",
+    "description_vi": "Bỏ repository khỏi danh sách quản lý.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/git-version-control/",
+    "acceptance_vi": "Giải thích thao tác ngừng quản lý không tự xóa toàn bộ dữ liệu repository khỏi đĩa.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.FILES.GITWEB.BROWSE_HISTORY",
+    "group": "FILES",
+    "feature": "GITWEB",
+    "action": "BROWSE_HISTORY",
+    "description_vi": "Duyệt commit, diff, nhánh và cây tệp bằng Gitweb.",
+    "doc_url": "https://docs.cpanel.net/cpanel/files/gitweb/",
+    "acceptance_vi": "Các liên kết chỉ đọc đúng repository được chọn và hiển thị commit fixture.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.WIZARD.CREATE_DATABASE",
+    "group": "DATABASES",
+    "feature": "WIZARD",
+    "action": "CREATE_DATABASE",
+    "description_vi": "Chạy bước tạo cơ sở dữ liệu trong Database Wizard.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/database-wizard/",
+    "acceptance_vi": "Tên sau prefix tuân giới hạn máy chủ và cơ sở dữ liệu xuất hiện trong danh sách.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.WIZARD.CREATE_USER",
+    "group": "DATABASES",
+    "feature": "WIZARD",
+    "action": "CREATE_USER",
+    "description_vi": "Tạo người dùng mới trong Database Wizard.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/database-wizard/",
+    "acceptance_vi": "Người dùng mới được tạo đúng tên và không lộ mật khẩu sau bước tạo.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.WIZARD.ASSIGN_PRIVILEGES",
+    "group": "DATABASES",
+    "feature": "WIZARD",
+    "action": "ASSIGN_PRIVILEGES",
+    "description_vi": "Cấp quyền ở bước cuối Database Wizard.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/database-wizard/",
+    "acceptance_vi": "Chỉ quyền được chọn được cấp cho đúng cặp người dùng và cơ sở dữ liệu.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL.LIST",
+    "group": "DATABASES",
+    "feature": "MYSQL",
+    "action": "LIST",
+    "description_vi": "Liệt kê cơ sở dữ liệu MySQL hoặc MariaDB của tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Tên, dung lượng và người dùng liên quan thuộc đúng tài khoản; không giả định MySQL và MariaDB chạy đồng thời.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL.CREATE",
+    "group": "DATABASES",
+    "feature": "MYSQL",
+    "action": "CREATE",
+    "description_vi": "Tạo cơ sở dữ liệu MySQL hoặc MariaDB ngoài wizard.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Tên hợp lệ tạo được; trùng tên, vượt quota và prefix được xử lý rõ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL.RENAME",
+    "group": "DATABASES",
+    "feature": "MYSQL",
+    "action": "RENAME",
+    "description_vi": "Đổi tên một cơ sở dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Tên mới hiển thị và dữ liệu fixture còn nguyên; cảnh báo ứng dụng cần cập nhật chuỗi kết nối.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL.CHECK",
+    "group": "DATABASES",
+    "feature": "MYSQL",
+    "action": "CHECK",
+    "description_vi": "Kiểm tra bảng của cơ sở dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Có kết quả kiểm tra từng bảng và không báo hỗ trợ cho storage engine không tương thích.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL.REPAIR",
+    "group": "DATABASES",
+    "feature": "MYSQL",
+    "action": "REPAIR",
+    "description_vi": "Sửa bảng khi engine hỗ trợ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Hiển thị giới hạn repair theo engine; không khẳng định đã sửa InnoDB bằng thao tác chỉ hỗ trợ MyISAM.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL.DELETE",
+    "group": "DATABASES",
+    "feature": "MYSQL",
+    "action": "DELETE",
+    "description_vi": "Xóa cơ sở dữ liệu fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Có xác nhận mất dữ liệu; đúng database bị xóa và database khác giữ nguyên.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL_USER.CREATE",
+    "group": "DATABASES",
+    "feature": "MYSQL_USER",
+    "action": "CREATE",
+    "description_vi": "Tạo người dùng MySQL hoặc MariaDB.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Người dùng được tạo trong phạm vi tài khoản; mật khẩu đạt chính sách.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL_USER.CHANGE_PASSWORD",
+    "group": "DATABASES",
+    "feature": "MYSQL_USER",
+    "action": "CHANGE_PASSWORD",
+    "description_vi": "Đổi mật khẩu người dùng cơ sở dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Kết nối bằng mật khẩu mới thành công và mật khẩu cũ bị từ chối.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL_USER.GRANT",
+    "group": "DATABASES",
+    "feature": "MYSQL_USER",
+    "action": "GRANT",
+    "description_vi": "Cấp quyền người dùng trên một cơ sở dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Bộ quyền sau lưu đúng lựa chọn; kết nối fixture không truy cập được database chưa cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL_USER.REVOKE",
+    "group": "DATABASES",
+    "feature": "MYSQL_USER",
+    "action": "REVOKE",
+    "description_vi": "Gỡ quyền người dùng khỏi một cơ sở dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Người dùng không còn quyền database đó nhưng tài khoản người dùng chưa bị xóa.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.MYSQL_USER.DELETE",
+    "group": "DATABASES",
+    "feature": "MYSQL_USER",
+    "action": "DELETE",
+    "description_vi": "Xóa người dùng cơ sở dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/manage-my-databases/",
+    "acceptance_vi": "Người dùng bị xóa và không còn xác thực được; dữ liệu database không tự xóa theo.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.REMOTE_ACCESS.ADD_HOST",
+    "group": "DATABASES",
+    "feature": "REMOTE_ACCESS",
+    "action": "ADD_HOST",
+    "description_vi": "Thêm host được phép kết nối cơ sở dữ liệu từ xa.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/remote-database-access/",
+    "acceptance_vi": "Host hoặc mẫu wildcard hợp lệ được lưu; giải thích vẫn cần mạng, tài khoản và quyền database phù hợp.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.REMOTE_ACCESS.REMOVE_HOST",
+    "group": "DATABASES",
+    "feature": "REMOTE_ACCESS",
+    "action": "REMOVE_HOST",
+    "description_vi": "Gỡ một host truy cập từ xa.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/remote-database-access/",
+    "acceptance_vi": "Host không còn trong whitelist; không gỡ host dùng chung khi chỉ kiểm thử fixture.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.PHPMYADMIN.OPEN",
+    "group": "DATABASES",
+    "feature": "PHPMYADMIN",
+    "action": "OPEN",
+    "description_vi": "Mở phpMyAdmin bằng phiên của tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/phpmyadmin/",
+    "acceptance_vi": "Chỉ thấy database được cấp quyền; phân biệt công cụ phpMyAdmin với chức năng SQL tự phát triển.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.PHPMYADMIN.EXPORT",
+    "group": "DATABASES",
+    "feature": "PHPMYADMIN",
+    "action": "EXPORT",
+    "description_vi": "Xuất database fixture trong phpMyAdmin.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/phpmyadmin/",
+    "acceptance_vi": "Dump tải được và có schema cùng dữ liệu được chọn.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.PHPMYADMIN.IMPORT",
+    "group": "DATABASES",
+    "feature": "PHPMYADMIN",
+    "action": "IMPORT",
+    "description_vi": "Nhập dump vào database fixture trong phpMyAdmin.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/phpmyadmin/",
+    "acceptance_vi": "Bảng và dữ liệu được nhập đúng đích; lỗi SQL hoặc vượt upload limit hiển thị rõ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DATABASES.POSTGRESQL.CREATE",
+    "group": "DATABASES",
+    "feature": "POSTGRESQL",
+    "action": "CREATE",
+    "description_vi": "Tạo cơ sở dữ liệu PostgreSQL.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/postgresql-databases/",
+    "acceptance_vi": "Database có đúng owner và prefix; không suy diễn từ cờ postgres rằng dịch vụ đã sẵn sàng.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:postgresql_installed",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "PostgreSQL là dịch vụ tùy chọn, phải được nhà cung cấp cài và bật."
+  },
+  {
+    "id": "CP.DATABASES.POSTGRESQL.CREATE_USER",
+    "group": "DATABASES",
+    "feature": "POSTGRESQL",
+    "action": "CREATE_USER",
+    "description_vi": "Tạo người dùng PostgreSQL.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/postgresql-databases/",
+    "acceptance_vi": "Thông tin đăng nhập mới xác thực được với cấu hình kết nối được cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:postgresql_installed",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "PostgreSQL là dịch vụ tùy chọn, phải được nhà cung cấp cài và bật."
+  },
+  {
+    "id": "CP.DATABASES.POSTGRESQL.GRANT",
+    "group": "DATABASES",
+    "feature": "POSTGRESQL",
+    "action": "GRANT",
+    "description_vi": "Gán người dùng vào cơ sở dữ liệu PostgreSQL.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/postgresql-databases/",
+    "acceptance_vi": "Đúng quan hệ người dùng và database được lưu; không áp bộ checkbox grant MySQL cho PostgreSQL.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:postgresql_installed",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "PostgreSQL là dịch vụ tùy chọn, phải được nhà cung cấp cài và bật."
+  },
+  {
+    "id": "CP.DATABASES.POSTGRESQL.DELETE",
+    "group": "DATABASES",
+    "feature": "POSTGRESQL",
+    "action": "DELETE",
+    "description_vi": "Xóa cơ sở dữ liệu PostgreSQL fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/postgresql-databases/",
+    "acceptance_vi": "Có xác nhận và chỉ database đã chọn bị xóa.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:postgresql_installed",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "PostgreSQL là dịch vụ tùy chọn, phải được nhà cung cấp cài và bật."
+  },
+  {
+    "id": "CP.DATABASES.POSTGRESQL_WIZARD.CREATE",
+    "group": "DATABASES",
+    "feature": "POSTGRESQL_WIZARD",
+    "action": "CREATE",
+    "description_vi": "Tạo database qua PostgreSQL Database Wizard.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/postgresql-database-wizard/",
+    "acceptance_vi": "Các bước database, người dùng và gán quyền hoàn tất trên fixture hoặc chỉ rõ dịch vụ chưa được cung cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tùy chọn PostgreSQL Database Wizard; không phải wizard MySQL."
+  },
+  {
+    "id": "CP.DATABASES.PHPPGADMIN.OPEN",
+    "group": "DATABASES",
+    "feature": "PHPPGADMIN",
+    "action": "OPEN",
+    "description_vi": "Mở phpPgAdmin để quản trị PostgreSQL được cấp quyền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/databases/phppgadmin/",
+    "acceptance_vi": "Phiên đúng tài khoản và chỉ database được cấp quyền xuất hiện; không coi công cụ PostgreSQL tùy biến của sản phẩm là phpPgAdmin.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Chỉ có khi PostgreSQL và phpPgAdmin được nhà cung cấp cung cấp."
+  },
+  {
+    "id": "CP.DOMAINS.DOMAINS.LIST",
+    "group": "DOMAINS",
+    "feature": "DOMAINS",
+    "action": "LIST",
+    "description_vi": "Xem danh sách miền với loại, document root và trạng thái HTTPS.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/",
+    "acceptance_vi": "Miền chính, miền bổ sung, subdomain và alias được phân biệt đúng; quota tính theo quy tắc hosting.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DOMAINS.CREATE_ADDON",
+    "group": "DOMAINS",
+    "feature": "DOMAINS",
+    "action": "CREATE_ADDON",
+    "description_vi": "Tạo miền bổ sung có document root độc lập.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/",
+    "acceptance_vi": "Miền fixture phục vụ đúng root riêng; không coi alias cùng root là addon website độc lập.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DOMAINS.CREATE_SUBDOMAIN",
+    "group": "DOMAINS",
+    "feature": "DOMAINS",
+    "action": "CREATE_SUBDOMAIN",
+    "description_vi": "Tạo subdomain qua giao diện Domains hiện hành.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/",
+    "acceptance_vi": "Subdomain có document root và cấu hình web đúng; không yêu cầu trang Subdomains cũ phải tồn tại ở phiên bản 138.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DOMAINS.CREATE_ALIAS",
+    "group": "DOMAINS",
+    "feature": "DOMAINS",
+    "action": "CREATE_ALIAS",
+    "description_vi": "Tạo alias chia sẻ document root của miền khác.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/",
+    "acceptance_vi": "Alias được ánh xạ cùng root; không hiện như website có root độc lập.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DOMAINS.TOGGLE_HTTPS",
+    "group": "DOMAINS",
+    "feature": "DOMAINS",
+    "action": "TOGGLE_HTTPS",
+    "description_vi": "Bật chuyển hướng Force HTTPS cho miền đủ điều kiện.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/",
+    "acceptance_vi": "Yêu cầu HTTP chuyển sang HTTPS đúng miền; miền thiếu điều kiện SSL được giải thích.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DOMAIN_DETAILS.CHANGE_ROOT",
+    "group": "DOMAINS",
+    "feature": "DOMAIN_DETAILS",
+    "action": "CHANGE_ROOT",
+    "description_vi": "Đổi document root của miền được phép.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/manage-the-domain/",
+    "acceptance_vi": "Hiển thị giới hạn với miền chính hoặc root chia sẻ; lưu đúng root mới mà không tự di chuyển dữ liệu cũ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DOMAIN_DETAILS.RENAME",
+    "group": "DOMAINS",
+    "feature": "DOMAIN_DETAILS",
+    "action": "RENAME",
+    "description_vi": "Đổi tên miền nếu loại miền và tính năng cho phép.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/manage-the-domain/",
+    "acceptance_vi": "Tên miền mới được lưu; hiển thị giới hạn với miền có ứng dụng và nhắc cập nhật DNS hoặc ứng dụng liên quan.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DOMAIN_DETAILS.REMOVE",
+    "group": "DOMAINS",
+    "feature": "DOMAIN_DETAILS",
+    "action": "REMOVE",
+    "description_vi": "Xóa miền fixture khỏi tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/domains/manage-the-domain/",
+    "acceptance_vi": "Có xác nhận và giải thích ảnh hưởng email; không hứa thao tác luôn xóa toàn bộ nội dung document root.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.REDIRECTS.CREATE",
+    "group": "DOMAINS",
+    "feature": "REDIRECTS",
+    "action": "CREATE",
+    "description_vi": "Tạo chuyển hướng 301 hoặc 302 với điều kiện www và wildcard.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/redirects/",
+    "acceptance_vi": "HTTP trả mã và Location đúng cho các URL fixture khớp; URL không khớp giữ nguyên.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.REDIRECTS.DELETE",
+    "group": "DOMAINS",
+    "feature": "REDIRECTS",
+    "action": "DELETE",
+    "description_vi": "Gỡ một redirect khỏi danh sách.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/redirects/",
+    "acceptance_vi": "Quy tắc được chọn biến mất và yêu cầu fixture không còn bị chuyển hướng bởi quy tắc đó.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.ZONE_EDITOR.LIST_RECORDS",
+    "group": "DOMAINS",
+    "feature": "ZONE_EDITOR",
+    "action": "LIST_RECORDS",
+    "description_vi": "Xem và lọc DNS record theo miền, tên hoặc loại.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "Record có tên, TTL, loại và dữ liệu đúng zone; phân biệt DNS được host ở đây với DNS authoritative bên ngoài.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.ZONE_EDITOR.ADD_RECORD",
+    "group": "DOMAINS",
+    "feature": "ZONE_EDITOR",
+    "action": "ADD_RECORD",
+    "description_vi": "Thêm một DNS record của loại được giao diện hỗ trợ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "A, AAAA, CNAME, MX, TXT, SRV hoặc CAA được kiểm tra theo loại; record fixture xuất hiện trong zone sau lưu.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.ZONE_EDITOR.EDIT_RECORD",
+    "group": "DOMAINS",
+    "feature": "ZONE_EDITOR",
+    "action": "EDIT_RECORD",
+    "description_vi": "Sửa một DNS record.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "Giá trị và TTL được lưu đúng; tên hoặc dữ liệu không hợp lệ không ghi một phần.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.ZONE_EDITOR.DELETE_RECORD",
+    "group": "DOMAINS",
+    "feature": "ZONE_EDITOR",
+    "action": "DELETE_RECORD",
+    "description_vi": "Xóa một DNS record fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "Chỉ record được chọn bị xóa; record khác của miền giữ nguyên.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.ZONE_EDITOR.RESET_ZONE",
+    "group": "DOMAINS",
+    "feature": "ZONE_EDITOR",
+    "action": "RESET_ZONE",
+    "description_vi": "Đặt lại zone DNS về cấu hình mặc định.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "Có cảnh báo mất record tùy chỉnh và phạm vi toàn zone; chỉ thực hiện ở miền fixture riêng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.DOMAINS.DNSSEC.CREATE_KEY",
+    "group": "DOMAINS",
+    "feature": "DNSSEC",
+    "action": "CREATE_KEY",
+    "description_vi": "Tạo DNSSEC key cho miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "Hiển thị key và trạng thái ký zone; chỉ khả dụng với DNS backend được hỗ trợ và cờ DNSSEC được bật.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "DNSSEC phụ thuộc nhà cung cấp, nameserver và registrar; cờ dnssec không chứng minh chuỗi tin cậy."
+  },
+  {
+    "id": "CP.DOMAINS.DNSSEC.READ_DS",
+    "group": "DOMAINS",
+    "feature": "DNSSEC",
+    "action": "READ_DS",
+    "description_vi": "Xem DS record để khai báo tại registrar.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "DS tương ứng đúng key và thuật toán; giải thích cần cập nhật registrar, không coi tạo key là chuỗi tin cậy đã hoàn tất.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "DNSSEC phụ thuộc nhà cung cấp, nameserver và registrar; cờ dnssec không chứng minh chuỗi tin cậy."
+  },
+  {
+    "id": "CP.DOMAINS.DNSSEC.DELETE_KEY",
+    "group": "DOMAINS",
+    "feature": "DNSSEC",
+    "action": "DELETE_KEY",
+    "description_vi": "Xóa DNSSEC key sau khi kiểm tra DS ở registrar.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/zone-editor/",
+    "acceptance_vi": "Có cảnh báo phối hợp DS trước khi xóa; không tự công bố DNSSEC vẫn hợp lệ khi registrar còn DS cũ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "DNSSEC phụ thuộc nhà cung cấp, nameserver và registrar; cờ dnssec không chứng minh chuỗi tin cậy."
+  },
+  {
+    "id": "CP.DOMAINS.DYNAMIC_DNS.CREATE",
+    "group": "DOMAINS",
+    "feature": "DYNAMIC_DNS",
+    "action": "CREATE",
+    "description_vi": "Tạo miền Dynamic DNS và URL cập nhật.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/dynamic-dns/",
+    "acceptance_vi": "URL được tạo cho đúng miền; được coi là bí mật và không đưa vào catalog hoặc log công khai.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tính năng Dynamic DNS phải được hosting bật."
+  },
+  {
+    "id": "CP.DOMAINS.DYNAMIC_DNS.DELETE",
+    "group": "DOMAINS",
+    "feature": "DYNAMIC_DNS",
+    "action": "DELETE",
+    "description_vi": "Xóa cấu hình miền Dynamic DNS.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/dynamic-dns/",
+    "acceptance_vi": "Cấu hình được chọn bị gỡ và URL cập nhật cũ không còn thay đổi record của cấu hình đó.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tính năng Dynamic DNS phải được hosting bật."
+  },
+  {
+    "id": "CP.EMAIL.ACCOUNTS.LIST",
+    "group": "EMAIL",
+    "feature": "ACCOUNTS",
+    "action": "LIST",
+    "description_vi": "Xem hộp thư, quota và trạng thái tài khoản email.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-accounts/",
+    "acceptance_vi": "Bộ lọc và danh sách chỉ trả về hộp thư của tài khoản; quota không giới hạn được phân biệt với giá trị rỗng.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ACCOUNTS.CREATE",
+    "group": "EMAIL",
+    "feature": "ACCOUNTS",
+    "action": "CREATE",
+    "description_vi": "Tạo hộp thư với miền, mật khẩu và quota.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-accounts/",
+    "acceptance_vi": "Hộp thư fixture được tạo đúng miền; giới hạn quota của gói và chính sách mật khẩu được áp dụng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ACCOUNT_SETTINGS.CHANGE_PASSWORD",
+    "group": "EMAIL",
+    "feature": "ACCOUNT_SETTINGS",
+    "action": "CHANGE_PASSWORD",
+    "description_vi": "Đổi mật khẩu hộp thư.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/manage-email-accounts/",
+    "acceptance_vi": "Mật khẩu mới xác thực được; mật khẩu cũ không mở được phiên mới.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ACCOUNT_SETTINGS.SET_QUOTA",
+    "group": "EMAIL",
+    "feature": "ACCOUNT_SETTINGS",
+    "action": "SET_QUOTA",
+    "description_vi": "Đổi dung lượng tối đa của hộp thư.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/manage-email-accounts/",
+    "acceptance_vi": "Quota mới được lưu và không vượt giới hạn nhà cung cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ACCOUNT_SETTINGS.SET_RESTRICTIONS",
+    "group": "EMAIL",
+    "feature": "ACCOUNT_SETTINGS",
+    "action": "SET_RESTRICTIONS",
+    "description_vi": "Đặt hạn chế đăng nhập, gửi hoặc nhận cho hộp thư.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/manage-email-accounts/",
+    "acceptance_vi": "Từng loại hạn chế được chọn áp dụng đúng và có thể gỡ; không gộp trạng thái gửi và nhận thành một cờ sai.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ACCOUNT_SETTINGS.SET_PLUS_ADDRESSING",
+    "group": "EMAIL",
+    "feature": "ACCOUNT_SETTINGS",
+    "action": "SET_PLUS_ADDRESSING",
+    "description_vi": "Chọn xử lý thư đến địa chỉ dạng user+tag.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/manage-email-accounts/",
+    "acceptance_vi": "Thư fixture đi vào folder theo tag hoặc Inbox đúng lựa chọn tài khoản.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ACCOUNT_SETTINGS.DELETE",
+    "group": "EMAIL",
+    "feature": "ACCOUNT_SETTINGS",
+    "action": "DELETE",
+    "description_vi": "Xóa hộp thư fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/manage-email-accounts/",
+    "acceptance_vi": "Có cảnh báo mất email và xác nhận; hộp thư khác không bị ảnh hưởng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.CONNECT_DEVICES.VIEW_SETTINGS",
+    "group": "EMAIL",
+    "feature": "CONNECT_DEVICES",
+    "action": "VIEW_SETTINGS",
+    "description_vi": "Xem thông số kết nối thủ công IMAP, POP3 và SMTP.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/set-up-mail-client/",
+    "acceptance_vi": "Hiển thị hostname, username, cổng và TLS đúng cấu hình; ưu tiên cấu hình bảo mật.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.CONNECT_DEVICES.DOWNLOAD_PROFILE",
+    "group": "EMAIL",
+    "feature": "CONNECT_DEVICES",
+    "action": "DOWNLOAD_PROFILE",
+    "description_vi": "Tải cấu hình tự động cho thiết bị được hỗ trợ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/set-up-mail-client/",
+    "acceptance_vi": "Profile đúng hộp thư và loại client; thiết bị không được hỗ trợ nhận hướng dẫn thủ công.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.FORWARDERS.CREATE",
+    "group": "EMAIL",
+    "feature": "FORWARDERS",
+    "action": "CREATE",
+    "description_vi": "Thêm forwarder một địa chỉ email.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/forwarders/",
+    "acceptance_vi": "Thư fixture được chuyển đến đích đúng; giải thích khác biệt với giữ bản sao trong mailbox.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.FORWARDERS.DELETE",
+    "group": "EMAIL",
+    "feature": "FORWARDERS",
+    "action": "DELETE",
+    "description_vi": "Xóa forwarder đã chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/forwarders/",
+    "acceptance_vi": "Địa chỉ nguồn không còn chuyển thư qua quy tắc bị xóa.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.FORWARDERS.CREATE_DOMAIN",
+    "group": "EMAIL",
+    "feature": "FORWARDERS",
+    "action": "CREATE_DOMAIN",
+    "description_vi": "Thêm forwarder toàn miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/forwarders/",
+    "acceptance_vi": "Ánh xạ miền được lưu và có giải thích ưu tiên so với địa chỉ đã tồn tại.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.FORWARDERS.TRACE",
+    "group": "EMAIL",
+    "feature": "FORWARDERS",
+    "action": "TRACE",
+    "description_vi": "Theo dõi đường chuyển tiếp của địa chỉ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/forwarders/",
+    "acceptance_vi": "Trace trả đường đi và kết quả định tuyến; không gửi thư thật chỉ để hiển thị trace.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ROUTING.SET_MODE",
+    "group": "EMAIL",
+    "feature": "ROUTING",
+    "action": "SET_MODE",
+    "description_vi": "Chọn Automatic, Local, Backup hoặc Remote Mail Exchanger.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-routing/",
+    "acceptance_vi": "Miền có chế độ được chọn; giải thích auto dựa DNS và đổi routing không tự cấu hình MX thay thế.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.AUTORESPONDERS.CREATE",
+    "group": "EMAIL",
+    "feature": "AUTORESPONDERS",
+    "action": "CREATE",
+    "description_vi": "Tạo trả lời tự động với nội dung, khoảng cách và lịch bắt đầu kết thúc.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/autoresponders/",
+    "acceptance_vi": "Thư fixture trong thời gian hiệu lực nhận đúng một trả lời theo interval đã đặt.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.AUTORESPONDERS.EDIT",
+    "group": "EMAIL",
+    "feature": "AUTORESPONDERS",
+    "action": "EDIT",
+    "description_vi": "Sửa nội dung hoặc lịch autoresponder.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/autoresponders/",
+    "acceptance_vi": "Cấu hình mới có hiệu lực và mốc thời gian có múi giờ rõ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.AUTORESPONDERS.DELETE",
+    "group": "EMAIL",
+    "feature": "AUTORESPONDERS",
+    "action": "DELETE",
+    "description_vi": "Xóa autoresponder fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/autoresponders/",
+    "acceptance_vi": "Thư mới không nhận trả lời từ cấu hình đã xóa.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.DEFAULT_ADDRESS.SET_DESTINATION",
+    "group": "EMAIL",
+    "feature": "DEFAULT_ADDRESS",
+    "action": "SET_DESTINATION",
+    "description_vi": "Chọn cách xử lý thư gửi tới địa chỉ không tồn tại.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/default-address/",
+    "acceptance_vi": "Thư fixture bị từ chối, loại bỏ hoặc chuyển đúng đích đã chọn; không tự tạo catch-all mặc định.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.FILTERS.CREATE",
+    "group": "EMAIL",
+    "feature": "FILTERS",
+    "action": "CREATE",
+    "description_vi": "Tạo bộ lọc cho một hộp thư với điều kiện và hành động.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-filters/",
+    "acceptance_vi": "Thư fixture khớp điều kiện thực hiện đúng hành động; phân biệt AND và OR cùng thứ tự điều kiện.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.FILTERS.TEST",
+    "group": "EMAIL",
+    "feature": "FILTERS",
+    "action": "TEST",
+    "description_vi": "Chạy thử filter bằng nội dung thư mẫu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-filters/",
+    "acceptance_vi": "Kết quả trace giải thích rule khớp và hành động, không cần gửi email tới người khác.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.FILTERS.DELETE",
+    "group": "EMAIL",
+    "feature": "FILTERS",
+    "action": "DELETE",
+    "description_vi": "Xóa bộ lọc đã chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-filters/",
+    "acceptance_vi": "Chỉ filter fixture bị xóa; luồng xử lý không còn áp dụng rule đó.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.GLOBAL_FILTERS.CREATE",
+    "group": "EMAIL",
+    "feature": "GLOBAL_FILTERS",
+    "action": "CREATE",
+    "description_vi": "Tạo bộ lọc toàn tài khoản với điều kiện và hành động.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/global-email-filters/",
+    "acceptance_vi": "Thư fixture khớp điều kiện thực hiện đúng hành động; phân biệt AND và OR cùng thứ tự điều kiện.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.GLOBAL_FILTERS.TEST",
+    "group": "EMAIL",
+    "feature": "GLOBAL_FILTERS",
+    "action": "TEST",
+    "description_vi": "Chạy thử filter bằng nội dung thư mẫu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/global-email-filters/",
+    "acceptance_vi": "Kết quả trace giải thích rule khớp và hành động, không cần gửi email tới người khác.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.GLOBAL_FILTERS.DELETE",
+    "group": "EMAIL",
+    "feature": "GLOBAL_FILTERS",
+    "action": "DELETE",
+    "description_vi": "Xóa bộ lọc đã chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/global-email-filters/",
+    "acceptance_vi": "Chỉ filter fixture bị xóa; luồng xử lý không còn áp dụng rule đó.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.DELIVERABILITY.INSPECT",
+    "group": "EMAIL",
+    "feature": "DELIVERABILITY",
+    "action": "INSPECT",
+    "description_vi": "Xem trạng thái DKIM, SPF, DMARC và PTR của miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-deliverability-in-cpanel/",
+    "acceptance_vi": "Hiển thị record hiện có, gợi ý và nơi phải sửa nếu DNS authoritative nằm ngoài máy chủ.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.DELIVERABILITY.REPAIR_DKIM",
+    "group": "EMAIL",
+    "feature": "DELIVERABILITY",
+    "action": "REPAIR_DKIM",
+    "description_vi": "Cài hoặc sửa DKIM record khi có quyền DNS.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-deliverability-in-cpanel/",
+    "acceptance_vi": "TXT DKIM khớp khóa được đề xuất; không báo đã sửa DNS ngoài quyền quản lý.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.DELIVERABILITY.EDIT_SPF",
+    "group": "EMAIL",
+    "feature": "DELIVERABILITY",
+    "action": "EDIT_SPF",
+    "description_vi": "Tùy chỉnh SPF cho nguồn gửi hợp lệ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-deliverability-in-cpanel/",
+    "acceptance_vi": "Tạo một chính sách SPF hợp lệ đúng miền; không thêm record SPF thứ hai cạnh chính sách cũ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.DELIVERABILITY.INSTALL_DMARC",
+    "group": "EMAIL",
+    "feature": "DELIVERABILITY",
+    "action": "INSTALL_DMARC",
+    "description_vi": "Thêm DMARC được gợi ý cho miền đủ điều kiện.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-deliverability-in-cpanel/",
+    "acceptance_vi": "TXT đúng _dmarc; giao diện giải thích điều kiện SPF hoặc DKIM và giá trị chính sách trước khi ghi.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.TRACK_DELIVERY.SEARCH",
+    "group": "EMAIL",
+    "feature": "TRACK_DELIVERY",
+    "action": "SEARCH",
+    "description_vi": "Tìm báo cáo gửi nhận và xem chi tiết sự kiện.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/track-delivery/",
+    "acceptance_vi": "Lọc đúng recipient và thời gian; phân biệt delivered, deferred, rejected với chưa có log; giới hạn dữ liệu thuộc tài khoản.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.MAILING_LISTS.CREATE",
+    "group": "EMAIL",
+    "feature": "MAILING_LISTS",
+    "action": "CREATE",
+    "description_vi": "Tạo mailing list với quản trị viên và chế độ riêng tư.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/mailing-lists/",
+    "acceptance_vi": "List fixture xuất hiện đúng miền và quyền quản trị thuộc người được chọn.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Mailman phải được nhà cung cấp bật; giao diện và quyền quản trị list do Mailman cung cấp."
+  },
+  {
+    "id": "CP.EMAIL.MAILING_LISTS.DELETE",
+    "group": "EMAIL",
+    "feature": "MAILING_LISTS",
+    "action": "DELETE",
+    "description_vi": "Xóa mailing list fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/mailing-lists/",
+    "acceptance_vi": "Có xác nhận; list đã xóa không tiếp tục nhận thư phân phối.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Mailman phải được nhà cung cấp bật; giao diện và quyền quản trị list do Mailman cung cấp."
+  },
+  {
+    "id": "CP.EMAIL.SPAM_FILTERS.SET_THRESHOLD",
+    "group": "EMAIL",
+    "feature": "SPAM_FILTERS",
+    "action": "SET_THRESHOLD",
+    "description_vi": "Bật SpamAssassin và đặt ngưỡng đánh dấu spam.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/spam-filters/",
+    "acceptance_vi": "Trạng thái và điểm ngưỡng được lưu; email mẫu có điểm tương ứng được đánh dấu đúng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.SPAM_FILTERS.CONFIGURE_SPAM_BOX",
+    "group": "EMAIL",
+    "feature": "SPAM_FILTERS",
+    "action": "CONFIGURE_SPAM_BOX",
+    "description_vi": "Bật chuyển thư spam vào Spam Box.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/spam-filters/",
+    "acceptance_vi": "Thư spam fixture vào folder spam của hộp thư, không bị xóa khi chỉ bật Spam Box.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.SPAM_FILTERS.SET_AUTO_DELETE",
+    "group": "EMAIL",
+    "feature": "SPAM_FILTERS",
+    "action": "SET_AUTO_DELETE",
+    "description_vi": "Đặt ngưỡng tự xóa spam.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/spam-filters/",
+    "acceptance_vi": "Có cảnh báo mất thư trước khi bật; ngưỡng auto-delete phân biệt với ngưỡng đánh dấu.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.SPAM_FILTERS.SET_ALLOW_BLOCK_LIST",
+    "group": "EMAIL",
+    "feature": "SPAM_FILTERS",
+    "action": "SET_ALLOW_BLOCK_LIST",
+    "description_vi": "Đặt danh sách email luôn cho phép hoặc chặn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/spam-filters/",
+    "acceptance_vi": "Mẫu địa chỉ được kiểm tra và cấu hình lưu đúng; không khẳng định blacklist thay thế mọi kiểm tra chống spam.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.BOXTRAPPER.CONFIGURE",
+    "group": "EMAIL",
+    "feature": "BOXTRAPPER",
+    "action": "CONFIGURE",
+    "description_vi": "Bật BoxTrapper cho hộp thư và chỉnh mẫu xác nhận.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/boxtrapper/",
+    "acceptance_vi": "Chỉ hộp thư fixture dùng challenge-response; cấu hình thời gian lưu và mẫu thư được lưu đúng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "BoxTrapper phải được hosting bật; có thể phát sinh email challenge."
+  },
+  {
+    "id": "CP.EMAIL.BOXTRAPPER.REVIEW_QUEUE",
+    "group": "EMAIL",
+    "feature": "BOXTRAPPER",
+    "action": "REVIEW_QUEUE",
+    "description_vi": "Xem hàng đợi chờ xác nhận và xử lý thư fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/boxtrapper/",
+    "acceptance_vi": "Thư được chọn có hành động phân phối hoặc xóa riêng; không gửi xác nhận tới người ngoài fixture.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "BoxTrapper phải được hosting bật; có thể phát sinh email challenge."
+  },
+  {
+    "id": "CP.EMAIL.CALENDAR_COLLECTIONS.CREATE",
+    "group": "EMAIL",
+    "feature": "CALENDAR_COLLECTIONS",
+    "action": "CREATE",
+    "description_vi": "Tạo calendar, address book hoặc task list.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/calendars-and-contacts-management/",
+    "acceptance_vi": "Collection có đúng loại và tên; không coi CalDAV và CardDAV là hộp thư IMAP.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:caldav_carddav_available",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.CALENDAR_COLLECTIONS.DELETE",
+    "group": "EMAIL",
+    "feature": "CALENDAR_COLLECTIONS",
+    "action": "DELETE",
+    "description_vi": "Xóa collection tự tạo.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/calendars-and-contacts-management/",
+    "acceptance_vi": "Có xác nhận; không cho xóa calendar hoặc address book mặc định.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:caldav_carddav_available",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.CALENDAR_SHARING.SHARE",
+    "group": "EMAIL",
+    "feature": "CALENDAR_SHARING",
+    "action": "SHARE",
+    "description_vi": "Chia sẻ lịch hoặc danh bạ với quyền được chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/calendars-and-contacts-sharing/",
+    "acceptance_vi": "Người nhận fixture chỉ có quyền đọc hoặc sửa theo cấu hình; có đường thu hồi quyền.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.CALENDAR_DELEGATION.DELEGATE",
+    "group": "EMAIL",
+    "feature": "CALENDAR_DELEGATION",
+    "action": "DELEGATE",
+    "description_vi": "Ủy quyền lịch cho người dùng khác.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/calendar-delegation/",
+    "acceptance_vi": "Delegate fixture có quyền được cấp và không tự có quyền trên lịch khác; có đường gỡ ủy quyền.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ENCRYPTION.GENERATE_KEY",
+    "group": "EMAIL",
+    "feature": "ENCRYPTION",
+    "action": "GENERATE_KEY",
+    "description_vi": "Tạo cặp khóa GnuPG cho danh tính email.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/encryption/",
+    "acceptance_vi": "Khóa có danh tính, độ dài và hạn dùng đúng lựa chọn; private key không xuất hiện trong bảng công khai.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ENCRYPTION.IMPORT_KEY",
+    "group": "EMAIL",
+    "feature": "ENCRYPTION",
+    "action": "IMPORT_KEY",
+    "description_vi": "Nhập khóa GnuPG được cung cấp.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/encryption/",
+    "acceptance_vi": "Khóa fixture được nhận diện đúng fingerprint và loại; dữ liệu không phải key bị từ chối.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.DISK_USAGE.REMOVE_MESSAGES",
+    "group": "EMAIL",
+    "feature": "DISK_USAGE",
+    "action": "REMOVE_MESSAGES",
+    "description_vi": "Xóa thư theo folder và tiêu chí dung lượng hoặc thời gian.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/email-disk-usage/",
+    "acceptance_vi": "Có xác nhận phạm vi hộp thư, folder và tiêu chí; chỉ thư fixture khớp tiêu chí bị xóa.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ADDRESS_IMPORTER.IMPORT",
+    "group": "EMAIL",
+    "feature": "ADDRESS_IMPORTER",
+    "action": "IMPORT",
+    "description_vi": "Nhập hộp thư hoặc forwarder từ CSV hoặc XLS được hỗ trợ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/address-importer/",
+    "acceptance_vi": "Ánh xạ cột đúng; dòng lỗi được báo riêng và không tạo trùng; dùng dữ liệu giả lập.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.WEBMAIL.OPEN_ROUNDCUBE",
+    "group": "EMAIL",
+    "feature": "WEBMAIL",
+    "action": "OPEN_ROUNDCUBE",
+    "description_vi": "Mở Roundcube từ Webmail hoặc Check Email.",
+    "doc_url": "https://docs.cpanel.net/webmail/the-webmail-interface/",
+    "acceptance_vi": "Phiên mở đúng hộp thư; không coi Roundcube là giao diện quản lý hosting cPanel.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.WEBMAIL.READ_MESSAGE",
+    "group": "EMAIL",
+    "feature": "WEBMAIL",
+    "action": "READ_MESSAGE",
+    "description_vi": "Đọc thư fixture trong Roundcube.",
+    "doc_url": "https://docs.cpanel.net/webmail/the-webmail-interface/",
+    "acceptance_vi": "Nội dung và header thuộc đúng hộp thư; thư không bị gửi hay chuyển tiếp bởi thao tác đọc.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.WEBMAIL.COMPOSE_SEND",
+    "group": "EMAIL",
+    "feature": "WEBMAIL",
+    "action": "COMPOSE_SEND",
+    "description_vi": "Soạn và gửi thư thử qua Roundcube tới hộp thư fixture.",
+    "doc_url": "https://docs.cpanel.net/webmail/the-webmail-interface/",
+    "acceptance_vi": "Thư xuất hiện ở Sent và tới mailbox fixture; lỗi SMTP được hiển thị, không gửi tới người dùng thật.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.EMAIL.ARCHIVE.CONFIGURE",
+    "group": "EMAIL",
+    "feature": "ARCHIVE",
+    "action": "CONFIGURE",
+    "description_vi": "Cấu hình lưu trữ email theo miền và thời gian giữ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/archive/",
+    "acceptance_vi": "Phân biệt archive với backup hoặc folder Sent; thay đổi có phạm vi miền rõ và kiểm tra dung lượng.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P2",
+    "optional_or_legacy": "Email Archiving phải được nhà cung cấp bật."
+  },
+  {
+    "id": "CP.EMAIL.GREYLISTING.TOGGLE",
+    "group": "EMAIL",
+    "feature": "GREYLISTING",
+    "action": "TOGGLE",
+    "description_vi": "Bật hoặc tắt greylisting theo miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/email/configure-greylisting/",
+    "acceptance_vi": "Trạng thái lưu đúng miền; giải thích có thể trì hoãn lần gửi đầu từ nguồn chưa tin cậy.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Chỉ khi nhà cung cấp bật Greylisting."
+  },
+  {
+    "id": "CP.SECURITY.SSH_KEYS.GENERATE",
+    "group": "SECURITY",
+    "feature": "SSH_KEYS",
+    "action": "GENERATE",
+    "description_vi": "Tạo cặp khóa SSH có passphrase.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssh-access/",
+    "acceptance_vi": "Khóa fixture xuất hiện đúng loại và kích thước; private key chỉ được hiển thị qua hành động riêng có kiểm soát.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:ssh_access_policy",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSH_KEYS.IMPORT",
+    "group": "SECURITY",
+    "feature": "SSH_KEYS",
+    "action": "IMPORT",
+    "description_vi": "Nhập public key hoặc private key SSH.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssh-access/",
+    "acceptance_vi": "Khóa được nhận dạng đúng và không được tự authorize nếu chưa chọn thao tác đó.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:ssh_access_policy",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSH_KEYS.AUTHORIZE",
+    "group": "SECURITY",
+    "feature": "SSH_KEYS",
+    "action": "AUTHORIZE",
+    "description_vi": "Authorize public key cho SSH của tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssh-access/",
+    "acceptance_vi": "Trạng thái authorized được lưu; giải thích quyền shell do nhà cung cấp kiểm soát và FTP subaccount không tự có SFTP.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:ssh_access_policy",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSH_KEYS.DEAUTHORIZE",
+    "group": "SECURITY",
+    "feature": "SSH_KEYS",
+    "action": "DEAUTHORIZE",
+    "description_vi": "Thu hồi authorize của public key.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssh-access/",
+    "acceptance_vi": "Key không mở được phiên SSH mới sau thu hồi; đây là tiêu chí để cha kiểm thử, không yêu cầu chạy SSH trong survey.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:ssh_access_policy",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSH_KEYS.DELETE",
+    "group": "SECURITY",
+    "feature": "SSH_KEYS",
+    "action": "DELETE",
+    "description_vi": "Xóa một SSH key fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssh-access/",
+    "acceptance_vi": "Key biến mất đúng phạm vi; có cảnh báo nếu key đang dùng cho Git hoặc ứng dụng.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:ssh_access_policy",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_TLS.GENERATE_PRIVATE_KEY",
+    "group": "SECURITY",
+    "feature": "SSL_TLS",
+    "action": "GENERATE_PRIVATE_KEY",
+    "description_vi": "Tạo private key SSL/TLS.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls/",
+    "acceptance_vi": "Key có thuật toán và độ dài được hỗ trợ; không xuất private key vào báo cáo hoặc catalog.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_TLS.GENERATE_CSR",
+    "group": "SECURITY",
+    "feature": "SSL_TLS",
+    "action": "GENERATE_CSR",
+    "description_vi": "Tạo CSR cho miền và khóa đã chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls/",
+    "acceptance_vi": "CSR có subject và SAN đúng dữ liệu fixture, tương ứng đúng private key.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_TLS.UPLOAD_CERTIFICATE",
+    "group": "SECURITY",
+    "feature": "SSL_TLS",
+    "action": "UPLOAD_CERTIFICATE",
+    "description_vi": "Nhập certificate PEM.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls/",
+    "acceptance_vi": "Certificate hợp lệ được nhận diện đúng miền và hạn dùng; định dạng sai bị báo lỗi.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_TLS.INSTALL_CERTIFICATE",
+    "group": "SECURITY",
+    "feature": "SSL_TLS",
+    "action": "INSTALL_CERTIFICATE",
+    "description_vi": "Cài certificate, private key và CA bundle cho website.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls/",
+    "acceptance_vi": "Chứng chỉ phục vụ đúng vhost, chain hợp lệ và khớp khóa; không tác động vhost khác.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_TLS.UNINSTALL_CERTIFICATE",
+    "group": "SECURITY",
+    "feature": "SSL_TLS",
+    "action": "UNINSTALL_CERTIFICATE",
+    "description_vi": "Gỡ chứng chỉ khỏi website fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls/",
+    "acceptance_vi": "Có cảnh báo ảnh hưởng HTTPS; chỉ cấu hình SSL của website được chọn bị gỡ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_STATUS.INSPECT",
+    "group": "SECURITY",
+    "feature": "SSL_STATUS",
+    "action": "INSPECT",
+    "description_vi": "Xem trạng thái chứng chỉ và lọc miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls-status/",
+    "acceptance_vi": "Phân biệt self-signed, hết hạn, không khớp tên, AutoSSL và chứng chỉ trả phí theo dữ liệu thực.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:autossl_enabled"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_STATUS.RUN_AUTOSSL",
+    "group": "SECURITY",
+    "feature": "SSL_STATUS",
+    "action": "RUN_AUTOSSL",
+    "description_vi": "Yêu cầu AutoSSL kiểm tra và cấp chứng chỉ cho miền đủ điều kiện.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls-status/",
+    "acceptance_vi": "Theo dõi kết quả DCV và lỗi; job được xếp hàng không được báo là chứng chỉ đã cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:autossl_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SSL_STATUS.SET_AUTOSSL_EXCLUSION",
+    "group": "SECURITY",
+    "feature": "SSL_STATUS",
+    "action": "SET_AUTOSSL_EXCLUSION",
+    "description_vi": "Đưa miền vào hoặc loại miền khỏi AutoSSL.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ssl-tls-status/",
+    "acceptance_vi": "Trạng thái include hoặc exclude được lưu riêng theo miền và không tự hủy certificate đang cài.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:autossl_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.HOTLINK.CONFIGURE",
+    "group": "SECURITY",
+    "feature": "HOTLINK",
+    "action": "CONFIGURE",
+    "description_vi": "Bật bảo vệ hotlink với referrer, đuôi tệp và xử lý direct request.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/hotlink-protection/",
+    "acceptance_vi": "URL fixture có referrer được phép tải được; referrer bị chặn nhận kết quả theo cấu hình.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.LEECH.CONFIGURE",
+    "group": "SECURITY",
+    "feature": "LEECH",
+    "action": "CONFIGURE",
+    "description_vi": "Cấu hình Leech Protection cho thư mục có mật khẩu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/leech-protection/",
+    "acceptance_vi": "Ngưỡng, redirect và thông báo được lưu đúng thư mục; có thể tắt bảo vệ sau kiểm thử fixture.",
+    "dependencies": [
+      "account:authenticated",
+      "directory:http_auth_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.IP_BLOCKER.BLOCK",
+    "group": "SECURITY",
+    "feature": "IP_BLOCKER",
+    "action": "BLOCK",
+    "description_vi": "Chặn IP hoặc dải IP truy cập website.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ip-blocker/",
+    "acceptance_vi": "IP fixture hợp lệ được thêm đúng danh sách; không dùng IP quản trị hay IP mẫu dùng chung cho kiểm thử.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.IP_BLOCKER.UNBLOCK",
+    "group": "SECURITY",
+    "feature": "IP_BLOCKER",
+    "action": "UNBLOCK",
+    "description_vi": "Gỡ một IP hoặc dải IP bị chặn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/ip-blocker/",
+    "acceptance_vi": "Chỉ mục đã chọn bị gỡ và cấu hình không còn chặn nguồn fixture đó.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.MODSECURITY.TOGGLE_DOMAIN",
+    "group": "SECURITY",
+    "feature": "MODSECURITY",
+    "action": "TOGGLE_DOMAIN",
+    "description_vi": "Bật hoặc tắt ModSecurity cho một miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/modsecurity/",
+    "acceptance_vi": "Trạng thái đúng miền sau tải lại; không suy diễn cờ modsecurity tắt trên sample là cPanel không có chức năng này.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": "Cần ModSecurity được cài và nhà cung cấp bật Domain Manager; inventory sample ghi feature flag false."
+  },
+  {
+    "id": "CP.SECURITY.MODSECURITY.TOGGLE_ALL",
+    "group": "SECURITY",
+    "feature": "MODSECURITY",
+    "action": "TOGGLE_ALL",
+    "description_vi": "Bật hoặc tắt ModSecurity cho mọi miền tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/modsecurity/",
+    "acceptance_vi": "Có cảnh báo phạm vi toàn tài khoản và xác nhận trước khi đổi hàng loạt.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_account_or_domain",
+      "test:explicit_global_change_authorization"
+    ],
+    "risk": "global",
+    "priority": "P2",
+    "optional_or_legacy": "Cần ModSecurity được cài và nhà cung cấp bật Domain Manager; inventory sample ghi feature flag false."
+  },
+  {
+    "id": "CP.SECURITY.MFA.ENROLL",
+    "group": "SECURITY",
+    "feature": "MFA",
+    "action": "ENROLL",
+    "description_vi": "Thiết lập 2FA bằng QR hoặc key thủ công rồi xác minh TOTP.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/two-factor-authentication-for-cpanel/",
+    "acceptance_vi": "Chỉ bật sau khi mã xác nhận hợp lệ; QR và secret không được ghi log công khai.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:two_factor_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.MFA.RECONFIGURE",
+    "group": "SECURITY",
+    "feature": "MFA",
+    "action": "RECONFIGURE",
+    "description_vi": "Thay cấu hình TOTP hiện hành.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/two-factor-authentication-for-cpanel/",
+    "acceptance_vi": "Có cảnh báo cấu hình cũ mất hiệu lực và các cửa sổ khác đăng xuất; mã từ secret mới xác thực được.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:two_factor_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.MFA.DISABLE",
+    "group": "SECURITY",
+    "feature": "MFA",
+    "action": "DISABLE",
+    "description_vi": "Gỡ 2FA khỏi tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/two-factor-authentication-for-cpanel/",
+    "acceptance_vi": "Có xác nhận và trạng thái chuyển sang tắt; thao tác chỉ dành tài khoản fixture được phép.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:two_factor_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.API_TOKENS.CREATE",
+    "group": "SECURITY",
+    "feature": "API_TOKENS",
+    "action": "CREATE",
+    "description_vi": "Tạo API token cho tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/manage-api-tokens-in-cpanel/",
+    "acceptance_vi": "Token chỉ hiển thị lúc tạo, có tên và thời hạn nếu giao diện hỗ trợ; không gán giả mô hình scope mà cPanel không cung cấp.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.API_TOKENS.REVOKE",
+    "group": "SECURITY",
+    "feature": "API_TOKENS",
+    "action": "REVOKE",
+    "description_vi": "Thu hồi API token fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/manage-api-tokens-in-cpanel/",
+    "acceptance_vi": "Token không còn xác thực được cho yêu cầu mới; token khác không bị thu hồi.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SECURITY.SECURITY_POLICY.UPDATE_QUESTIONS",
+    "group": "SECURITY",
+    "feature": "SECURITY_POLICY",
+    "action": "UPDATE_QUESTIONS",
+    "description_vi": "Cập nhật câu hỏi và câu trả lời bảo mật.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/security-policy/",
+    "acceptance_vi": "Luồng yêu cầu xác nhận đáp án; chỉ xuất hiện khi hosting áp chính sách IP được xác minh.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P3",
+    "optional_or_legacy": "Chỉ có khi hosting giới hạn đăng nhập theo verified IP; không phải thiết lập mặc định."
+  },
+  {
+    "id": "CP.SECURITY.SECURITY_POLICY.MANAGE_TRUSTED_IP",
+    "group": "SECURITY",
+    "feature": "SECURITY_POLICY",
+    "action": "MANAGE_TRUSTED_IP",
+    "description_vi": "Thêm hoặc gỡ IP được công nhận cho câu hỏi bảo mật.",
+    "doc_url": "https://docs.cpanel.net/cpanel/security/security-policy/",
+    "acceptance_vi": "IP được lưu đúng; giải thích IP tin cậy bỏ qua câu hỏi, không có nghĩa bỏ qua mọi lớp MFA.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P3",
+    "optional_or_legacy": "Chỉ có khi hosting giới hạn đăng nhập theo verified IP; không phải thiết lập mặc định."
+  },
+  {
+    "id": "CP.METRICS.VISITORS.VIEW",
+    "group": "METRICS",
+    "feature": "VISITORS",
+    "action": "VIEW",
+    "description_vi": "Xem lượt truy cập mới nhất theo miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/visitors/",
+    "acceptance_vi": "Dòng log có IP, URL, thời gian, HTTP status và user agent được cung cấp; không nhầm request với người dùng duy nhất.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.METRICS.ERRORS.VIEW",
+    "group": "METRICS",
+    "feature": "ERRORS",
+    "action": "VIEW",
+    "description_vi": "Xem lỗi web gần đây của tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/errors/",
+    "acceptance_vi": "Lỗi có đường dẫn và thời gian tương ứng; phân biệt giới hạn log với website không phát sinh lỗi.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.METRICS.BANDWIDTH.VIEW",
+    "group": "METRICS",
+    "feature": "BANDWIDTH",
+    "action": "VIEW",
+    "description_vi": "Xem băng thông theo thời gian, miền và dịch vụ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/bandwidth/",
+    "acceptance_vi": "Có đơn vị, khoảng thời gian và múi giờ; giải thích những loại traffic cPanel không ghi vào biểu đồ.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.METRICS.RAW_ACCESS.DOWNLOAD",
+    "group": "METRICS",
+    "feature": "RAW_ACCESS",
+    "action": "DOWNLOAD",
+    "description_vi": "Tải access log hiện tại hoặc đã lưu trữ của miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/raw-access/",
+    "acceptance_vi": "Archive mở được và chỉ chứa log đúng miền, đúng kỳ được chọn.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.METRICS.RAW_ACCESS.CONFIGURE_ARCHIVING",
+    "group": "METRICS",
+    "feature": "RAW_ACCESS",
+    "action": "CONFIGURE_ARCHIVING",
+    "description_vi": "Đặt lưu trữ log vào home và xóa log tháng trước theo lựa chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/raw-access/",
+    "acceptance_vi": "Cấu hình được lưu và có giải thích tác động dung lượng, thời gian giữ log.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.METRICS.AWSTATS.VIEW",
+    "group": "METRICS",
+    "feature": "AWSTATS",
+    "action": "VIEW",
+    "description_vi": "Xem báo cáo AWStats của một miền theo kỳ có dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/awstats/",
+    "acceptance_vi": "Đúng miền và tháng; không coi bộ thống kê chưa được hosting bật hoặc chưa sinh log là báo cáo đã hoàn thành.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Bộ phân tích thống kê tùy nhà cung cấp; có trang tài liệu không chứng minh đã bật trên sample."
+  },
+  {
+    "id": "CP.METRICS.WEBALIZER.VIEW",
+    "group": "METRICS",
+    "feature": "WEBALIZER",
+    "action": "VIEW",
+    "description_vi": "Xem báo cáo Webalizer của một miền theo kỳ có dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/webalizer/",
+    "acceptance_vi": "Đúng miền và tháng; không coi bộ thống kê chưa được hosting bật hoặc chưa sinh log là báo cáo đã hoàn thành.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Bộ phân tích thống kê tùy nhà cung cấp; có trang tài liệu không chứng minh đã bật trên sample."
+  },
+  {
+    "id": "CP.METRICS.ANALOG.VIEW",
+    "group": "METRICS",
+    "feature": "ANALOG",
+    "action": "VIEW",
+    "description_vi": "Xem báo cáo Analog của một miền theo kỳ có dữ liệu.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/analog-stats/",
+    "acceptance_vi": "Đúng miền và tháng; không coi bộ thống kê chưa được hosting bật hoặc chưa sinh log là báo cáo đã hoàn thành.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Bộ phân tích thống kê tùy nhà cung cấp; có trang tài liệu không chứng minh đã bật trên sample."
+  },
+  {
+    "id": "CP.METRICS.WEBALIZER_FTP.VIEW",
+    "group": "METRICS",
+    "feature": "WEBALIZER_FTP",
+    "action": "VIEW",
+    "description_vi": "Xem thống kê FTP bằng Webalizer FTP.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/webalizer-ftp/",
+    "acceptance_vi": "Báo cáo FTP không bị thay bằng HTTP; trạng thái thiếu FTP logging được giải thích.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": "Cần FTP và bộ thống kê tương ứng được cung cấp."
+  },
+  {
+    "id": "CP.METRICS.METRICS_EDITOR.SELECT_PROGRAMS",
+    "group": "METRICS",
+    "feature": "METRICS_EDITOR",
+    "action": "SELECT_PROGRAMS",
+    "description_vi": "Chọn chương trình thống kê cho miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/metrics-editor/",
+    "acceptance_vi": "Chỉ hiện các bộ hosting cho phép người dùng chọn và lưu đúng lựa chọn.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Nhà cung cấp phải cho phép thay đổi statistics programs."
+  },
+  {
+    "id": "CP.METRICS.RESOURCE_USAGE.VIEW",
+    "group": "METRICS",
+    "feature": "RESOURCE_USAGE",
+    "action": "VIEW",
+    "description_vi": "Xem CPU, kết nối đồng thời và giới hạn tài nguyên CloudLinux.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/cpu-and-concurrent-connection-usage/",
+    "acceptance_vi": "Chỉ hiển thị metric nhà cung cấp có dữ liệu; phân biệt lỗi giới hạn với dữ liệu chưa có; không gọi LVE là tính năng cốt lõi mọi cPanel.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:cloudlinux_installed"
+    ],
+    "risk": "read",
+    "priority": "P1",
+    "optional_or_legacy": "Vendor integration: chỉ có trên CloudLinux, cần thành phần quản lý tài nguyên của nhà cung cấp."
+  },
+  {
+    "id": "CP.METRICS.SITE_QUALITY.VIEW",
+    "group": "METRICS",
+    "feature": "SITE_QUALITY",
+    "action": "VIEW",
+    "description_vi": "Mở Site Quality Monitoring và xem phát hiện theo website.",
+    "doc_url": "https://docs.cpanel.net/cpanel/metrics/site-quality-monitoring/",
+    "acceptance_vi": "Có trạng thái subscription, điểm và loại lỗi; không coi điểm site monitor là dữ liệu CPU của máy chủ.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": "Tích hợp Site Quality Monitoring/koality có subscription và giới hạn gói; không mặc định mọi tài khoản đều có."
+  },
+  {
+    "id": "CP.SOFTWARE.MULTIPHP.VIEW_VERSIONS",
+    "group": "SOFTWARE",
+    "feature": "MULTIPHP",
+    "action": "VIEW_VERSIONS",
+    "description_vi": "Xem phiên bản PHP theo miền và trạng thái kế thừa.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/multiphp-manager-for-cpanel/",
+    "acceptance_vi": "Danh sách chỉ gồm PHP mà hosting cài; PHP/MySQL thuộc nền tảng hosting, không tự suy ra có mọi runtime tùy biến.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SOFTWARE.MULTIPHP.SET_VERSION",
+    "group": "SOFTWARE",
+    "feature": "MULTIPHP",
+    "action": "SET_VERSION",
+    "description_vi": "Đổi phiên bản PHP cho miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/multiphp-manager-for-cpanel/",
+    "acceptance_vi": "Giá trị mới được lưu theo miền và request fixture chạy đúng phiên bản; phiên bản chưa cài không được đề nghị.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SOFTWARE.PHP_INI.EDIT_BASIC",
+    "group": "SOFTWARE",
+    "feature": "PHP_INI",
+    "action": "EDIT_BASIC",
+    "description_vi": "Sửa PHP directive bằng Basic Mode.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/multiphp-ini-editor-for-cpanel/",
+    "acceptance_vi": "Giá trị hợp lệ được lưu cho đúng location và có hiệu lực theo handler; directive bị khóa được giải thích.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SOFTWARE.PHP_INI.EDIT_RAW",
+    "group": "SOFTWARE",
+    "feature": "PHP_INI",
+    "action": "EDIT_RAW",
+    "description_vi": "Sửa cấu hình PHP bằng Editor Mode.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/multiphp-ini-editor-for-cpanel/",
+    "acceptance_vi": "Cấu hình được lưu đúng phạm vi; cú pháp hoặc giá trị sai được báo rõ, không khẳng định mọi directive đều thay được.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SOFTWARE.PEAR.INSTALL",
+    "group": "SOFTWARE",
+    "feature": "PEAR",
+    "action": "INSTALL",
+    "description_vi": "Tìm và cài một PHP PEAR package vào tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/php-pear-packages/",
+    "acceptance_vi": "Package fixture có phiên bản và include path đúng; phân biệt module của tài khoản với module hệ thống.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P3",
+    "optional_or_legacy": "Phụ thuộc PHP, PEAR và feature modules-php-pear được nhà cung cấp cung cấp."
+  },
+  {
+    "id": "CP.SOFTWARE.PERL.INSTALL",
+    "group": "SOFTWARE",
+    "feature": "PERL",
+    "action": "INSTALL",
+    "description_vi": "Tìm và cài Perl module trong tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/perl-modules/",
+    "acceptance_vi": "Module fixture xuất hiện ở danh sách installed với include path đúng; module hệ thống không bị chỉnh.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P3",
+    "optional_or_legacy": "Phụ thuộc Perl và feature modules-perl do nhà cung cấp bật."
+  },
+  {
+    "id": "CP.SOFTWARE.PASSENGER.REGISTER",
+    "group": "SOFTWARE",
+    "feature": "PASSENGER",
+    "action": "REGISTER",
+    "description_vi": "Đăng ký ứng dụng Node.js, Python hoặc Ruby với Passenger.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/application-manager/",
+    "acceptance_vi": "Ứng dụng fixture có domain, base URL, source path và mode đúng; chỉ runtime và package hosting cài mới được nhận.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Cần Application Manager, Passenger và runtime do hosting cài; sample flag passengerapps=false. Không đồng nhất với CloudLinux Selector hoặc runtime custom của sản phẩm."
+  },
+  {
+    "id": "CP.SOFTWARE.PASSENGER.INSTALL_DEPENDENCIES",
+    "group": "SOFTWARE",
+    "feature": "PASSENGER",
+    "action": "INSTALL_DEPENDENCIES",
+    "description_vi": "Chạy Enable Dependencies cho ứng dụng Node.js.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/application-manager/",
+    "acceptance_vi": "npm dependencies được xử lý cho đúng ứng dụng và lỗi cài đặt hiển thị trong log.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Cần Application Manager, Passenger và runtime do hosting cài; sample flag passengerapps=false. Không đồng nhất với CloudLinux Selector hoặc runtime custom của sản phẩm."
+  },
+  {
+    "id": "CP.SOFTWARE.PASSENGER.UNREGISTER",
+    "group": "SOFTWARE",
+    "feature": "PASSENGER",
+    "action": "UNREGISTER",
+    "description_vi": "Gỡ đăng ký ứng dụng khỏi Application Manager.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/application-manager/",
+    "acceptance_vi": "Ứng dụng ngừng được Passenger phục vụ; giải thích unregister không tự xóa mã nguồn.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Cần Application Manager, Passenger và runtime do hosting cài; sample flag passengerapps=false. Không đồng nhất với CloudLinux Selector hoặc runtime custom của sản phẩm."
+  },
+  {
+    "id": "CP.SOFTWARE.RUBY_RAILS.CLASSIFY_REMOVED",
+    "group": "SOFTWARE",
+    "feature": "RUBY_RAILS",
+    "action": "CLASSIFY_REMOVED",
+    "description_vi": "Ghi nhận Ruby on Rails interface cũ đã bị loại bỏ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/ruby-on-rails/",
+    "acceptance_vi": "Checklist phiên bản 138 không yêu cầu UI cũ xuất hiện; nếu cần Ruby dùng Passenger hoặc giải pháp tùy chọn được ghi riêng.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": "Legacy: giao diện Ruby on Rails bị loại bỏ từ cPanel & WHM 136; không phải core hiện hành."
+  },
+  {
+    "id": "CP.SOFTWARE.RUBYGEMS.CLASSIFY_REMOVED",
+    "group": "SOFTWARE",
+    "feature": "RUBYGEMS",
+    "action": "CLASSIFY_REMOVED",
+    "description_vi": "Ghi nhận RubyGems interface cũ đã bị loại bỏ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/rubygems/",
+    "acceptance_vi": "Cờ hoặc tài liệu cũ không được dùng để xác nhận có trình cài RubyGems hiện hành trên 138.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": "Legacy: giao diện RubyGems bị loại bỏ từ 136."
+  },
+  {
+    "id": "CP.SOFTWARE.SITE_SOFTWARE.CLASSIFY_REMOVED",
+    "group": "SOFTWARE",
+    "feature": "SITE_SOFTWARE",
+    "action": "CLASSIFY_REMOVED",
+    "description_vi": "Ghi nhận Site Software/cPAddons đã bị loại bỏ.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/site-software/",
+    "acceptance_vi": "Không yêu cầu cPAddons, Fantastico, forum hay CGI demo cổ như core cPanel 138 chỉ vì còn tên flag.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": "Legacy: Site Software bị loại bỏ từ 126; các phần mềm cPAddon do bên thứ ba phát triển."
+  },
+  {
+    "id": "CP.SOFTWARE.OPTIMIZE.SET_COMPRESSION",
+    "group": "SOFTWARE",
+    "feature": "OPTIMIZE",
+    "action": "SET_COMPRESSION",
+    "description_vi": "Đặt nén nội dung cho website bằng Optimize Website.",
+    "doc_url": "https://docs.cpanel.net/cpanel/software/optimize-website/",
+    "acceptance_vi": "Có lựa chọn tắt, mọi nội dung hoặc MIME cụ thể; kiểm tra Content-Encoding trên tài nguyên fixture đủ điều kiện.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:apache_compression_available",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.SOFTWARE.WP_TOOLKIT.INSTALL_WORDPRESS",
+    "group": "SOFTWARE",
+    "feature": "WP_TOOLKIT",
+    "action": "INSTALL_WORDPRESS",
+    "description_vi": "Cài WordPress bằng WP Toolkit.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/wp-toolkit-for-cpanel/",
+    "acceptance_vi": "Instance fixture có URL, database và tài khoản quản trị riêng; chỉ hiện thao tác được license và feature cho phép.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Plugin chính thức WP Toolkit cần được cài/bật; các tính năng Deluxe phụ thuộc license. Trang cPanel dẫn sang tài liệu WP Toolkit chi tiết."
+  },
+  {
+    "id": "CP.SOFTWARE.WP_TOOLKIT.MANAGE_INSTANCE",
+    "group": "SOFTWARE",
+    "feature": "WP_TOOLKIT",
+    "action": "MANAGE_INSTANCE",
+    "description_vi": "Mở chi tiết WordPress được WP Toolkit nhận diện.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/wp-toolkit-for-cpanel/",
+    "acceptance_vi": "Đúng phiên bản, plugin, theme và trạng thái; phân biệt truy cập quản lý với khẳng định đã tự cập nhật thành công.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Plugin chính thức WP Toolkit cần được cài/bật; các tính năng Deluxe phụ thuộc license. Trang cPanel dẫn sang tài liệu WP Toolkit chi tiết."
+  },
+  {
+    "id": "CP.SOFTWARE.SITEJET.CREATE_SITE",
+    "group": "SOFTWARE",
+    "feature": "SITEJET",
+    "action": "CREATE_SITE",
+    "description_vi": "Mở Sitejet Builder để tạo website.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/sitejet-builder/",
+    "acceptance_vi": "Chỉ miền đủ điều kiện được chọn; shared document root, redirect hoặc quota được giải thích thay vì ghi đè website khác.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tích hợp Sitejet cần nhà cung cấp bật và đáp ứng điều kiện sản phẩm; không đồng nhất với editor HTML nội bộ."
+  },
+  {
+    "id": "CP.SOFTWARE.SITEJET.PUBLISH_SITE",
+    "group": "SOFTWARE",
+    "feature": "SITEJET",
+    "action": "PUBLISH_SITE",
+    "description_vi": "Xuất bản website fixture từ Sitejet Builder.",
+    "doc_url": "https://docs.cpanel.net/cpanel/domains/sitejet-builder/",
+    "acceptance_vi": "Website xuất bản vào đúng miền và root; nêu rõ Sitejet là tích hợp builder và chỉ thao tác trong fixture được cho phép.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tích hợp Sitejet cần nhà cung cấp bật và đáp ứng điều kiện sản phẩm; không đồng nhất với editor HTML nội bộ."
+  },
+  {
+    "id": "CP.SOFTWARE.NODE_HOSTING.DEPLOY_GIT",
+    "group": "SOFTWARE",
+    "feature": "NODE_HOSTING",
+    "action": "DEPLOY_GIT",
+    "description_vi": "Triển khai Node.js app từ Git repository qua Meridian.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/websites/deploy-a-website-with-nodejs/",
+    "acceptance_vi": "Chỉ khi Web Apps được bật; xác thực public/private repo đúng cách và chỉ báo thành công khi app có kết quả triển khai thực.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:web_apps_enabled",
+      "provider:nodejs_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tính năng chính thức Meridian AI App Hosting/Web Apps trong tài liệu hiện hành; provider phải bật Node.js và quota. Khác Passenger, CloudLinux Selector và các runtime custom của sản phẩm."
+  },
+  {
+    "id": "CP.SOFTWARE.NODE_HOSTING.DEPLOY_ZIP",
+    "group": "SOFTWARE",
+    "feature": "NODE_HOSTING",
+    "action": "DEPLOY_ZIP",
+    "description_vi": "Triển khai Node.js app từ ZIP qua Meridian.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/websites/deploy-a-website-with-nodejs/",
+    "acceptance_vi": "ZIP fixture được dựng và phục vụ đúng domain; lỗi thiếu output directory được hiển thị.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:web_apps_enabled",
+      "provider:nodejs_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Tính năng chính thức Meridian AI App Hosting/Web Apps trong tài liệu hiện hành; provider phải bật Node.js và quota. Khác Passenger, CloudLinux Selector và các runtime custom của sản phẩm."
+  },
+  {
+    "id": "CP.SOFTWARE.NODE_APP.REDEPLOY",
+    "group": "SOFTWARE",
+    "feature": "NODE_APP",
+    "action": "REDEPLOY",
+    "description_vi": "Dựng và triển khai lại app Node.js theo cấu hình hiện tại.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/websites/manage-a-nodejs-app/",
+    "acceptance_vi": "Phân biệt Redeploy với Restart; lỗi Git history hoặc key passphrase được báo đúng và không đánh dấu thành công giả.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:web_apps_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Meridian Web Apps chính thức, tùy provider và quota; không chứng minh sample đã dùng được từ cờ webapp hay ea_podman."
+  },
+  {
+    "id": "CP.SOFTWARE.NODE_APP.SET_ENVIRONMENT",
+    "group": "SOFTWARE",
+    "feature": "NODE_APP",
+    "action": "SET_ENVIRONMENT",
+    "description_vi": "Đặt biến môi trường ứng dụng Node.js.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/websites/manage-a-nodejs-app/",
+    "acceptance_vi": "Tên biến được kiểm tra; PORT bị dành riêng; giá trị được che; giải thích cần redeploy để áp dụng cấu hình.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:web_apps_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Meridian Web Apps chính thức, tùy provider và quota; không chứng minh sample đã dùng được từ cờ webapp hay ea_podman."
+  },
+  {
+    "id": "CP.SOFTWARE.NODE_APP.VIEW_LOGS",
+    "group": "SOFTWARE",
+    "feature": "NODE_APP",
+    "action": "VIEW_LOGS",
+    "description_vi": "Xem hoặc tải log của một Node.js app.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/websites/manage-a-nodejs-app/",
+    "acceptance_vi": "Chỉ log của ứng dụng đã chọn xuất hiện và tải được; không ghi secret fixture vào báo cáo.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:web_apps_enabled"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Meridian Web Apps chính thức, tùy provider và quota; không chứng minh sample đã dùng được từ cờ webapp hay ea_podman."
+  },
+  {
+    "id": "CP.SOFTWARE.NODE_APP.DELETE",
+    "group": "SOFTWARE",
+    "feature": "NODE_APP",
+    "action": "DELETE",
+    "description_vi": "Xóa Node.js app fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/meridian/websites/manage-a-nodejs-app/",
+    "acceptance_vi": "Có xác nhận tên và lựa chọn database rõ ràng; phân biệt database do app tạo với database liên kết và tác động lên domain.",
+    "dependencies": [
+      "account:authenticated",
+      "provider:web_apps_enabled",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Meridian Web Apps chính thức, tùy provider và quota; không chứng minh sample đã dùng được từ cờ webapp hay ea_podman."
+  },
+  {
+    "id": "CP.ADVANCED.CRON.CREATE",
+    "group": "ADVANCED",
+    "feature": "CRON",
+    "action": "CREATE",
+    "description_vi": "Tạo cron job với lịch và lệnh của tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/cron-jobs/",
+    "acceptance_vi": "Lịch hợp lệ được lưu; lệnh fixture chạy theo tài khoản; giải thích PATH và đường dẫn tuyệt đối.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.CRON.EDIT",
+    "group": "ADVANCED",
+    "feature": "CRON",
+    "action": "EDIT",
+    "description_vi": "Sửa lịch hoặc lệnh của cron job.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/cron-jobs/",
+    "acceptance_vi": "Chỉ job fixture được sửa và giá trị mới tồn tại sau tải lại.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.CRON.DELETE",
+    "group": "ADVANCED",
+    "feature": "CRON",
+    "action": "DELETE",
+    "description_vi": "Xóa một cron job.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/cron-jobs/",
+    "acceptance_vi": "Job được chọn không còn trong crontab và không tiếp tục chạy.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.CRON.SET_EMAIL",
+    "group": "ADVANCED",
+    "feature": "CRON",
+    "action": "SET_EMAIL",
+    "description_vi": "Đặt địa chỉ nhận output cron hoặc tắt thông báo.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/cron-jobs/",
+    "acceptance_vi": "Cấu hình được lưu đúng; không gửi output thử đến địa chỉ ngoài fixture.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.TRACK_DNS.LOOKUP",
+    "group": "ADVANCED",
+    "feature": "TRACK_DNS",
+    "action": "LOOKUP",
+    "description_vi": "Tra cứu DNS bằng Domain Lookup.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/track-dns/",
+    "acceptance_vi": "Kết quả cho hostname fixture có record và nameserver tương ứng; lỗi tra cứu được hiển thị.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Trace Route phụ thuộc quyền và công cụ mạng của hosting."
+  },
+  {
+    "id": "CP.ADVANCED.TRACK_DNS.TRACE_ROUTE",
+    "group": "ADVANCED",
+    "feature": "TRACK_DNS",
+    "action": "TRACE_ROUTE",
+    "description_vi": "Xem route tới một hostname qua Track DNS.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/track-dns/",
+    "acceptance_vi": "Kết quả có hop hoặc báo nhà cung cấp đã tắt; không coi traceroute timeout là miền chắc chắn mất dịch vụ.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P3",
+    "optional_or_legacy": "Trace Route phụ thuộc quyền và công cụ mạng của hosting."
+  },
+  {
+    "id": "CP.ADVANCED.INDEXES.SET_MODE",
+    "group": "ADVANCED",
+    "feature": "INDEXES",
+    "action": "SET_MODE",
+    "description_vi": "Đặt kiểu index cho một thư mục.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/indexes/",
+    "acceptance_vi": "Chế độ No Indexing, Standard, Fancy hoặc kế thừa được lưu; truy cập fixture phản ánh đúng cấu hình.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.ERROR_PAGES.EDIT",
+    "group": "ADVANCED",
+    "feature": "ERROR_PAGES",
+    "action": "EDIT",
+    "description_vi": "Sửa trang lỗi HTTP cho một miền.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/error-pages/",
+    "acceptance_vi": "Trang fixture trả mã lỗi gốc và nội dung tùy chỉnh; không biến trang lỗi thành HTTP 200.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.APACHE_HANDLERS.ADD",
+    "group": "ADVANCED",
+    "feature": "APACHE_HANDLERS",
+    "action": "ADD",
+    "description_vi": "Thêm handler cho đuôi tệp.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/apache-handlers/",
+    "acceptance_vi": "Đuôi và handler được kiểm tra, lưu đúng phạm vi; không hứa handler hoặc runtime chưa cài sẽ thực thi được.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P3",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.MIME_TYPES.ADD",
+    "group": "ADVANCED",
+    "feature": "MIME_TYPES",
+    "action": "ADD",
+    "description_vi": "Thêm MIME type cho đuôi tệp.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/mime-types/",
+    "acceptance_vi": "Content-Type của tệp fixture khớp mapping mới; MIME type không được diễn giải là trình thực thi chương trình.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.ADVANCED.TERMINAL.OPEN",
+    "group": "ADVANCED",
+    "feature": "TERMINAL",
+    "action": "OPEN",
+    "description_vi": "Mở Terminal trong trình duyệt khi được phép.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/terminal-in-cpanel/",
+    "acceptance_vi": "Có cảnh báo tác động lệnh và chỉ cấp shell của tài khoản; thiếu quyền shell có thông báo rõ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Nhà cung cấp phải cấp shell access và bật Terminal; catalog không yêu cầu chạy SSH hay lệnh trong survey."
+  },
+  {
+    "id": "CP.ADVANCED.TERMINAL.TERMINATE",
+    "group": "ADVANCED",
+    "feature": "TERMINAL",
+    "action": "TERMINATE",
+    "description_vi": "Kết thúc phiên Terminal.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/terminal-in-cpanel/",
+    "acceptance_vi": "Phiên bị kết thúc và không còn nhận lệnh; không tự đóng các phiên tài khoản khác.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Nhà cung cấp phải cấp shell access và bật Terminal; catalog không yêu cầu chạy SSH hay lệnh trong survey."
+  },
+  {
+    "id": "CP.ADVANCED.VIRUS_SCANNER.SCAN",
+    "group": "ADVANCED",
+    "feature": "VIRUS_SCANNER",
+    "action": "SCAN",
+    "description_vi": "Chạy quét virus trên một phạm vi fixture được chọn.",
+    "doc_url": "https://docs.cpanel.net/cpanel/advanced/virus-scanner/",
+    "acceptance_vi": "Có tiến trình và kết quả phân biệt sạch, phát hiện hoặc lỗi; không báo sạch khi job chưa xong.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P3",
+    "optional_or_legacy": "ClamAV plugin/connector phải được cài và nhà cung cấp bật; không phải mọi cPanel có scanner."
+  },
+  {
+    "id": "CP.PREFERENCES.LANGUAGE.CHANGE",
+    "group": "PREFERENCES",
+    "feature": "LANGUAGE",
+    "action": "CHANGE",
+    "description_vi": "Đổi ngôn ngữ giao diện sau đăng nhập.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/change-language/",
+    "acceptance_vi": "Locale được lưu theo tài khoản; ngôn ngữ không được hỗ trợ không xuất hiện như bản dịch đã hoàn chỉnh.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.PASSWORD.CHANGE",
+    "group": "PREFERENCES",
+    "feature": "PASSWORD",
+    "action": "CHANGE",
+    "description_vi": "Đổi mật khẩu cPanel bằng mật khẩu hiện tại.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/password-and-security/",
+    "acceptance_vi": "Mật khẩu mới đạt chính sách và xác nhận khớp; mật khẩu cũ không mở phiên đăng nhập mới.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.EXTERNAL_AUTH.UNLINK",
+    "group": "PREFERENCES",
+    "feature": "EXTERNAL_AUTH",
+    "action": "UNLINK",
+    "description_vi": "Hủy liên kết nhà cung cấp xác thực ngoài khỏi tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/password-and-security/",
+    "acceptance_vi": "Danh tính được chọn không còn tự đăng nhập vào tài khoản; không xóa danh tính tại nhà cung cấp bên ngoài.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Chỉ có khi hosting bật external authentication."
+  },
+  {
+    "id": "CP.PREFERENCES.CONTACT.UPDATE_EMAIL",
+    "group": "PREFERENCES",
+    "feature": "CONTACT",
+    "action": "UPDATE_EMAIL",
+    "description_vi": "Đặt email liên hệ chính hoặc bổ sung cho tài khoản.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/contact-information/",
+    "acceptance_vi": "Địa chỉ được lưu đúng và dùng cho luồng thông báo hoặc recovery theo cấu hình; không đồng nhất với việc tạo mailbox.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P0",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.CONTACT.SET_NOTIFICATIONS",
+    "group": "PREFERENCES",
+    "feature": "CONTACT",
+    "action": "SET_NOTIFICATIONS",
+    "description_vi": "Chọn cảnh báo quota, đăng nhập, mật khẩu và AutoSSL được cung cấp.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/contact-information/",
+    "acceptance_vi": "Từng lựa chọn được lưu riêng; chỉ các loại thông báo được phiên bản hỗ trợ mới được hiển thị.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.STYLE.SET_PREFERENCES",
+    "group": "PREFERENCES",
+    "feature": "STYLE",
+    "action": "SET_PREFERENCES",
+    "description_vi": "Đặt tùy chọn giao diện, quyền riêng tư và consent được cung cấp.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/account-preferences/",
+    "acceptance_vi": "Tùy chọn tồn tại được lưu đúng; không bắt có trang Change Style cổ trên Jupiter hoặc coi theme đổi là đã sửa giao diện login.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Style và display preferences thay đổi theo Meridian/Jupiter và quyền nhà cung cấp; không mặc định có giao diện Change Style độc lập."
+  },
+  {
+    "id": "CP.PREFERENCES.USER_MANAGER.CREATE",
+    "group": "PREFERENCES",
+    "feature": "USER_MANAGER",
+    "action": "CREATE",
+    "description_vi": "Tạo subaccount và cấp dịch vụ Email, FTP hoặc Web Disk.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/user-manager/",
+    "acceptance_vi": "Chỉ dịch vụ được bật mới được cấp; subaccount dịch vụ không bị coi là tài khoản cPanel có vai trò quản trị.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.USER_MANAGER.EDIT",
+    "group": "PREFERENCES",
+    "feature": "USER_MANAGER",
+    "action": "EDIT",
+    "description_vi": "Sửa mật khẩu, quota hoặc dịch vụ subaccount.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/user-manager/",
+    "acceptance_vi": "Giá trị mới áp dụng đúng subaccount và không thay mật khẩu tài khoản chủ.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.USER_MANAGER.LINK",
+    "group": "PREFERENCES",
+    "feature": "USER_MANAGER",
+    "action": "LINK",
+    "description_vi": "Liên kết tài khoản dịch vụ có cùng danh tính trong User Manager.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/user-manager/",
+    "acceptance_vi": "Các tài khoản được gộp đúng chủ thể sau xác nhận; không tự nhập dữ liệu hộp thư hoặc thư mục.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.USER_MANAGER.DELETE",
+    "group": "PREFERENCES",
+    "feature": "USER_MANAGER",
+    "action": "DELETE",
+    "description_vi": "Xóa subaccount fixture và các dịch vụ liên quan theo xác nhận.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/user-manager/",
+    "acceptance_vi": "Có mô tả phạm vi dữ liệu bị xóa; tài khoản chủ cPanel và subaccount khác còn nguyên.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": false
+  },
+  {
+    "id": "CP.PREFERENCES.TEAM_MANAGER.CREATE",
+    "group": "PREFERENCES",
+    "feature": "TEAM_MANAGER",
+    "action": "CREATE",
+    "description_vi": "Tạo team user với vai trò và dịch vụ phù hợp.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/manage-team/",
+    "acceptance_vi": "Vai trò Administrator, Database, Email, Web áp đúng quyền; quota người dùng có vai trò được kiểm tra.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Manage Team chỉ có trên Premier, Autoscale hoặc development license và phải được hosting bật; audit cần API logging."
+  },
+  {
+    "id": "CP.PREFERENCES.TEAM_MANAGER.EDIT_ROLES",
+    "group": "PREFERENCES",
+    "feature": "TEAM_MANAGER",
+    "action": "EDIT_ROLES",
+    "description_vi": "Sửa vai trò hoặc dịch vụ của team user.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/manage-team/",
+    "acceptance_vi": "Người dùng chỉ thấy công cụ thuộc vai trò sau đổi; không nâng quyền vượt owner hoặc cấp SFTP cho team user.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": "Manage Team chỉ có trên Premier, Autoscale hoặc development license và phải được hosting bật; audit cần API logging."
+  },
+  {
+    "id": "CP.PREFERENCES.TEAM_MANAGER.SUSPEND",
+    "group": "PREFERENCES",
+    "feature": "TEAM_MANAGER",
+    "action": "SUSPEND",
+    "description_vi": "Tạm khóa team user.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/manage-team/",
+    "acceptance_vi": "Người dùng không truy cập được từ cPanel khi bị khóa; quota vai trò vẫn tính theo quy tắc tài liệu.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P1",
+    "optional_or_legacy": "Manage Team chỉ có trên Premier, Autoscale hoặc development license và phải được hosting bật; audit cần API logging."
+  },
+  {
+    "id": "CP.PREFERENCES.TEAM_MANAGER.DELETE",
+    "group": "PREFERENCES",
+    "feature": "TEAM_MANAGER",
+    "action": "DELETE",
+    "description_vi": "Xóa team user fixture.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/manage-team/",
+    "acceptance_vi": "Có xác nhận không thể hoàn tác và tác động dịch vụ rõ; owner không bị xóa.",
+    "dependencies": [
+      "account:authenticated",
+      "test:isolated_fixture"
+    ],
+    "risk": "fixture",
+    "priority": "P2",
+    "optional_or_legacy": "Manage Team chỉ có trên Premier, Autoscale hoặc development license và phải được hosting bật; audit cần API logging."
+  },
+  {
+    "id": "CP.PREFERENCES.TEAM_MANAGER.VIEW_AUDIT",
+    "group": "PREFERENCES",
+    "feature": "TEAM_MANAGER",
+    "action": "VIEW_AUDIT",
+    "description_vi": "Xem và tìm audit log của Manage Team.",
+    "doc_url": "https://docs.cpanel.net/cpanel/preferences/manage-team/",
+    "acceptance_vi": "Có user, thời gian và sự kiện đúng phạm vi; giải thích cần Enable cPanel API Log từ WHM.",
+    "dependencies": [
+      "account:authenticated"
+    ],
+    "risk": "read",
+    "priority": "P2",
+    "optional_or_legacy": "Manage Team chỉ có trên Premier, Autoscale hoặc development license và phải được hosting bật; audit cần API logging."
+  }
+]
+

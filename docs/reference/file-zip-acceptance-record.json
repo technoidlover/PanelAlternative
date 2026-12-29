@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "actions": [
+    "CP.FILES.FILE_MANAGER.COMPRESS",
+    "CP.FILES.FILE_MANAGER.EXTRACT"
+  ],
+  "scope": "single-source ZIP; extraction to fresh destination",
+  "functional_native_accepted": true,
+  "ui_functional_accepted": true,
+  "full_archive_parity_accepted": false,
+  "release_accepted": false,
+  "tests": {
+    "frontend_pass": 195,
+    "control_linux_postgresql_top_level_pass": 182,
+    "control_native_db_opt_in_skipped": 1,
+    "node_linux_top_level_pass": 190,
+    "node_nonlinux_skipped": 2
+  },
+  "evidence_docs": [
+    "docs/file-zip-verification.md"
+  ],
+  "backup": "/opt/hosting-native/backups/zip-20261207T053523Z",
+  "assets": [
+    "index-BXzlBFNV.js",
+    "index-BT7IxENy.css"
+  ],
+  "native_smoke": "PASS native ZIP completed",
+  "fixtures_cleaned": true,
+  "panel_sha256": "2f1e43270f5f3a1dad1a37e832fffd5004c6dcd618ead3077ba2d8bcdfc2b190",
+  "hosting-agent_sha256": "504b6a245bb236a5f65ccf1a453fcb6c5547f42540d85361fdba79d9d14788cc"
+}

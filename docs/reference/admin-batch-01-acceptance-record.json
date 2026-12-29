@@ -1,0 +1,187 @@
+{
+  "scope": "Admin WHM batch 01; functional native delivery, not full WHM visual parity",
+  "deployment": {
+    "host": "150.95.105.71",
+    "admin_url": "https://hostingmail.minhtech.com.vn:2087",
+    "panel_sha256": "75b2a884c36aa4a1cdf1ae543354d00763a63e72577db8077ec4e8c076f990bc",
+    "agent_sha256": "dd28aa073ab33de0276a99d06e5c8f67c5cd18ffb2112fcfc81bae9c86d58910",
+    "agent_changed": false,
+    "schema": 3,
+    "js_asset": "index-BcK-l2W0.js",
+    "css_asset": "index-DRGsF8U3.css",
+    "backend_index_backup": "/opt/hosting-native/backups/admin-batch-01-20261207T172055Z",
+    "pre_batch_backup": "/opt/hosting-native/backups/admin-batch-01-20261207T170925Z",
+    "final_ui_backup": "/opt/hosting-native/backups/admin-batch-01-clockfix-20261207T172601Z"
+  },
+  "validation": {
+    "frontend_pass": 269,
+    "frontend_fail": 0,
+    "linux_postgresql_control_pass": 227,
+    "linux_postgresql_control_skip": [
+      "TestIntegrationTenantDatabaseNativeBothEngines"
+    ],
+    "go_vet": true,
+    "typescript_vite_build": true
+  },
+  "native": {
+    "success": true,
+    "checks": [
+      "token metadata excludes secrets; edit readback and stale-version 409",
+      "live scope reduction and CIDR denial affect subsequent authenticated requests",
+      "expiry denies authentication; expired token renewal and permanent revoke verified",
+      "admin jobs pagination, all status filters, operation/search and existing detail",
+      "services, processes and disks expose actual native data and fresh timestamps",
+      "CSV headers, exact filtered metadata, formula escaping and empty export; existing account read only",
+      "all discovered own fixture tokens revoked; no account/service/config mutations issued"
+    ],
+    "summary": {
+      "job_detail_checked": true,
+      "diagnostic_service_count": 9,
+      "diagnostic_process_count": 179,
+      "diagnostic_available_mount_count": 4,
+      "csv_filtered_rows": 1,
+      "owned_fixture_count": 1,
+      "cleanup_errors": 0
+    },
+    "failure_stage": null,
+    "completed_at": "2026-12-07T17:14:09.251620+00:00"
+  },
+  "derived_session": {
+    "success": true,
+    "checks": [
+      "real CookieJar login returns secure admin cookie and CSRF; cookie-only requests succeed",
+      "same session loses server.read immediately with 403 and regains it after restoration",
+      "same session receives CIDR 403; restoring loopback ACL restores access",
+      "revoked source token invalidates its existing cookie session with 401 on all protected checks",
+      "all discovered own fixture tokens revoked; no account/service/config mutations issued"
+    ],
+    "summary": {
+      "same_cookie_throughout": true,
+      "cookie_requests_without_bearer": true,
+      "revoked_source_session_http_status": 401,
+      "owned_fixture_count": 1,
+      "cleanup_errors": 0
+    },
+    "failure_stage": null,
+    "completed_at": "2026-12-07T17:21:42.192337+00:00"
+  },
+  "metrics_os_comparison": {
+    "pass": true,
+    "checks": [
+      "swap equals /proc/meminfo",
+      "panel PID equals systemctl MainPID",
+      "root capacity equals statvfs; mount source present"
+    ],
+    "mutations": false
+  },
+  "public": {
+    "pass": true,
+    "checks": [
+      "Service Status rows/filter/refresh",
+      "Show Current Disk Usage rows/filter/refresh",
+      "Show Current Running Processes rows/filter/refresh",
+      "queue list/detail/timestamps",
+      "accounts CSV browser download",
+      "API token create/once-only secret/edit/CIDR enforcement",
+      "API token exact-name revoke and fresh revoked metadata; desktop/tablet/mobile"
+    ]
+  },
+  "public_negative": {
+    "pass": true,
+    "checks": [
+      "queue empty filters clear old rows",
+      "queue success filter",
+      "queue 403 clears stale data and retry recovers",
+      "diagnostics malformed response fails closed",
+      "CSV submitted usertest filter downloaded",
+      "token empty filter"
+    ]
+  },
+  "public_final_ui": {
+    "pass": true,
+    "checks": [
+      "Service Status desktop/mobile verified",
+      "Show Current Disk Usage desktop/mobile verified",
+      "Task Queue Monitor desktop/mobile verified",
+      "tokens default 10 rows; forward/back pagination; Created/Expires columns",
+      "Manage API Tokens in WHM desktop/mobile verified"
+    ]
+  },
+  "reference": {
+    "host": "118.27.117.204",
+    "version": "11.138.0.37",
+    "mutations": false,
+    "observed": [
+      "Service Status",
+      "Show Current Disk Usage",
+      "Task Queue Monitor shell",
+      "Manage API Tokens listing and Generate form",
+      "List Accounts"
+    ],
+    "limitations": [
+      "Initial token/queue captures were shell/loading; not sufficient for full UI acceptance",
+      "No sample token creation/edit/revocation or service changes"
+    ]
+  },
+  "release_accepted": [
+    "WHM.ACCOUNT_INFORMATION.LIST_ACCOUNTS.EXPORT"
+  ],
+  "release_still_open": {
+    "WHM.DEVELOPMENT.MANAGE_API_TOKENS_IN_WHM.CREATE": "native complete; full visual/form/ACL-group parity pending",
+    "WHM.DEVELOPMENT.MANAGE_API_TOKENS_IN_WHM.EDIT": "native complete; full visual/form/ACL-group parity pending",
+    "WHM.DEVELOPMENT.MANAGE_API_TOKENS_IN_WHM.REVOKE": "native+derived-session rejection verified; full visual workflow parity pending",
+    "WHM.SERVER_STATUS.SERVICE_STATUS.VIEW": "allowlisted systemd view differs from monitored service probes/configuration",
+    "WHM.SYSTEM_HEALTH.SHOW_CURRENT_DISK_USAGE.VIEW": "iostat rates/latency missing",
+    "WHM.SYSTEM_HEALTH.SHOW_CURRENT_RUNNING_PROCESSES.VIEW": "CPU percent/full process tree missing",
+    "WHM.SYSTEM_HEALTH.PROCESS_MANAGER.VIEW": "CPU percent/full command/process tree missing",
+    "WHM.SERVER_STATUS.TASK_QUEUE_MONITOR.VIEW": "native jobs differ from WHM Processing/Pending/Scheduled/Deferred, retries/timeout/command"
+  },
+  "remaining_count_source": "docs/reference/admin-progress.json; equal-weight acceptance rows, not effort or schedule",
+  "public_negative_final": {
+    "pass": true,
+    "checks": [
+      "queue empty filters clear old rows",
+      "queue success filter",
+      "queue 403 clears stale data and retry recovers",
+      "diagnostics malformed response fails closed",
+      "CSV submitted usertest filter downloaded",
+      "token empty filter"
+    ]
+  },
+  "progress_snapshot": {
+    "scope": "WHM admin only; equal-weight checklist counts, not effort/time estimates",
+    "actions_total": 454,
+    "actions_accepted": 2,
+    "actions_remaining": 452,
+    "actions_remaining_percent": 99.56,
+    "tools_total": 255,
+    "tools_complete": 0,
+    "tools_remaining": 255,
+    "tools_remaining_percent": 100.0,
+    "groups_total": 32,
+    "implementation_counts": {
+      "partial": 35,
+      "done": 10,
+      "missing": 409
+    },
+    "implementation_missing_percent": 90.09
+  },
+  "final_health": {
+    "admin_2087": true,
+    "user_2083": true,
+    "panel_active": true,
+    "agent_active": true
+  },
+  "screenshots": [
+    "output/playwright/batch01-admin-final-Manage-API-Tokens-in-WHM-1440.png",
+    "output/playwright/batch01-admin-final-Manage-API-Tokens-in-WHM-390.png",
+    "output/playwright/batch01-admin-final-Service-Status-1440.png",
+    "output/playwright/batch01-admin-final-Service-Status-390.png",
+    "output/playwright/batch01-admin-final-Show-Current-Disk-Usage-1440.png",
+    "output/playwright/batch01-admin-final-Show-Current-Disk-Usage-390.png",
+    "output/playwright/batch01-admin-final-Task-Queue-Monitor-1440.png",
+    "output/playwright/batch01-admin-final-Task-Queue-Monitor-390.png",
+    "output/playwright/batch01-admin-final-token-actions-390.png",
+    "output/playwright/batch01-reference-token-create-form.png"
+  ]
+}

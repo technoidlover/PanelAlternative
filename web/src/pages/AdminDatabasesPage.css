@@ -1,0 +1,4 @@
+.admin-databases .database-workspace-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0; }
+.admin-databases .database-workspace-controls label { display: grid; gap: 6px; }
+.admin-databases .database-workspace-section { border: 0; padding: 0; margin: 0; min-width: 0; }
+.admin-databases .database-workspace-controls [aria-pressed="true"] { font-weight: 600; text-decoration: underline; }

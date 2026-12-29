@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-12-14",
+  "scope": "Admin database workspace, declarative extension lifecycle and fixed provisioning gateway; no foreign code execution or full WHM API shell",
+  "native": {
+    "pass": true,
+    "checks": [
+      "developer catalog declares the fixed API-key-only operation surface",
+      "OpenAPI identifies canonical login-link HTTP201 separately from queued mutations",
+      "extension install defaults disabled and replay preserves version",
+      "enable mutation changes live registry CAS revision",
+      "gateway dispatch reaches canonical plan listing",
+      "manifest does not grant create rights to an API key limited to read scopes",
+      "gateway create retry preserves account and native job",
+      "gateway creates a real managed hosting account",
+      "gateway package change applies through the normal native worker",
+      "gateway suspend applies actual hosting restriction",
+      "gateway unsuspend removes the fixture suspension",
+      "gateway issues a bounded one-time user login link, not an admin session",
+      "postgresql database user authenticates against the real native engine without response secret fields",
+      "postgresql backup restore creates an isolated clone and preserves changed source rows",
+      "mariadb database user authenticates against the real native engine without response secret fields",
+      "mariadb backup restore creates an isolated clone and preserves changed source rows",
+      "gateway delete removes owned hosting files and native database resources",
+      "disable is enforced on new gateway calls and stale registry edits are rejected",
+      "declarative extension uninstalled and absent from native catalog"
+    ],
+    "fixtures_cleaned": true
+  },
+  "public_browser": {
+    "pass": true,
+    "checks": [
+      "Public extension install/enable/readback; gateway rejects browser cookie",
+      "Public extension disable/delete confirmed and read back",
+      "Developer API runs both fixed read operations and loads OpenAPI3.1",
+      "Admin database GUI selects own hosting and provisions PostgreSQL database/user/ready snapshot with terminal jobs and readbacks",
+      "Developer API and database workspace fit390px mobile"
+    ],
+    "page_errors": 0,
+    "fixtures_cleaned": true
+  },
+  "tests": {
+    "control_linux_postgresql_pass": 310,
+    "control_opt_in_skipped": 1,
+    "node_linux_root_pass": 247,
+    "node_default_skipped": 3,
+    "frontend_pass": 397,
+    "frontend_opt_in_skipped": 1,
+    "final_frontend_focused_pass": 19
+  },
+  "deployment": {
+    "schema": 6,
+    "panel_sha256": "516df87793bb6bfb40cbca501d40ad0d5b4cc633d8a86ad10faa3db57d557fd6",
+    "agent_sha256": "ce078beeb53a26cb3912c54ff9d89a39ad527952e3ae5a0377bbad128d7a6f55",
+    "js": "index-CMkZBSa_.js",
+    "css": "index-CEV093YR.css"
+  },
+  "new_full_parity_releases": []
+}

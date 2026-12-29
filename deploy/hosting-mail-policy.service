@@ -1,0 +1,28 @@
+[Unit]
+Description=Hosting Native staged SMTP EOD policy
+Requires=hosting-mail-policy.socket
+After=hosting-mail-policy.socket postgresql.service
+
+[Service]
+Type=simple
+User=hostingpanel
+Group=hosting-panel
+EnvironmentFile=/etc/hosting-native/mail-router.env
+UnsetEnvironment=BOOTSTRAP_API_KEY
+ExecStart=/opt/hosting-native/bin/hosting-mail-policy
+Sockets=hosting-mail-policy.socket
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20s
+NoNewPrivileges=yes
+PrivateNetwork=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+InaccessiblePaths=-/etc/hosting-native -/run/hosting-native -/srv/hosting-native -/etc/hosting-native-mail -/run/hosting-native-mail -/etc/letsencrypt
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_UNIX
+CapabilityBoundingSet=
+UMask=0077
+MemoryMax=256M
+TasksMax=128

@@ -1,0 +1,6 @@
+.admin-backup-run .backup-run-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin: 16px 0; }
+.admin-backup-run label { display: block; margin: 12px 0; }
+.admin-backup-run label .input { display: block; margin-top: 6px; max-width: 420px; }
+.admin-backup-run fieldset { margin: 16px 0; padding: 16px; border: 1px solid var(--border, #ddd); }
+.admin-backup-run small { display: block; overflow-wrap: anywhere; }
+.admin-backup-run td { overflow-wrap: anywhere; }

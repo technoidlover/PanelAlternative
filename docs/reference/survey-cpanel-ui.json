@@ -1,0 +1,376 @@
+{
+  "title": "cPanel - Tools",
+  "links": [
+    {
+      "label": "Skip to main content",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "label": "Skip to main content",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "label": "Email Accounts",
+      "path": "/frontend/jupiter/email_accounts/index.html"
+    },
+    {
+      "label": "Forwarders",
+      "path": "/frontend/jupiter/mail/fwds.html"
+    },
+    {
+      "label": "Email Routing",
+      "path": "/frontend/jupiter/mail/email_routing.html"
+    },
+    {
+      "label": "Autoresponders",
+      "path": "/frontend/jupiter/mail/autores.html"
+    },
+    {
+      "label": "Default Address",
+      "path": "/frontend/jupiter/mail/def.html"
+    },
+    {
+      "label": "Mailing Lists",
+      "path": "/frontend/jupiter/mail/lists.html"
+    },
+    {
+      "label": "Track Delivery",
+      "path": "/frontend/jupiter/mail/route.html"
+    },
+    {
+      "label": "Global Email Filters",
+      "path": "/frontend/jupiter/mail/filters/userfilters.html"
+    },
+    {
+      "label": "Email Filters",
+      "path": "/frontend/jupiter/mail/filters/managefilters.html"
+    },
+    {
+      "label": "Email Deliverability",
+      "path": "/frontend/jupiter/email_deliverability/"
+    },
+    {
+      "label": "Address Importer",
+      "path": "/frontend/jupiter/mail/csvimport.html"
+    },
+    {
+      "label": "Spam Filters",
+      "path": "/frontend/jupiter/mail/spam/index.html"
+    },
+    {
+      "label": "Encryption",
+      "path": "/frontend/jupiter/gpg/index.html"
+    },
+    {
+      "label": "BoxTrapper",
+      "path": "/frontend/jupiter/mail/boxtrapper.html"
+    },
+    {
+      "label": "Calendars and Contacts Configuration",
+      "path": "/frontend/jupiter/mail/calendars_and_contacts/index.html"
+    },
+    {
+      "label": "Calendars and Contacts Sharing",
+      "path": "/frontend/jupiter/manage-calendar-access/index.html"
+    },
+    {
+      "label": "Calendars and Contacts Management",
+      "path": "/frontend/jupiter/calendar-contact-management/index.html"
+    },
+    {
+      "label": "Email Disk Usage",
+      "path": "/frontend/jupiter/mail/manage_disk_usage/"
+    },
+    {
+      "label": "File Manager",
+      "path": "/frontend/jupiter/filemanager/index.html"
+    },
+    {
+      "label": "Images",
+      "path": "/frontend/jupiter/cpanelpro/images.html"
+    },
+    {
+      "label": "Directory Privacy",
+      "path": "/frontend/jupiter/htaccess/index.html"
+    },
+    {
+      "label": "Disk Usage",
+      "path": "/frontend/jupiter/diskusage/index.html"
+    },
+    {
+      "label": "Web Disk",
+      "path": "/frontend/jupiter/webdav/accounts_webdav.html"
+    },
+    {
+      "label": "Backup",
+      "path": "/frontend/jupiter/backup/index.html"
+    },
+    {
+      "label": "Backup Wizard",
+      "path": "/frontend/jupiter/backup/wizard.html"
+    },
+    {
+      "label": "Git™ Version Control",
+      "path": "/frontend/jupiter/version_control/index.html"
+    },
+    {
+      "label": "File and Directory Restoration",
+      "path": "/frontend/jupiter/file_and_directory_restoration/index.html"
+    },
+    {
+      "label": "phpMyAdmin",
+      "path": "/frontend/jupiter/sql/PhpMyAdmin.html"
+    },
+    {
+      "label": "Manage My Databases",
+      "path": "/frontend/jupiter/sql/index.html"
+    },
+    {
+      "label": "Database Wizard",
+      "path": "/frontend/jupiter/sql/wizard1.html"
+    },
+    {
+      "label": "Remote Database Access",
+      "path": "/frontend/jupiter/sql/managehost.html"
+    },
+    {
+      "label": "WordPress Management",
+      "path": "/frontend/jupiter/wp-toolkit/index.live.php"
+    },
+    {
+      "label": "Sitejet Builder",
+      "path": "/frontend/jupiter/sitejet/index.html"
+    },
+    {
+      "label": "Social Media Management",
+      "path": "/frontend/jupiter/socialbee/index.html"
+    },
+    {
+      "label": "Search Engine Optimization",
+      "path": "/frontend/jupiter/xovi/index.html"
+    },
+    {
+      "label": "Domains",
+      "path": "/frontend/jupiter/domains/index.html"
+    },
+    {
+      "label": "Redirects",
+      "path": "/frontend/jupiter/mime/redirect.html"
+    },
+    {
+      "label": "Zone Editor",
+      "path": "/frontend/jupiter/zone_editor/index.html"
+    },
+    {
+      "label": "Dynamic DNS",
+      "path": "/frontend/jupiter/dynamic-dns/index.html"
+    },
+    {
+      "label": "Visitors",
+      "path": "/frontend/jupiter/stats/lastvisitors_landing.html"
+    },
+    {
+      "label": "Site Quality Monitoring",
+      "path": "/frontend/jupiter/koality/signup/index.html"
+    },
+    {
+      "label": "Errors",
+      "path": "/frontend/jupiter/stats/errlog.html"
+    },
+    {
+      "label": "Bandwidth",
+      "path": "/frontend/jupiter/stats/bandwidth.html"
+    },
+    {
+      "label": "Raw Access",
+      "path": "/frontend/jupiter/raw/index.html"
+    },
+    {
+      "label": "Awstats",
+      "path": "/frontend/jupiter/stats/awstats_landing.html"
+    },
+    {
+      "label": "Analog Stats",
+      "path": "/frontend/jupiter/stats/analog_landing.html"
+    },
+    {
+      "label": "Webalizer",
+      "path": "/frontend/jupiter/stats/webalizer_landing.html"
+    },
+    {
+      "label": "Metrics Editor",
+      "path": "/frontend/jupiter/statmanager/index.html"
+    },
+    {
+      "label": "SSH Access",
+      "path": "/frontend/jupiter/telnet/index.html"
+    },
+    {
+      "label": "IP Blocker",
+      "path": "/frontend/jupiter/denyip/index.html"
+    },
+    {
+      "label": "SSL/TLS Certificates",
+      "path": "/frontend/jupiter/security/tls_wizard/index.html"
+    },
+    {
+      "label": "Manage API Tokens",
+      "path": "/frontend/jupiter/api_tokens/index.html"
+    },
+    {
+      "label": "Hotlink Protection",
+      "path": "/frontend/jupiter/mime/hotlink.html"
+    },
+    {
+      "label": "Leech Protection",
+      "path": "/frontend/jupiter/htaccess/leechprotect/leechprotect.html"
+    },
+    {
+      "label": "PHP PEAR Packages",
+      "path": "/frontend/jupiter/module_installers/index.html"
+    },
+    {
+      "label": "Perl Modules",
+      "path": "/frontend/jupiter/module_installers/index.html"
+    },
+    {
+      "label": "Optimize Website",
+      "path": "/frontend/jupiter/optimize/index.html"
+    },
+    {
+      "label": "MultiPHP Manager",
+      "path": "/frontend/jupiter/multiphp_manager/index.html"
+    },
+    {
+      "label": "MultiPHP INI Editor",
+      "path": "/frontend/jupiter/multiphp_ini_editor/index.html"
+    },
+    {
+      "label": "Cron Jobs",
+      "path": "/frontend/jupiter/cron/index.html"
+    },
+    {
+      "label": "Track DNS",
+      "path": "/frontend/jupiter/net/index.html"
+    },
+    {
+      "label": "Indexes",
+      "path": "/frontend/jupiter/indexmanager/index.html"
+    },
+    {
+      "label": "Error Pages",
+      "path": "/frontend/jupiter/err/index.html"
+    },
+    {
+      "label": "Apache Handlers",
+      "path": "/frontend/jupiter/mime/handle.html"
+    },
+    {
+      "label": "MIME Types",
+      "path": "/frontend/jupiter/mime/mime.html"
+    },
+    {
+      "label": "Account Preferences",
+      "path": "/frontend/jupiter/account-preferences/index.html"
+    },
+    {
+      "label": "Password & Security",
+      "path": "/frontend/jupiter/passwd/index.html"
+    },
+    {
+      "label": "Change Language",
+      "path": "/frontend/jupiter/setlang/index.html"
+    },
+    {
+      "label": "Contact Information",
+      "path": "/frontend/jupiter/contact/index.html"
+    },
+    {
+      "label": "User Manager",
+      "path": "/frontend/jupiter/user_manager/index.html"
+    },
+    {
+      "label": "svy1af7a688.example.test",
+      "path": "/"
+    },
+    {
+      "label": "Add SSL Certificate",
+      "path": "/frontend/jupiter/security/tls_wizard/index.html"
+    },
+    {
+      "label": "e0e4e83a-3496-4374-9179-cadc7cee8008",
+      "path": "void(0);"
+    },
+    {
+      "label": "jupiter",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "label": "Server Information",
+      "path": "/frontend/jupiter/tools/status.html"
+    },
+    {
+      "label": "Tools",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "label": "Social Media Management",
+      "path": "/frontend/jupiter/socialbee/index.html"
+    },
+    {
+      "label": "Sitejet Builder",
+      "path": "/frontend/jupiter/sitejet/index.html"
+    },
+    {
+      "label": "WordPress Management",
+      "path": "/frontend/jupiter/wp-toolkit/index.live.php"
+    },
+    {
+      "label": "Search Engine Optimization",
+      "path": "/frontend/jupiter/xovi/index.html"
+    },
+    {
+      "label": ".cls-1{fill:#fff;stroke-width:0}Site Quality Monitoring",
+      "path": "/frontend/jupiter/koality/signup/index.html"
+    },
+    {
+      "label": "Notifications",
+      "path": "/frontend/jupiter/notifications/index.html.tt"
+    },
+    {
+      "label": "cPanel and WHM Privacy Policy",
+      "path": "/privacy"
+    },
+    {
+      "label": "Learn more here.",
+      "path": "/analytics"
+    },
+    {
+      "label": "Home",
+      "path": "/frontend/jupiter/index.html"
+    },
+    {
+      "label": "Trademarks",
+      "path": "/frontend/jupiter/trademarks.html"
+    },
+    {
+      "label": "Privacy Policy",
+      "path": "/privacy"
+    },
+    {
+      "label": "Documentation",
+      "path": "/cpaneldocsHome"
+    },
+    {
+      "label": "Give Feedback",
+      "path": "/give-feedback"
+    },
+    {
+      "label": "cPanel",
+      "path": "/"
+    }
+  ],
+  "headings": [
+    "\n                    \n                        Tools\n                        \n                        \n                        \n                    \n                "
+  ]
+}

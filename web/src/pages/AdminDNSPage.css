@@ -1,0 +1,43 @@
+.admin-dns { min-width: 0; }
+.admin-dns .page-header { align-items: flex-start; gap: 16px; }
+.admin-dns .page-header > .form-actions { flex-shrink: 0; }
+.admin-dns .form-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 12px; }
+.admin-dns .input { width: 100%; min-height: 44px; box-sizing: border-box; }
+.admin-dns textarea.input { resize: vertical; }
+.admin-dns button { min-height: 40px; }
+.admin-dns-search { display: grid; gap: 6px; max-width: 440px; margin-block: 24px 12px; }
+.admin-dns-table-wrap { max-width: 100%; overflow-x: auto; }
+.admin-dns-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.admin-dns-table th, .admin-dns-table td { padding: 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.admin-dns-table small { display: block; margin-top: 4px; }
+.admin-dns-panel { margin-block: 24px; padding: 20px; }
+.admin-dns-panel label { display: grid; gap: 6px; min-width: 0; }
+.admin-dns-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.admin-dns fieldset { min-width: 0; margin: 0 0 24px; padding: 0; border: 0; }
+.admin-dns legend { padding: 0; margin-bottom: 12px; font-weight: 600; }
+.admin-dns-records td:nth-child(1) { min-width: 140px; }
+.admin-dns-records td:nth-child(3), .admin-dns-records td:nth-child(5) { min-width: 110px; }
+.admin-dns-records td:nth-child(4) { min-width: 220px; }
+.admin-dns-record-options { display: grid; gap: 8px; }
+.admin-dns-record-confirm { border: 1px solid var(--border, #ccd3dc); padding: 16px; margin-block: 16px; overflow-wrap: anywhere; }
+.admin-dns pre, .admin-dns dd { overflow-wrap: anywhere; white-space: pre-wrap; }
+.admin-dns dd { margin: 4px 0 12px; }
+.admin-dns details { margin-block: 16px; }
+.admin-dns summary { cursor: pointer; }
+.admin-dns :focus-visible { outline: 2px solid var(--whm-blue, #0347a8); outline-offset: 3px; }
+.admin-dns-history { margin-top: 28px; }
+.admin-dns-history > summary { font-size: 1.125rem; font-weight: 600; padding-block: 12px; }
+.admin-dns-history ul { list-style: none; padding: 0; display: grid; gap: 8px; }
+.admin-dns-history li { padding: 14px; background: var(--surface-muted, #f4f6f8); overflow-wrap: anywhere; }
+.admin-dns-history li > span, .admin-dns-history li > small { display: block; margin-top: 4px; }
+@media (max-width: 900px) { .admin-dns-fields { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .admin-dns .page-header { flex-wrap: wrap; }
+  .admin-dns-panel { padding: 12px; }
+  .admin-dns-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .admin-dns-table, .admin-dns-table tbody, .admin-dns-table tr, .admin-dns-table td { display: block; width: 100%; min-width: 0; box-sizing: border-box; }
+  .admin-dns-table tr { margin-bottom: 16px; background: var(--surface-muted, #f4f6f8); }
+  .admin-dns-table td { padding: 8px 12px; }
+  .admin-dns-table td::before { content: attr(data-label); display: block; font-weight: 600; margin-bottom: 4px; }
+  .admin-dns .form-actions .btn { min-height: 44px; }
+}

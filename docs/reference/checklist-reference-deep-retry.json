@@ -1,0 +1,86 @@
+{
+  "product": "cPanel Jupiter after fixture theme switch",
+  "pages": [
+    {
+      "name": "Domains",
+      "path": "/frontend/jupiter/domains/index.html",
+      "result": "HTTP_404_AFTER_FIXTURE_THEME_SWITCH",
+      "frames": [
+        {
+          "headings": [
+            "HTTP error 404",
+            "Possible reasons why you are seeing this page:"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Redirects",
+      "path": "/frontend/jupiter/mime/redirect.html",
+      "result": "HTTP_404_AFTER_FIXTURE_THEME_SWITCH",
+      "frames": [
+        {
+          "headings": [
+            "HTTP error 404",
+            "Possible reasons why you are seeing this page:"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "SSL/TLS Certificates",
+      "path": "/frontend/jupiter/security/tls_wizard/index.html",
+      "result": "HTTP_404_AFTER_FIXTURE_THEME_SWITCH",
+      "frames": [
+        {
+          "headings": [
+            "HTTP error 404",
+            "Possible reasons why you are seeing this page:"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "MultiPHP Manager",
+      "path": "/frontend/jupiter/multiphp_manager/index.html",
+      "result": "HTTP_404_AFTER_FIXTURE_THEME_SWITCH",
+      "frames": [
+        {
+          "headings": [
+            "HTTP error 404",
+            "Possible reasons why you are seeing this page:"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": []
+        }
+      ]
+    },
+    {
+      "name": "Cron Jobs",
+      "path": "/frontend/jupiter/cron/index.html",
+      "result": "HTTP_404_AFTER_FIXTURE_THEME_SWITCH",
+      "frames": [
+        {
+          "headings": [
+            "HTTP error 404",
+            "Possible reasons why you are seeing this page:"
+          ],
+          "fields": [],
+          "actions": [],
+          "columns": []
+        }
+      ]
+    }
+  ],
+  "note_vi": "Retry dùng đường Jupiter sau khi đã đổi fixture sang Meridian; không dùng kết quả này để ghi đè quan sát trước, không suy ra tính năng cPanel không có."
+}

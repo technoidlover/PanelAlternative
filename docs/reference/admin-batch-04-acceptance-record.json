@@ -1,0 +1,44 @@
+{
+  "recorded_at": "2026-12-13",
+  "native": {
+    "pass": true,
+    "checks": [
+      "explicit unlimited is applied by kernel quota",
+      "tenant can write beyond package disk bytes while unlimited",
+      "unlimited disk preserves inode ceiling and avoids false over-limit",
+      "tenant password login before feature policy",
+      "existing browser session applies changed feature policy immediately",
+      "runtime catalog remains open under disabled features",
+      "password login succeeds with file manager disabled",
+      "reset package binding restores all native feature flags",
+      "over-quota inventory reports sample coverage without invented zeros",
+      "native service catalog confirms NGINX reload capability",
+      "service command replay preserves operation ID",
+      "queued NGINX reload completes in privileged native agent",
+      "native service completion has durable root-only journal",
+      "owned native fixture account removed"
+    ]
+  },
+  "public_browser": {
+    "pass": true,
+    "checks": [
+      "feature create has native readback",
+      "feature update has fresh version/readback",
+      "feature binding affects only owned fixture package",
+      "feature desktop/mobile no document overflow",
+      "exact-name delete and owned fixture cleanup",
+      "service UI waits for native success and refreshed service state",
+      "service desktop/mobile no document overflow"
+    ]
+  },
+  "quota_browser": {
+    "pass": true,
+    "checks": [
+      "finite 9 MiB quota UI native readback",
+      "explicit Unlimited UI applied kernel zero",
+      "desktop/mobile stable closed drawer",
+      "package reset distinct from Unlimited with native readback"
+    ]
+  },
+  "full_whm_complete": false
+}

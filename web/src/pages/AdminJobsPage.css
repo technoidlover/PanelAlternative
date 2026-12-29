@@ -1,0 +1,26 @@
+.admin-jobs { min-width: 0; }
+.admin-jobs-filters { display: flex; gap: 16px; flex-wrap: wrap; align-items: end; margin-block: 24px; }
+.admin-jobs-filters label { display: grid; gap: 6px; flex: 1 1 180px; min-width: 0; }
+.admin-jobs-filters input, .admin-jobs-filters select { width: 100%; min-height: 40px; }
+.admin-jobs-filters .section-desc { flex-basis: 100%; margin: 0; }
+.admin-jobs-table-wrap { overflow-x: auto; }
+.admin-jobs-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.admin-jobs-table th, .admin-jobs-table td { text-align: left; padding: 12px; vertical-align: top; border-bottom: 1px solid var(--border, #d6dce2); }
+.admin-jobs-table th { white-space: nowrap; }
+.admin-jobs-table td:first-child { min-width: 220px; overflow-wrap: anywhere; }
+.admin-jobs-table td small { display: block; }
+.admin-jobs .btn-link { border: 0; padding: 0; background: transparent; color: var(--whm-blue, #0347a8); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: left; overflow-wrap: anywhere; }
+.admin-jobs .btn-link:hover { text-decoration-thickness: 2px; }
+.admin-job-status { font-weight: 600; }
+.admin-job-status-failed { color: var(--danger, #b42318); }
+.admin-jobs-pagination { display: flex; gap: 12px; margin-block: 20px; }
+.admin-job-detail { margin-top: 24px; }
+.admin-job-detail .kv-row { flex-wrap: wrap; }
+.admin-job-detail .kv-val { margin: 0; overflow-wrap: anywhere; min-width: 0; }
+.admin-job-detail pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: inherit; }
+.admin-job-detail details { margin-block: 16px; }
+.admin-job-detail summary { cursor: pointer; }
+@media (max-width: 640px) {
+  .admin-jobs-filters label { flex-basis: 100%; }
+  .admin-jobs-table th, .admin-jobs-table td { padding: 8px; }
+}

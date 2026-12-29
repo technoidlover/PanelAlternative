@@ -1,0 +1,14 @@
+.bulk-accounts { min-width: 0; }
+.bulk-accounts fieldset { min-width: 0; padding: 0; border: 0; }
+.bulk-account-filters { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 20px 0; }
+.bulk-account-filters input { flex: 1; min-width: 160px; max-width: 480px; }
+.bulk-account-table-wrap { max-width: 100%; overflow-x: auto; border: 1px solid var(--border); background: var(--surface, #fff); }
+.bulk-accounts table { width: 100%; min-width: 620px; }
+.bulk-accounts caption { padding: 12px; text-align: left; font-weight: 500; }
+.bulk-accounts td small { display: block; margin-top: 6px; max-width: 45ch; white-space: normal; }
+.bulk-accounts input[type='checkbox'] { width: 24px; height: 24px; }
+.bulk-account-target { display: grid; gap: 10px; max-width: 620px; padding: 24px 0; }
+.bulk-account-target p { margin: 0; overflow-wrap: anywhere; }
+.bulk-account-target button { justify-self: start; margin-top: 10px; }
+.bulk-accounts .form-actions { flex-wrap: wrap; margin: 16px 0; }
+@media(max-width:560px) { .bulk-account-filters { align-items: stretch; } .bulk-account-filters label { width: 100%; } .bulk-account-target button { width: 100%; } }

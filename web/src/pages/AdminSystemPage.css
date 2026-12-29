@@ -1,0 +1,12 @@
+.admin-system-search { display: grid; gap: 6px; max-width: 28rem; margin-block: 16px 6px; }
+.admin-system-navigation { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 16px; }
+.admin-system-navigation [aria-pressed="true"] { font-weight: 600; border-color: currentColor; }
+.admin-system-section { margin-block: 24px; }
+.admin-system-section h2 { margin-block: 0 8px; }
+.admin-system-status { font-weight: 600; }
+.admin-system-status-partial, .admin-system-status-unavailable { border-inline-start: 3px solid currentColor; padding-inline-start: 8px; }
+.admin-system-table { overflow-x: auto; max-width: 100%; margin-block: 16px; }
+.admin-system-table .data-table { width: 100%; font-variant-numeric: tabular-nums; }
+.admin-system-table td { min-width: 5rem; vertical-align: top; overflow-wrap: anywhere; white-space: pre-wrap; }
+.admin-system-note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.admin-system-table:focus-visible { outline: 2px solid var(--accent, #1b6c80); outline-offset: 2px; }

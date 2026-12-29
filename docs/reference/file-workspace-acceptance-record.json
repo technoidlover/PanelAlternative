@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-07",
+  "reference_version_observed": "11.138.0.37",
+  "reference_mutations_submitted": false,
+  "functional_native_accepted": true,
+  "ui_functional_accepted": true,
+  "full_ui_parity_accepted": false,
+  "release_accepted": false,
+  "tests": {
+    "node_top_level_pass": 168,
+    "node_nonlinux_skipped": 2,
+    "frontend_pass": 190
+  },
+  "evidence_docs": [
+    "docs/file-workspace-verification.md"
+  ],
+  "assets": [
+    "index-DCs0oRSZ.js",
+    "index-B-HwJSLY.css"
+  ],
+  "native_smoke": "PASS native file workspace completed",
+  "fixture_cleanup_confirmed": true,
+  "agent_sha256": "f156336c23067950f4f9b13690f9adcce0146093ed366706b0d31f1a1ad9a44d"
+}
